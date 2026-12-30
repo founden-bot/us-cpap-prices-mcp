@@ -1,0 +1,2863 @@
+{
+  "source": "CPAPcompare.com",
+  "license": "CC-BY-4.0",
+  "generated_at_utc": "2026-12-30T12:36:54.818Z",
+  "offer_count": 285,
+  "in_stock_count": 278,
+  "mpns_covered": 56,
+  "retailers_covered": 8,
+  "live_json_endpoint": "https://cpapcompare.com/offers.json",
+  "live_mcp_endpoint": "https://cpapcompare.com/api/mcp",
+  "offers": [
+    {
+      "mpn": "36851",
+      "retailer": "ResMed eShop (US)",
+      "retailer_slug": "resmed-direct",
+      "price_usd": 9,
+      "in_stock": true,
+      "matched_sku": "36851",
+      "checked_at_utc": "2026-12-30T12:36:47.574Z",
+      "compare_url": "https://cpapcompare.com/parts/36851?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "36852",
+      "retailer": "CPAPSupplies.com",
+      "retailer_slug": "cpapsupplies",
+      "price_usd": 28,
+      "in_stock": true,
+      "matched_sku": "4263",
+      "checked_at_utc": "2026-12-30T12:36:39.192Z",
+      "compare_url": "https://cpapcompare.com/parts/36852?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "36852",
+      "retailer": "ResMed eShop (US)",
+      "retailer_slug": "resmed-direct",
+      "price_usd": 29,
+      "in_stock": true,
+      "matched_sku": "36852",
+      "checked_at_utc": "2026-12-30T12:36:47.574Z",
+      "compare_url": "https://cpapcompare.com/parts/36852?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "36852",
+      "retailer": "Lofta",
+      "retailer_slug": "lofta",
+      "price_usd": 32,
+      "in_stock": true,
+      "matched_sku": "MP-FT-RMD-10F12",
+      "checked_at_utc": "2026-12-30T12:36:40.058Z",
+      "compare_url": "https://cpapcompare.com/parts/36852?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "36852",
+      "retailer": "1800CPAP",
+      "retailer_slug": "1800cpap",
+      "price_usd": 37.95,
+      "in_stock": true,
+      "matched_sku": "36852",
+      "checked_at_utc": "2026-12-30T12:36:46.514Z",
+      "compare_url": "https://cpapcompare.com/parts/36852?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "37208",
+      "retailer": "1800CPAP",
+      "retailer_slug": "1800cpap",
+      "price_usd": 839.95,
+      "in_stock": true,
+      "matched_sku": "37208",
+      "checked_at_utc": "2026-12-30T12:36:50.185Z",
+      "compare_url": "https://cpapcompare.com/parts/37208?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "37208",
+      "retailer": "CPAPSupplies.com",
+      "retailer_slug": "cpapsupplies",
+      "price_usd": 960,
+      "in_stock": false,
+      "matched_sku": "9444",
+      "checked_at_utc": "2026-12-30T12:36:49.531Z",
+      "compare_url": "https://cpapcompare.com/parts/37208?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "37208",
+      "retailer": "Lofta",
+      "retailer_slug": "lofta",
+      "price_usd": 960,
+      "in_stock": true,
+      "matched_sku": "MC-AA-RMD-AS10C",
+      "checked_at_utc": "2026-12-30T12:36:50.127Z",
+      "compare_url": "https://cpapcompare.com/parts/37208?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "37208",
+      "retailer": "Direct Home Medical",
+      "retailer_slug": "directhomemedical",
+      "price_usd": 960,
+      "in_stock": true,
+      "matched_sku": "37208",
+      "checked_at_utc": "2026-12-30T12:36:50.861Z",
+      "compare_url": "https://cpapcompare.com/parts/37208?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "37208",
+      "retailer": "CPAPX",
+      "retailer_slug": "cpapx",
+      "price_usd": 960,
+      "in_stock": true,
+      "matched_sku": "37208",
+      "checked_at_utc": "2026-12-30T12:36:51.631Z",
+      "compare_url": "https://cpapcompare.com/parts/37208?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "37298",
+      "retailer": "1800CPAP",
+      "retailer_slug": "1800cpap",
+      "price_usd": 44.95,
+      "in_stock": true,
+      "matched_sku": "37298",
+      "checked_at_utc": "2026-12-30T12:36:46.518Z",
+      "compare_url": "https://cpapcompare.com/parts/37298?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "37298",
+      "retailer": "CPAPSupplies.com",
+      "retailer_slug": "cpapsupplies",
+      "price_usd": 46,
+      "in_stock": true,
+      "matched_sku": "9715",
+      "checked_at_utc": "2026-12-30T12:36:39.181Z",
+      "compare_url": "https://cpapcompare.com/parts/37298?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "37298",
+      "retailer": "Lofta",
+      "retailer_slug": "lofta",
+      "price_usd": 46,
+      "in_stock": true,
+      "matched_sku": "HS-HE-RMD-CLMLN-TP-A10",
+      "checked_at_utc": "2026-12-30T12:36:39.985Z",
+      "compare_url": "https://cpapcompare.com/parts/37298?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "37298",
+      "retailer": "Direct Home Medical",
+      "retailer_slug": "directhomemedical",
+      "price_usd": 46,
+      "in_stock": true,
+      "matched_sku": "37298",
+      "checked_at_utc": "2026-12-30T12:36:41.629Z",
+      "compare_url": "https://cpapcompare.com/parts/37298?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "37298",
+      "retailer": "CPAPX",
+      "retailer_slug": "cpapx",
+      "price_usd": 46,
+      "in_stock": true,
+      "matched_sku": "37298",
+      "checked_at_utc": "2026-12-30T12:36:43.008Z",
+      "compare_url": "https://cpapcompare.com/parts/37298?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "37298",
+      "retailer": "The CPAP Shop",
+      "retailer_slug": "thecpapshop",
+      "price_usd": 46,
+      "in_stock": true,
+      "matched_sku": "HS-HE-RMD-CLMLN-TP-A10",
+      "checked_at_utc": "2026-12-30T12:36:44.175Z",
+      "compare_url": "https://cpapcompare.com/parts/37298?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "37298",
+      "retailer": "ResMed eShop (US)",
+      "retailer_slug": "resmed-direct",
+      "price_usd": 49,
+      "in_stock": true,
+      "matched_sku": "37298",
+      "checked_at_utc": "2026-12-30T12:36:47.405Z",
+      "compare_url": "https://cpapcompare.com/parts/37298?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "37299",
+      "retailer": "1800CPAP",
+      "retailer_slug": "1800cpap",
+      "price_usd": 27.95,
+      "in_stock": true,
+      "matched_sku": "37299",
+      "checked_at_utc": "2026-12-30T12:36:46.487Z",
+      "compare_url": "https://cpapcompare.com/parts/37299?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "37299",
+      "retailer": "Lofta",
+      "retailer_slug": "lofta",
+      "price_usd": 29,
+      "in_stock": true,
+      "matched_sku": "HU-CH-RMD-A10S-TP-ST",
+      "checked_at_utc": "2026-12-30T12:36:40.051Z",
+      "compare_url": "https://cpapcompare.com/parts/37299?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "37299",
+      "retailer": "Direct Home Medical",
+      "retailer_slug": "directhomemedical",
+      "price_usd": 29,
+      "in_stock": true,
+      "matched_sku": "37299",
+      "checked_at_utc": "2026-12-30T12:36:41.615Z",
+      "compare_url": "https://cpapcompare.com/parts/37299?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "37299",
+      "retailer": "CPAPX",
+      "retailer_slug": "cpapx",
+      "price_usd": 29,
+      "in_stock": true,
+      "matched_sku": "37299",
+      "checked_at_utc": "2026-12-30T12:36:43.133Z",
+      "compare_url": "https://cpapcompare.com/parts/37299?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "37299",
+      "retailer": "The CPAP Shop",
+      "retailer_slug": "thecpapshop",
+      "price_usd": 29,
+      "in_stock": true,
+      "matched_sku": "HU-CH-RMD-A10S-TP-ST",
+      "checked_at_utc": "2026-12-30T12:36:44.346Z",
+      "compare_url": "https://cpapcompare.com/parts/37299?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "37299",
+      "retailer": "ResMed eShop (US)",
+      "retailer_slug": "resmed-direct",
+      "price_usd": 31,
+      "in_stock": true,
+      "matched_sku": "37299",
+      "checked_at_utc": "2026-12-30T12:36:47.519Z",
+      "compare_url": "https://cpapcompare.com/parts/37299?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "37299",
+      "retailer": "CPAPSupplies.com",
+      "retailer_slug": "cpapsupplies",
+      "price_usd": 38.67,
+      "in_stock": true,
+      "matched_sku": "9212",
+      "checked_at_utc": "2026-12-30T12:36:39.188Z",
+      "compare_url": "https://cpapcompare.com/parts/37299?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "37299",
+      "retailer": "MFI Medical",
+      "retailer_slug": "mfi-medical",
+      "price_usd": 44.74,
+      "in_stock": true,
+      "matched_sku": "REC-37299",
+      "checked_at_utc": "2026-12-30T12:36:48.480Z",
+      "compare_url": "https://cpapcompare.com/parts/37299?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38011",
+      "retailer": "Lofta",
+      "retailer_slug": "lofta",
+      "price_usd": 56,
+      "in_stock": true,
+      "matched_sku": "MP-MP-RMD-AMMSP-TP-T20",
+      "checked_at_utc": "2026-12-30T12:36:39.465Z",
+      "compare_url": "https://cpapcompare.com/parts/38011?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38011",
+      "retailer": "Direct Home Medical",
+      "retailer_slug": "directhomemedical",
+      "price_usd": 56,
+      "in_stock": true,
+      "matched_sku": "38011",
+      "checked_at_utc": "2026-12-30T12:36:40.839Z",
+      "compare_url": "https://cpapcompare.com/parts/38011?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38011",
+      "retailer": "CPAPX",
+      "retailer_slug": "cpapx",
+      "price_usd": 56,
+      "in_stock": true,
+      "matched_sku": "38011",
+      "checked_at_utc": "2026-12-30T12:36:42.288Z",
+      "compare_url": "https://cpapcompare.com/parts/38011?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38011",
+      "retailer": "The CPAP Shop",
+      "retailer_slug": "thecpapshop",
+      "price_usd": 56,
+      "in_stock": true,
+      "matched_sku": "MP-MP-RMD-AMMSP-TP-T20",
+      "checked_at_utc": "2026-12-30T12:36:43.937Z",
+      "compare_url": "https://cpapcompare.com/parts/38011?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38011",
+      "retailer": "ResMed eShop (US)",
+      "retailer_slug": "resmed-direct",
+      "price_usd": 56,
+      "in_stock": true,
+      "matched_sku": "38011",
+      "checked_at_utc": "2026-12-30T12:36:46.813Z",
+      "compare_url": "https://cpapcompare.com/parts/38011?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38012",
+      "retailer": "1800CPAP",
+      "retailer_slug": "1800cpap",
+      "price_usd": 39.95,
+      "in_stock": false,
+      "matched_sku": "38012",
+      "checked_at_utc": "2026-12-30T12:36:45.827Z",
+      "compare_url": "https://cpapcompare.com/parts/38012?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38012",
+      "retailer": "CPAPSupplies.com",
+      "retailer_slug": "cpapsupplies",
+      "price_usd": 44,
+      "in_stock": false,
+      "matched_sku": "27631",
+      "checked_at_utc": "2026-12-30T12:36:39.176Z",
+      "compare_url": "https://cpapcompare.com/parts/38012?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38012",
+      "retailer": "Lofta",
+      "retailer_slug": "lofta",
+      "price_usd": 44,
+      "in_stock": true,
+      "matched_sku": "HU-HP-RMD-HX-SZ-3-TP-F20",
+      "checked_at_utc": "2026-12-30T12:36:39.684Z",
+      "compare_url": "https://cpapcompare.com/parts/38012?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38012",
+      "retailer": "Direct Home Medical",
+      "retailer_slug": "directhomemedical",
+      "price_usd": 44,
+      "in_stock": true,
+      "matched_sku": "38012",
+      "checked_at_utc": "2026-12-30T12:36:41.327Z",
+      "compare_url": "https://cpapcompare.com/parts/38012?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38012",
+      "retailer": "CPAPX",
+      "retailer_slug": "cpapx",
+      "price_usd": 44,
+      "in_stock": true,
+      "matched_sku": "38012",
+      "checked_at_utc": "2026-12-30T12:36:42.715Z",
+      "compare_url": "https://cpapcompare.com/parts/38012?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38012",
+      "retailer": "ResMed eShop (US)",
+      "retailer_slug": "resmed-direct",
+      "price_usd": 44,
+      "in_stock": true,
+      "matched_sku": "38012",
+      "checked_at_utc": "2026-12-30T12:36:47.159Z",
+      "compare_url": "https://cpapcompare.com/parts/38012?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38012",
+      "retailer": "MFI Medical",
+      "retailer_slug": "mfi-medical",
+      "price_usd": 44,
+      "in_stock": true,
+      "matched_sku": "REC-38012",
+      "checked_at_utc": "2026-12-30T12:36:48.450Z",
+      "compare_url": "https://cpapcompare.com/parts/38012?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38013",
+      "retailer": "MFI Medical",
+      "retailer_slug": "mfi-medical",
+      "price_usd": 62.02,
+      "in_stock": true,
+      "matched_sku": "REC-38013",
+      "checked_at_utc": "2026-12-30T12:36:48.217Z",
+      "compare_url": "https://cpapcompare.com/parts/38013?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38013",
+      "retailer": "Lofta",
+      "retailer_slug": "lofta",
+      "price_usd": 74,
+      "in_stock": true,
+      "matched_sku": "HU-HP-RMD-HX-SZ-6-TP-F20",
+      "checked_at_utc": "2026-12-30T12:36:39.684Z",
+      "compare_url": "https://cpapcompare.com/parts/38013?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38013",
+      "retailer": "Direct Home Medical",
+      "retailer_slug": "directhomemedical",
+      "price_usd": 74,
+      "in_stock": true,
+      "matched_sku": "38013",
+      "checked_at_utc": "2026-12-30T12:36:41.327Z",
+      "compare_url": "https://cpapcompare.com/parts/38013?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38013",
+      "retailer": "CPAPX",
+      "retailer_slug": "cpapx",
+      "price_usd": 74,
+      "in_stock": true,
+      "matched_sku": "38013",
+      "checked_at_utc": "2026-12-30T12:36:42.715Z",
+      "compare_url": "https://cpapcompare.com/parts/38013?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38013",
+      "retailer": "ResMed eShop (US)",
+      "retailer_slug": "resmed-direct",
+      "price_usd": 74,
+      "in_stock": true,
+      "matched_sku": "38013",
+      "checked_at_utc": "2026-12-30T12:36:47.159Z",
+      "compare_url": "https://cpapcompare.com/parts/38013?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38113",
+      "retailer": "1800CPAP",
+      "retailer_slug": "1800cpap",
+      "price_usd": 917.95,
+      "in_stock": true,
+      "matched_sku": "38113",
+      "checked_at_utc": "2026-12-30T12:36:50.002Z",
+      "compare_url": "https://cpapcompare.com/parts/38113?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38113",
+      "retailer": "CPAPSupplies.com",
+      "retailer_slug": "cpapsupplies",
+      "price_usd": 919,
+      "in_stock": true,
+      "matched_sku": "15759",
+      "checked_at_utc": "2026-12-30T12:36:49.516Z",
+      "compare_url": "https://cpapcompare.com/parts/38113?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38113",
+      "retailer": "Lofta",
+      "retailer_slug": "lofta",
+      "price_usd": 919,
+      "in_stock": true,
+      "matched_sku": "MC-AA-RMD-AMIN",
+      "checked_at_utc": "2026-12-30T12:36:50.236Z",
+      "compare_url": "https://cpapcompare.com/parts/38113?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38113",
+      "retailer": "Direct Home Medical",
+      "retailer_slug": "directhomemedical",
+      "price_usd": 919,
+      "in_stock": true,
+      "matched_sku": "38113-BUNDLE",
+      "checked_at_utc": "2026-12-30T12:36:51.093Z",
+      "compare_url": "https://cpapcompare.com/parts/38113?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38113",
+      "retailer": "CPAPX",
+      "retailer_slug": "cpapx",
+      "price_usd": 919,
+      "in_stock": true,
+      "matched_sku": "38113-BUNDLE",
+      "checked_at_utc": "2026-12-30T12:36:51.853Z",
+      "compare_url": "https://cpapcompare.com/parts/38113?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38809",
+      "retailer": "CPAPSupplies.com",
+      "retailer_slug": "cpapsupplies",
+      "price_usd": 37,
+      "in_stock": true,
+      "matched_sku": "15763",
+      "checked_at_utc": "2026-12-30T12:36:39.164Z",
+      "compare_url": "https://cpapcompare.com/parts/38809?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38809",
+      "retailer": "Lofta",
+      "retailer_slug": "lofta",
+      "price_usd": 37,
+      "in_stock": true,
+      "matched_sku": "HU-HP-RMD-HX-SZ-3-TP-ST",
+      "checked_at_utc": "2026-12-30T12:36:39.672Z",
+      "compare_url": "https://cpapcompare.com/parts/38809?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38809",
+      "retailer": "Direct Home Medical",
+      "retailer_slug": "directhomemedical",
+      "price_usd": 37,
+      "in_stock": true,
+      "matched_sku": "38809",
+      "checked_at_utc": "2026-12-30T12:36:41.147Z",
+      "compare_url": "https://cpapcompare.com/parts/38809?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38809",
+      "retailer": "CPAPX",
+      "retailer_slug": "cpapx",
+      "price_usd": 37,
+      "in_stock": true,
+      "matched_sku": "38809",
+      "checked_at_utc": "2026-12-30T12:36:42.487Z",
+      "compare_url": "https://cpapcompare.com/parts/38809?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38809",
+      "retailer": "The CPAP Shop",
+      "retailer_slug": "thecpapshop",
+      "price_usd": 37,
+      "in_stock": true,
+      "matched_sku": "HU-HP-RMD-HX-SZ-3-TP-ST",
+      "checked_at_utc": "2026-12-30T12:36:44.182Z",
+      "compare_url": "https://cpapcompare.com/parts/38809?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38809",
+      "retailer": "ResMed eShop (US)",
+      "retailer_slug": "resmed-direct",
+      "price_usd": 37,
+      "in_stock": true,
+      "matched_sku": "38809",
+      "checked_at_utc": "2026-12-30T12:36:46.997Z",
+      "compare_url": "https://cpapcompare.com/parts/38809?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38810",
+      "retailer": "1800CPAP",
+      "retailer_slug": "1800cpap",
+      "price_usd": 57.95,
+      "in_stock": true,
+      "matched_sku": "38810",
+      "checked_at_utc": "2026-12-30T12:36:45.566Z",
+      "compare_url": "https://cpapcompare.com/parts/38810?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38810",
+      "retailer": "CPAPSupplies.com",
+      "retailer_slug": "cpapsupplies",
+      "price_usd": 62,
+      "in_stock": true,
+      "matched_sku": "19256",
+      "checked_at_utc": "2026-12-30T12:36:39.169Z",
+      "compare_url": "https://cpapcompare.com/parts/38810?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38810",
+      "retailer": "Lofta",
+      "retailer_slug": "lofta",
+      "price_usd": 62,
+      "in_stock": true,
+      "matched_sku": "HU-HP-RMD-HX-SZ-6-TP-ST",
+      "checked_at_utc": "2026-12-30T12:36:39.672Z",
+      "compare_url": "https://cpapcompare.com/parts/38810?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38810",
+      "retailer": "Direct Home Medical",
+      "retailer_slug": "directhomemedical",
+      "price_usd": 62,
+      "in_stock": true,
+      "matched_sku": "38810",
+      "checked_at_utc": "2026-12-30T12:36:41.147Z",
+      "compare_url": "https://cpapcompare.com/parts/38810?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38810",
+      "retailer": "CPAPX",
+      "retailer_slug": "cpapx",
+      "price_usd": 62,
+      "in_stock": true,
+      "matched_sku": "38810",
+      "checked_at_utc": "2026-12-30T12:36:42.487Z",
+      "compare_url": "https://cpapcompare.com/parts/38810?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38810",
+      "retailer": "The CPAP Shop",
+      "retailer_slug": "thecpapshop",
+      "price_usd": 62,
+      "in_stock": true,
+      "matched_sku": "HU-HP-RMD-HX-SZ-6-TP-ST",
+      "checked_at_utc": "2026-12-30T12:36:44.182Z",
+      "compare_url": "https://cpapcompare.com/parts/38810?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38810",
+      "retailer": "ResMed eShop (US)",
+      "retailer_slug": "resmed-direct",
+      "price_usd": 62,
+      "in_stock": true,
+      "matched_sku": "38810",
+      "checked_at_utc": "2026-12-30T12:36:46.997Z",
+      "compare_url": "https://cpapcompare.com/parts/38810?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38813",
+      "retailer": "1800CPAP",
+      "retailer_slug": "1800cpap",
+      "price_usd": 52.95,
+      "in_stock": true,
+      "matched_sku": "38813",
+      "checked_at_utc": "2026-12-30T12:36:45.832Z",
+      "compare_url": "https://cpapcompare.com/parts/38813?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38813",
+      "retailer": "Lofta",
+      "retailer_slug": "lofta",
+      "price_usd": 62,
+      "in_stock": true,
+      "matched_sku": "HU-HP-RMD-HX-SZ-6-TP-PLS",
+      "checked_at_utc": "2026-12-30T12:36:39.698Z",
+      "compare_url": "https://cpapcompare.com/parts/38813?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38813",
+      "retailer": "Direct Home Medical",
+      "retailer_slug": "directhomemedical",
+      "price_usd": 62,
+      "in_stock": true,
+      "matched_sku": "38813",
+      "checked_at_utc": "2026-12-30T12:36:41.323Z",
+      "compare_url": "https://cpapcompare.com/parts/38813?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38813",
+      "retailer": "CPAPX",
+      "retailer_slug": "cpapx",
+      "price_usd": 62,
+      "in_stock": true,
+      "matched_sku": "38813",
+      "checked_at_utc": "2026-12-30T12:36:42.617Z",
+      "compare_url": "https://cpapcompare.com/parts/38813?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38813",
+      "retailer": "The CPAP Shop",
+      "retailer_slug": "thecpapshop",
+      "price_usd": 62,
+      "in_stock": true,
+      "matched_sku": "HU-HP-RMD-HX-SZ-6-TP-PLS",
+      "checked_at_utc": "2026-12-30T12:36:44.182Z",
+      "compare_url": "https://cpapcompare.com/parts/38813?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38813",
+      "retailer": "ResMed eShop (US)",
+      "retailer_slug": "resmed-direct",
+      "price_usd": 62,
+      "in_stock": true,
+      "matched_sku": "38813",
+      "checked_at_utc": "2026-12-30T12:36:46.997Z",
+      "compare_url": "https://cpapcompare.com/parts/38813?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38815",
+      "retailer": "1800CPAP",
+      "retailer_slug": "1800cpap",
+      "price_usd": 7.95,
+      "in_stock": true,
+      "matched_sku": "38815",
+      "checked_at_utc": "2026-12-30T12:36:45.851Z",
+      "compare_url": "https://cpapcompare.com/parts/38815?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38815",
+      "retailer": "ResMed eShop (US)",
+      "retailer_slug": "resmed-direct",
+      "price_usd": 8,
+      "in_stock": true,
+      "matched_sku": "38815",
+      "checked_at_utc": "2026-12-30T12:36:47.218Z",
+      "compare_url": "https://cpapcompare.com/parts/38815?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38815",
+      "retailer": "MFI Medical",
+      "retailer_slug": "mfi-medical",
+      "price_usd": 16.4,
+      "in_stock": true,
+      "matched_sku": "REC-38815",
+      "checked_at_utc": "2026-12-30T12:36:48.371Z",
+      "compare_url": "https://cpapcompare.com/parts/38815?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38816",
+      "retailer": "1800CPAP",
+      "retailer_slug": "1800cpap",
+      "price_usd": 35.95,
+      "in_stock": true,
+      "matched_sku": "38816",
+      "checked_at_utc": "2026-12-30T12:36:46.160Z",
+      "compare_url": "https://cpapcompare.com/parts/38816?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38816",
+      "retailer": "Lofta",
+      "retailer_slug": "lofta",
+      "price_usd": 42,
+      "in_stock": true,
+      "matched_sku": "MP-FT-COM-AMF12",
+      "checked_at_utc": "2026-12-30T12:36:39.866Z",
+      "compare_url": "https://cpapcompare.com/parts/38816?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38816",
+      "retailer": "ResMed eShop (US)",
+      "retailer_slug": "resmed-direct",
+      "price_usd": 42,
+      "in_stock": true,
+      "matched_sku": "38816",
+      "checked_at_utc": "2026-12-30T12:36:47.218Z",
+      "compare_url": "https://cpapcompare.com/parts/38816?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38822",
+      "retailer": "MFI Medical",
+      "retailer_slug": "mfi-medical",
+      "price_usd": 28.82,
+      "in_stock": false,
+      "matched_sku": "REC-38822",
+      "checked_at_utc": "2026-12-30T12:36:48.194Z",
+      "compare_url": "https://cpapcompare.com/parts/38822?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38822",
+      "retailer": "CPAPSupplies.com",
+      "retailer_slug": "cpapsupplies",
+      "price_usd": 37,
+      "in_stock": true,
+      "matched_sku": "19228",
+      "checked_at_utc": "2026-12-30T12:36:39.167Z",
+      "compare_url": "https://cpapcompare.com/parts/38822?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38822",
+      "retailer": "Lofta",
+      "retailer_slug": "lofta",
+      "price_usd": 37,
+      "in_stock": true,
+      "matched_sku": "HS-SD-RMD-AMTUB",
+      "checked_at_utc": "2026-12-30T12:36:39.670Z",
+      "compare_url": "https://cpapcompare.com/parts/38822?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38822",
+      "retailer": "The CPAP Shop",
+      "retailer_slug": "thecpapshop",
+      "price_usd": 37,
+      "in_stock": true,
+      "matched_sku": "HS-SD-RMD-AMTUB",
+      "checked_at_utc": "2026-12-30T12:36:43.729Z",
+      "compare_url": "https://cpapcompare.com/parts/38822?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38822",
+      "retailer": "ResMed eShop (US)",
+      "retailer_slug": "resmed-direct",
+      "price_usd": 37,
+      "in_stock": true,
+      "matched_sku": "38822",
+      "checked_at_utc": "2026-12-30T12:36:47.041Z",
+      "compare_url": "https://cpapcompare.com/parts/38822?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38823",
+      "retailer": "CPAPSupplies.com",
+      "retailer_slug": "cpapsupplies",
+      "price_usd": 62,
+      "in_stock": true,
+      "matched_sku": "15761",
+      "checked_at_utc": "2026-12-30T12:36:39.152Z",
+      "compare_url": "https://cpapcompare.com/parts/38823?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38823",
+      "retailer": "Lofta",
+      "retailer_slug": "lofta",
+      "price_usd": 62,
+      "in_stock": true,
+      "matched_sku": "MP-MP-RMD-AMMKPK-TP-AFN20",
+      "checked_at_utc": "2026-12-30T12:36:39.485Z",
+      "compare_url": "https://cpapcompare.com/parts/38823?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38823",
+      "retailer": "Direct Home Medical",
+      "retailer_slug": "directhomemedical",
+      "price_usd": 62,
+      "in_stock": true,
+      "matched_sku": "38823",
+      "checked_at_utc": "2026-12-30T12:36:40.835Z",
+      "compare_url": "https://cpapcompare.com/parts/38823?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38823",
+      "retailer": "The CPAP Shop",
+      "retailer_slug": "thecpapshop",
+      "price_usd": 62,
+      "in_stock": true,
+      "matched_sku": "MP-MP-RMD-AMMKPK-TP-AFN20",
+      "checked_at_utc": "2026-12-30T12:36:43.673Z",
+      "compare_url": "https://cpapcompare.com/parts/38823?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38823",
+      "retailer": "ResMed eShop (US)",
+      "retailer_slug": "resmed-direct",
+      "price_usd": 62,
+      "in_stock": true,
+      "matched_sku": "38823",
+      "checked_at_utc": "2026-12-30T12:36:46.556Z",
+      "compare_url": "https://cpapcompare.com/parts/38823?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38824",
+      "retailer": "Lofta",
+      "retailer_slug": "lofta",
+      "price_usd": 165,
+      "in_stock": true,
+      "matched_sku": "MP-MP-RMD-AMMKPK-TP-AFP10",
+      "checked_at_utc": "2026-12-30T12:36:39.474Z",
+      "compare_url": "https://cpapcompare.com/parts/38824?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38824",
+      "retailer": "Direct Home Medical",
+      "retailer_slug": "directhomemedical",
+      "price_usd": 165,
+      "in_stock": true,
+      "matched_sku": "38824",
+      "checked_at_utc": "2026-12-30T12:36:41.034Z",
+      "compare_url": "https://cpapcompare.com/parts/38824?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38824",
+      "retailer": "The CPAP Shop",
+      "retailer_slug": "thecpapshop",
+      "price_usd": 165,
+      "in_stock": true,
+      "matched_sku": "MP-MP-RMD-AMMKPK-TP-AFP10",
+      "checked_at_utc": "2026-12-30T12:36:43.675Z",
+      "compare_url": "https://cpapcompare.com/parts/38824?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38824",
+      "retailer": "ResMed eShop (US)",
+      "retailer_slug": "resmed-direct",
+      "price_usd": 165,
+      "in_stock": true,
+      "matched_sku": "38824",
+      "checked_at_utc": "2026-12-30T12:36:46.810Z",
+      "compare_url": "https://cpapcompare.com/parts/38824?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38843",
+      "retailer": "Direct Home Medical",
+      "retailer_slug": "directhomemedical",
+      "price_usd": 19,
+      "in_stock": true,
+      "matched_sku": "38843",
+      "checked_at_utc": "2026-12-30T12:36:41.098Z",
+      "compare_url": "https://cpapcompare.com/parts/38843?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38843",
+      "retailer": "CPAPX",
+      "retailer_slug": "cpapx",
+      "price_usd": 19,
+      "in_stock": true,
+      "matched_sku": "38843",
+      "checked_at_utc": "2026-12-30T12:36:42.476Z",
+      "compare_url": "https://cpapcompare.com/parts/38843?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38843",
+      "retailer": "ResMed eShop (US)",
+      "retailer_slug": "resmed-direct",
+      "price_usd": 19,
+      "in_stock": true,
+      "matched_sku": "38843",
+      "checked_at_utc": "2026-12-30T12:36:47.062Z",
+      "compare_url": "https://cpapcompare.com/parts/38843?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38844",
+      "retailer": "CPAPSupplies.com",
+      "retailer_slug": "cpapsupplies",
+      "price_usd": 19,
+      "in_stock": true,
+      "matched_sku": "20542",
+      "checked_at_utc": "2026-12-30T12:36:39.161Z",
+      "compare_url": "https://cpapcompare.com/parts/38844?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38844",
+      "retailer": "Lofta",
+      "retailer_slug": "lofta",
+      "price_usd": 19,
+      "in_stock": true,
+      "matched_sku": "HS-CC-RMD-MKCON-TP-AFN20",
+      "checked_at_utc": "2026-12-30T12:36:39.487Z",
+      "compare_url": "https://cpapcompare.com/parts/38844?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38844",
+      "retailer": "Direct Home Medical",
+      "retailer_slug": "directhomemedical",
+      "price_usd": 19,
+      "in_stock": true,
+      "matched_sku": "38844",
+      "checked_at_utc": "2026-12-30T12:36:41.037Z",
+      "compare_url": "https://cpapcompare.com/parts/38844?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38844",
+      "retailer": "CPAPX",
+      "retailer_slug": "cpapx",
+      "price_usd": 19,
+      "in_stock": true,
+      "matched_sku": "38844",
+      "checked_at_utc": "2026-12-30T12:36:42.434Z",
+      "compare_url": "https://cpapcompare.com/parts/38844?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "38844",
+      "retailer": "ResMed eShop (US)",
+      "retailer_slug": "resmed-direct",
+      "price_usd": 19,
+      "in_stock": true,
+      "matched_sku": "38844",
+      "checked_at_utc": "2026-12-30T12:36:47.072Z",
+      "compare_url": "https://cpapcompare.com/parts/38844?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "39000",
+      "retailer": "1800CPAP",
+      "retailer_slug": "1800cpap",
+      "price_usd": 849.95,
+      "in_stock": true,
+      "matched_sku": "39000",
+      "checked_at_utc": "2026-12-30T12:36:49.951Z",
+      "compare_url": "https://cpapcompare.com/parts/39000?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "39000",
+      "retailer": "Lofta",
+      "retailer_slug": "lofta",
+      "price_usd": 1004,
+      "in_stock": true,
+      "matched_sku": "MC-AA-RMD-AS11S",
+      "checked_at_utc": "2026-12-30T12:36:49.846Z",
+      "compare_url": "https://cpapcompare.com/parts/39000?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "39000",
+      "retailer": "Direct Home Medical",
+      "retailer_slug": "directhomemedical",
+      "price_usd": 1004,
+      "in_stock": true,
+      "matched_sku": "39000",
+      "checked_at_utc": "2026-12-30T12:36:50.838Z",
+      "compare_url": "https://cpapcompare.com/parts/39000?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "39000",
+      "retailer": "CPAPX",
+      "retailer_slug": "cpapx",
+      "price_usd": 1004,
+      "in_stock": true,
+      "matched_sku": "39000",
+      "checked_at_utc": "2026-12-30T12:36:51.815Z",
+      "compare_url": "https://cpapcompare.com/parts/39000?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "39000",
+      "retailer": "CPAPSupplies.com",
+      "retailer_slug": "cpapsupplies",
+      "price_usd": 1044,
+      "in_stock": true,
+      "matched_sku": "24358",
+      "checked_at_utc": "2026-12-30T12:36:49.489Z",
+      "compare_url": "https://cpapcompare.com/parts/39000?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "39100",
+      "retailer": "1800CPAP",
+      "retailer_slug": "1800cpap",
+      "price_usd": 28.95,
+      "in_stock": true,
+      "matched_sku": "39100",
+      "checked_at_utc": "2026-12-30T12:36:46.172Z",
+      "compare_url": "https://cpapcompare.com/parts/39100?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "39100",
+      "retailer": "CPAPSupplies.com",
+      "retailer_slug": "cpapsupplies",
+      "price_usd": 29,
+      "in_stock": true,
+      "matched_sku": "24359",
+      "checked_at_utc": "2026-12-30T12:36:39.183Z",
+      "compare_url": "https://cpapcompare.com/parts/39100?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "39100",
+      "retailer": "Lofta",
+      "retailer_slug": "lofta",
+      "price_usd": 29,
+      "in_stock": true,
+      "matched_sku": "HU-CH-RMD-S11",
+      "checked_at_utc": "2026-12-30T12:36:39.982Z",
+      "compare_url": "https://cpapcompare.com/parts/39100?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "39100",
+      "retailer": "Direct Home Medical",
+      "retailer_slug": "directhomemedical",
+      "price_usd": 29,
+      "in_stock": true,
+      "matched_sku": "39100",
+      "checked_at_utc": "2026-12-30T12:36:41.368Z",
+      "compare_url": "https://cpapcompare.com/parts/39100?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "39100",
+      "retailer": "CPAPX",
+      "retailer_slug": "cpapx",
+      "price_usd": 29,
+      "in_stock": true,
+      "matched_sku": "39100",
+      "checked_at_utc": "2026-12-30T12:36:42.815Z",
+      "compare_url": "https://cpapcompare.com/parts/39100?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "39100",
+      "retailer": "The CPAP Shop",
+      "retailer_slug": "thecpapshop",
+      "price_usd": 29,
+      "in_stock": true,
+      "matched_sku": "HU-CH-RMD-S11",
+      "checked_at_utc": "2026-12-30T12:36:44.034Z",
+      "compare_url": "https://cpapcompare.com/parts/39100?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "39100",
+      "retailer": "ResMed eShop (US)",
+      "retailer_slug": "resmed-direct",
+      "price_usd": 31,
+      "in_stock": true,
+      "matched_sku": "39100",
+      "checked_at_utc": "2026-12-30T12:36:47.321Z",
+      "compare_url": "https://cpapcompare.com/parts/39100?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "39100",
+      "retailer": "MFI Medical",
+      "retailer_slug": "mfi-medical",
+      "price_usd": 44.99,
+      "in_stock": true,
+      "matched_sku": "REC-39100",
+      "checked_at_utc": "2026-12-30T12:36:48.417Z",
+      "compare_url": "https://cpapcompare.com/parts/39100?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "39102",
+      "retailer": "1800CPAP",
+      "retailer_slug": "1800cpap",
+      "price_usd": 44.95,
+      "in_stock": true,
+      "matched_sku": "39102",
+      "checked_at_utc": "2026-12-30T12:36:46.164Z",
+      "compare_url": "https://cpapcompare.com/parts/39102?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "39102",
+      "retailer": "CPAPSupplies.com",
+      "retailer_slug": "cpapsupplies",
+      "price_usd": 46,
+      "in_stock": true,
+      "matched_sku": "24362",
+      "checked_at_utc": "2026-12-30T12:36:39.179Z",
+      "compare_url": "https://cpapcompare.com/parts/39102?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "39102",
+      "retailer": "Lofta",
+      "retailer_slug": "lofta",
+      "price_usd": 46,
+      "in_stock": true,
+      "matched_sku": "HS-HE-RMD-CLMLN-TP-A11",
+      "checked_at_utc": "2026-12-30T12:36:39.862Z",
+      "compare_url": "https://cpapcompare.com/parts/39102?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "39102",
+      "retailer": "Direct Home Medical",
+      "retailer_slug": "directhomemedical",
+      "price_usd": 46,
+      "in_stock": true,
+      "matched_sku": "39102",
+      "checked_at_utc": "2026-12-30T12:36:41.364Z",
+      "compare_url": "https://cpapcompare.com/parts/39102?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "39102",
+      "retailer": "CPAPX",
+      "retailer_slug": "cpapx",
+      "price_usd": 46,
+      "in_stock": true,
+      "matched_sku": "39102",
+      "checked_at_utc": "2026-12-30T12:36:42.832Z",
+      "compare_url": "https://cpapcompare.com/parts/39102?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "39102",
+      "retailer": "ResMed eShop (US)",
+      "retailer_slug": "resmed-direct",
+      "price_usd": 49,
+      "in_stock": true,
+      "matched_sku": "39102",
+      "checked_at_utc": "2026-12-30T12:36:47.224Z",
+      "compare_url": "https://cpapcompare.com/parts/39102?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "39301",
+      "retailer": "CPAPX",
+      "retailer_slug": "cpapx",
+      "price_usd": 8,
+      "in_stock": true,
+      "matched_sku": "39301",
+      "checked_at_utc": "2026-12-30T12:36:42.906Z",
+      "compare_url": "https://cpapcompare.com/parts/39301?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "39301",
+      "retailer": "1800CPAP",
+      "retailer_slug": "1800cpap",
+      "price_usd": 8.95,
+      "in_stock": true,
+      "matched_sku": "39301",
+      "checked_at_utc": "2026-12-30T12:36:46.168Z",
+      "compare_url": "https://cpapcompare.com/parts/39301?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "39301",
+      "retailer": "ResMed eShop (US)",
+      "retailer_slug": "resmed-direct",
+      "price_usd": 9,
+      "in_stock": true,
+      "matched_sku": "39301",
+      "checked_at_utc": "2026-12-30T12:36:47.379Z",
+      "compare_url": "https://cpapcompare.com/parts/39301?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "39302",
+      "retailer": "CPAPX",
+      "retailer_slug": "cpapx",
+      "price_usd": 28,
+      "in_stock": true,
+      "matched_sku": "39302",
+      "checked_at_utc": "2026-12-30T12:36:42.906Z",
+      "compare_url": "https://cpapcompare.com/parts/39302?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "39302",
+      "retailer": "ResMed eShop (US)",
+      "retailer_slug": "resmed-direct",
+      "price_usd": 29,
+      "in_stock": true,
+      "matched_sku": "39302",
+      "checked_at_utc": "2026-12-30T12:36:47.379Z",
+      "compare_url": "https://cpapcompare.com/parts/39302?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "400EVF115",
+      "retailer": "Lofta",
+      "retailer_slug": "lofta",
+      "price_usd": 54,
+      "in_stock": true,
+      "matched_sku": "MK-CU-FNP-EVOFF-SZ-SM",
+      "checked_at_utc": "2026-12-30T12:36:53.140Z",
+      "compare_url": "https://cpapcompare.com/parts/400EVF115?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "400EVF115",
+      "retailer": "Direct Home Medical",
+      "retailer_slug": "directhomemedical",
+      "price_usd": 54,
+      "in_stock": true,
+      "matched_sku": "400EVF115",
+      "checked_at_utc": "2026-12-30T12:36:54.019Z",
+      "compare_url": "https://cpapcompare.com/parts/400EVF115?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "400EVF115",
+      "retailer": "CPAPX",
+      "retailer_slug": "cpapx",
+      "price_usd": 54,
+      "in_stock": true,
+      "matched_sku": "400EVF115",
+      "checked_at_utc": "2026-12-30T12:36:54.663Z",
+      "compare_url": "https://cpapcompare.com/parts/400EVF115?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "400EVF115",
+      "retailer": "MFI Medical",
+      "retailer_slug": "mfi-medical",
+      "price_usd": 91.24,
+      "in_stock": true,
+      "matched_sku": "FPA-400EVF115",
+      "checked_at_utc": "2026-12-30T12:36:52.580Z",
+      "compare_url": "https://cpapcompare.com/parts/400EVF115?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "400SLN116",
+      "retailer": "Lofta",
+      "retailer_slug": "lofta",
+      "price_usd": 39,
+      "in_stock": true,
+      "matched_sku": "MK-CU-FNP-SLN-SZ-M",
+      "checked_at_utc": "2026-12-30T12:36:53.093Z",
+      "compare_url": "https://cpapcompare.com/parts/400SLN116?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "400SLN116",
+      "retailer": "Direct Home Medical",
+      "retailer_slug": "directhomemedical",
+      "price_usd": 39,
+      "in_stock": true,
+      "matched_sku": "400SLN116",
+      "checked_at_utc": "2026-12-30T12:36:53.860Z",
+      "compare_url": "https://cpapcompare.com/parts/400SLN116?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "400SLN116",
+      "retailer": "CPAPX",
+      "retailer_slug": "cpapx",
+      "price_usd": 39,
+      "in_stock": true,
+      "matched_sku": "400SLN116",
+      "checked_at_utc": "2026-12-30T12:36:54.482Z",
+      "compare_url": "https://cpapcompare.com/parts/400SLN116?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "400SLN116",
+      "retailer": "MFI Medical",
+      "retailer_slug": "mfi-medical",
+      "price_usd": 43.95,
+      "in_stock": true,
+      "matched_sku": "FPA-400SLN116",
+      "checked_at_utc": "2026-12-30T12:36:52.661Z",
+      "compare_url": "https://cpapcompare.com/parts/400SLN116?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "400VIT115",
+      "retailer": "Lofta",
+      "retailer_slug": "lofta",
+      "price_usd": 54,
+      "in_stock": true,
+      "matched_sku": "MK-CU-FNP-VTRA-SZ-M",
+      "checked_at_utc": "2026-12-30T12:36:53.283Z",
+      "compare_url": "https://cpapcompare.com/parts/400VIT115?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "400VIT115",
+      "retailer": "Direct Home Medical",
+      "retailer_slug": "directhomemedical",
+      "price_usd": 54,
+      "in_stock": true,
+      "matched_sku": "400VIT115",
+      "checked_at_utc": "2026-12-30T12:36:54.140Z",
+      "compare_url": "https://cpapcompare.com/parts/400VIT115?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "400VIT115",
+      "retailer": "CPAPX",
+      "retailer_slug": "cpapx",
+      "price_usd": 54,
+      "in_stock": true,
+      "matched_sku": "400VIT115",
+      "checked_at_utc": "2026-12-30T12:36:54.807Z",
+      "compare_url": "https://cpapcompare.com/parts/400VIT115?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "400VIT115",
+      "retailer": "MFI Medical",
+      "retailer_slug": "mfi-medical",
+      "price_usd": 58.95,
+      "in_stock": true,
+      "matched_sku": "FPA-400VIT115",
+      "checked_at_utc": "2026-12-30T12:36:52.762Z",
+      "compare_url": "https://cpapcompare.com/parts/400VIT115?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "62300",
+      "retailer": "CPAPSupplies.com",
+      "retailer_slug": "cpapsupplies",
+      "price_usd": 94,
+      "in_stock": true,
+      "matched_sku": "pb_AT_N30i",
+      "checked_at_utc": "2026-12-30T12:36:52.601Z",
+      "compare_url": "https://cpapcompare.com/parts/62300?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "62300",
+      "retailer": "Lofta",
+      "retailer_slug": "lofta",
+      "price_usd": 130,
+      "in_stock": true,
+      "matched_sku": "MS-NS-RMD-ATN30I-TP-CM-CS-SPK-FS-ST",
+      "checked_at_utc": "2026-12-30T12:36:52.839Z",
+      "compare_url": "https://cpapcompare.com/parts/62300?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "62300",
+      "retailer": "Direct Home Medical",
+      "retailer_slug": "directhomemedical",
+      "price_usd": 130,
+      "in_stock": true,
+      "matched_sku": "62300",
+      "checked_at_utc": "2026-12-30T12:36:53.492Z",
+      "compare_url": "https://cpapcompare.com/parts/62300?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "62300",
+      "retailer": "CPAPX",
+      "retailer_slug": "cpapx",
+      "price_usd": 130,
+      "in_stock": true,
+      "matched_sku": "62300",
+      "checked_at_utc": "2026-12-30T12:36:54.214Z",
+      "compare_url": "https://cpapcompare.com/parts/62300?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "62300",
+      "retailer": "MFI Medical",
+      "retailer_slug": "mfi-medical",
+      "price_usd": 207.75,
+      "in_stock": true,
+      "matched_sku": "REC-62300",
+      "checked_at_utc": "2026-12-30T12:36:52.291Z",
+      "compare_url": "https://cpapcompare.com/parts/62300?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "62331",
+      "retailer": "Lofta",
+      "retailer_slug": "lofta",
+      "price_usd": 37,
+      "in_stock": true,
+      "matched_sku": "MK-CU-RMD-ATN30I-M",
+      "checked_at_utc": "2026-12-30T12:36:52.864Z",
+      "compare_url": "https://cpapcompare.com/parts/62331?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "62331",
+      "retailer": "Direct Home Medical",
+      "retailer_slug": "directhomemedical",
+      "price_usd": 37,
+      "in_stock": true,
+      "matched_sku": "62331",
+      "checked_at_utc": "2026-12-30T12:36:53.479Z",
+      "compare_url": "https://cpapcompare.com/parts/62331?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "62331",
+      "retailer": "CPAPX",
+      "retailer_slug": "cpapx",
+      "price_usd": 37,
+      "in_stock": true,
+      "matched_sku": "62331",
+      "checked_at_utc": "2026-12-30T12:36:54.255Z",
+      "compare_url": "https://cpapcompare.com/parts/62331?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "62331",
+      "retailer": "MFI Medical",
+      "retailer_slug": "mfi-medical",
+      "price_usd": 79.95,
+      "in_stock": true,
+      "matched_sku": "REC-62331",
+      "checked_at_utc": "2026-12-30T12:36:52.341Z",
+      "compare_url": "https://cpapcompare.com/parts/62331?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "62900",
+      "retailer": "CPAPSupplies.com",
+      "retailer_slug": "cpapsupplies",
+      "price_usd": 80,
+      "in_stock": true,
+      "matched_sku": "pb_P10-Frame-system",
+      "checked_at_utc": "2026-12-30T12:36:49.560Z",
+      "compare_url": "https://cpapcompare.com/parts/62900?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "62900",
+      "retailer": "Lofta",
+      "retailer_slug": "lofta",
+      "price_usd": 105,
+      "in_stock": true,
+      "matched_sku": "MS-NP-RMD-AFP10-TP-CM-ST-ST-SZ-OS",
+      "checked_at_utc": "2026-12-30T12:36:50.479Z",
+      "compare_url": "https://cpapcompare.com/parts/62900?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "62900",
+      "retailer": "Direct Home Medical",
+      "retailer_slug": "directhomemedical",
+      "price_usd": 105,
+      "in_stock": true,
+      "matched_sku": "62900",
+      "checked_at_utc": "2026-12-30T12:36:51.522Z",
+      "compare_url": "https://cpapcompare.com/parts/62900?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "62900",
+      "retailer": "CPAPX",
+      "retailer_slug": "cpapx",
+      "price_usd": 105,
+      "in_stock": true,
+      "matched_sku": "62900",
+      "checked_at_utc": "2026-12-30T12:36:52.398Z",
+      "compare_url": "https://cpapcompare.com/parts/62900?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "62900",
+      "retailer": "MFI Medical",
+      "retailer_slug": "mfi-medical",
+      "price_usd": 129.85,
+      "in_stock": true,
+      "matched_sku": "REC-62900",
+      "checked_at_utc": "2026-12-30T12:36:49.611Z",
+      "compare_url": "https://cpapcompare.com/parts/62900?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "62931",
+      "retailer": "CPAPSupplies.com",
+      "retailer_slug": "cpapsupplies",
+      "price_usd": 22,
+      "in_stock": true,
+      "matched_sku": "p_airfit_p10_pillows",
+      "checked_at_utc": "2026-12-30T12:36:39.211Z",
+      "compare_url": "https://cpapcompare.com/parts/62931?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "62931",
+      "retailer": "Lofta",
+      "retailer_slug": "lofta",
+      "price_usd": 22,
+      "in_stock": true,
+      "matched_sku": "MK-CU-RMD-AFP10-SZ-S",
+      "checked_at_utc": "2026-12-30T12:36:40.514Z",
+      "compare_url": "https://cpapcompare.com/parts/62931?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "62931",
+      "retailer": "The CPAP Shop",
+      "retailer_slug": "thecpapshop",
+      "price_usd": 22,
+      "in_stock": true,
+      "matched_sku": "MK-CU-RMD-AFP10-SZ-S",
+      "checked_at_utc": "2026-12-30T12:36:44.980Z",
+      "compare_url": "https://cpapcompare.com/parts/62931?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "62931",
+      "retailer": "ResMed eShop (US)",
+      "retailer_slug": "resmed-direct",
+      "price_usd": 22,
+      "in_stock": true,
+      "matched_sku": "62931",
+      "checked_at_utc": "2026-12-30T12:36:47.874Z",
+      "compare_url": "https://cpapcompare.com/parts/62931?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "62931",
+      "retailer": "MFI Medical",
+      "retailer_slug": "mfi-medical",
+      "price_usd": 31.99,
+      "in_stock": true,
+      "matched_sku": "REC-62931",
+      "checked_at_utc": "2026-12-30T12:36:49.093Z",
+      "compare_url": "https://cpapcompare.com/parts/62931?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "62932",
+      "retailer": "CPAPSupplies.com",
+      "retailer_slug": "cpapsupplies",
+      "price_usd": 22,
+      "in_stock": true,
+      "matched_sku": "p_airfit_p10_pillows",
+      "checked_at_utc": "2026-12-30T12:36:39.211Z",
+      "compare_url": "https://cpapcompare.com/parts/62932?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "62932",
+      "retailer": "Lofta",
+      "retailer_slug": "lofta",
+      "price_usd": 22,
+      "in_stock": true,
+      "matched_sku": "MK-CU-RMD-AFP10-SZ-M",
+      "checked_at_utc": "2026-12-30T12:36:40.514Z",
+      "compare_url": "https://cpapcompare.com/parts/62932?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "62932",
+      "retailer": "The CPAP Shop",
+      "retailer_slug": "thecpapshop",
+      "price_usd": 22,
+      "in_stock": true,
+      "matched_sku": "MK-CU-RMD-AFP10-SZ-M",
+      "checked_at_utc": "2026-12-30T12:36:44.980Z",
+      "compare_url": "https://cpapcompare.com/parts/62932?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "62932",
+      "retailer": "ResMed eShop (US)",
+      "retailer_slug": "resmed-direct",
+      "price_usd": 22,
+      "in_stock": true,
+      "matched_sku": "62932",
+      "checked_at_utc": "2026-12-30T12:36:47.874Z",
+      "compare_url": "https://cpapcompare.com/parts/62932?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "62933",
+      "retailer": "CPAPSupplies.com",
+      "retailer_slug": "cpapsupplies",
+      "price_usd": 22,
+      "in_stock": true,
+      "matched_sku": "p_airfit_p10_pillows",
+      "checked_at_utc": "2026-12-30T12:36:39.211Z",
+      "compare_url": "https://cpapcompare.com/parts/62933?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "62933",
+      "retailer": "Lofta",
+      "retailer_slug": "lofta",
+      "price_usd": 22,
+      "in_stock": true,
+      "matched_sku": "MK-CU-RMD-AFP10-SZ-LG",
+      "checked_at_utc": "2026-12-30T12:36:40.514Z",
+      "compare_url": "https://cpapcompare.com/parts/62933?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "62933",
+      "retailer": "The CPAP Shop",
+      "retailer_slug": "thecpapshop",
+      "price_usd": 22,
+      "in_stock": true,
+      "matched_sku": "MK-CU-RMD-AFP10-SZ-LG",
+      "checked_at_utc": "2026-12-30T12:36:44.980Z",
+      "compare_url": "https://cpapcompare.com/parts/62933?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "62933",
+      "retailer": "ResMed eShop (US)",
+      "retailer_slug": "resmed-direct",
+      "price_usd": 22,
+      "in_stock": true,
+      "matched_sku": "62933",
+      "checked_at_utc": "2026-12-30T12:36:47.874Z",
+      "compare_url": "https://cpapcompare.com/parts/62933?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "62933",
+      "retailer": "MFI Medical",
+      "retailer_slug": "mfi-medical",
+      "price_usd": 29,
+      "in_stock": true,
+      "matched_sku": "REC-62933",
+      "checked_at_utc": "2026-12-30T12:36:49.087Z",
+      "compare_url": "https://cpapcompare.com/parts/62933?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "62935",
+      "retailer": "CPAPSupplies.com",
+      "retailer_slug": "cpapsupplies",
+      "price_usd": 28,
+      "in_stock": true,
+      "matched_sku": "8509",
+      "checked_at_utc": "2026-12-30T12:36:39.215Z",
+      "compare_url": "https://cpapcompare.com/parts/62935?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "62935",
+      "retailer": "Lofta",
+      "retailer_slug": "lofta",
+      "price_usd": 28,
+      "in_stock": true,
+      "matched_sku": "MK-HG-RMD-AFP10-CO-BLU",
+      "checked_at_utc": "2026-12-30T12:36:40.530Z",
+      "compare_url": "https://cpapcompare.com/parts/62935?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "62935",
+      "retailer": "Direct Home Medical",
+      "retailer_slug": "directhomemedical",
+      "price_usd": 28,
+      "in_stock": true,
+      "matched_sku": "62935",
+      "checked_at_utc": "2026-12-30T12:36:41.976Z",
+      "compare_url": "https://cpapcompare.com/parts/62935?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "62935",
+      "retailer": "CPAPX",
+      "retailer_slug": "cpapx",
+      "price_usd": 28,
+      "in_stock": true,
+      "matched_sku": "62935",
+      "checked_at_utc": "2026-12-30T12:36:43.161Z",
+      "compare_url": "https://cpapcompare.com/parts/62935?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "62935",
+      "retailer": "The CPAP Shop",
+      "retailer_slug": "thecpapshop",
+      "price_usd": 28,
+      "in_stock": true,
+      "matched_sku": "MK-HG-RMD-AFP10-CO-BLU",
+      "checked_at_utc": "2026-12-30T12:36:45.124Z",
+      "compare_url": "https://cpapcompare.com/parts/62935?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "62935",
+      "retailer": "ResMed eShop (US)",
+      "retailer_slug": "resmed-direct",
+      "price_usd": 28,
+      "in_stock": true,
+      "matched_sku": "62935",
+      "checked_at_utc": "2026-12-30T12:36:47.991Z",
+      "compare_url": "https://cpapcompare.com/parts/62935?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "62935",
+      "retailer": "MFI Medical",
+      "retailer_slug": "mfi-medical",
+      "price_usd": 31.32,
+      "in_stock": false,
+      "matched_sku": "REC-62935",
+      "checked_at_utc": "2026-12-30T12:36:49.174Z",
+      "compare_url": "https://cpapcompare.com/parts/62935?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63000",
+      "retailer": "Lofta",
+      "retailer_slug": "lofta",
+      "price_usd": 159,
+      "in_stock": true,
+      "matched_sku": "MS-FF-RMD-ATF20-TP-CM-ST-ST-SZ-S",
+      "checked_at_utc": "2026-12-30T12:36:52.980Z",
+      "compare_url": "https://cpapcompare.com/parts/63000?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63000",
+      "retailer": "Direct Home Medical",
+      "retailer_slug": "directhomemedical",
+      "price_usd": 159,
+      "in_stock": true,
+      "matched_sku": "63000",
+      "checked_at_utc": "2026-12-30T12:36:53.685Z",
+      "compare_url": "https://cpapcompare.com/parts/63000?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63000",
+      "retailer": "CPAPX",
+      "retailer_slug": "cpapx",
+      "price_usd": 159,
+      "in_stock": true,
+      "matched_sku": "63000",
+      "checked_at_utc": "2026-12-30T12:36:54.284Z",
+      "compare_url": "https://cpapcompare.com/parts/63000?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63000",
+      "retailer": "MFI Medical",
+      "retailer_slug": "mfi-medical",
+      "price_usd": 209.99,
+      "in_stock": true,
+      "matched_sku": "REC-63000",
+      "checked_at_utc": "2026-12-30T12:36:52.391Z",
+      "compare_url": "https://cpapcompare.com/parts/63000?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63028",
+      "retailer": "CPAPSupplies.com",
+      "retailer_slug": "cpapsupplies",
+      "price_usd": 59,
+      "in_stock": true,
+      "matched_sku": "p_AT-F20-Cushion",
+      "checked_at_utc": "2026-12-30T12:36:39.206Z",
+      "compare_url": "https://cpapcompare.com/parts/63028?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63028",
+      "retailer": "Lofta",
+      "retailer_slug": "lofta",
+      "price_usd": 59,
+      "in_stock": true,
+      "matched_sku": "MK-CU-RMD-ATF20-SZ-S",
+      "checked_at_utc": "2026-12-30T12:36:40.273Z",
+      "compare_url": "https://cpapcompare.com/parts/63028?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63028",
+      "retailer": "Direct Home Medical",
+      "retailer_slug": "directhomemedical",
+      "price_usd": 59,
+      "in_stock": true,
+      "matched_sku": "63028",
+      "checked_at_utc": "2026-12-30T12:36:41.884Z",
+      "compare_url": "https://cpapcompare.com/parts/63028?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63028",
+      "retailer": "CPAPX",
+      "retailer_slug": "cpapx",
+      "price_usd": 59,
+      "in_stock": true,
+      "matched_sku": "63028",
+      "checked_at_utc": "2026-12-30T12:36:43.145Z",
+      "compare_url": "https://cpapcompare.com/parts/63028?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63028",
+      "retailer": "The CPAP Shop",
+      "retailer_slug": "thecpapshop",
+      "price_usd": 59,
+      "in_stock": true,
+      "matched_sku": "MK-CU-RMD-ATF20-SZ-S",
+      "checked_at_utc": "2026-12-30T12:36:44.717Z",
+      "compare_url": "https://cpapcompare.com/parts/63028?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63028",
+      "retailer": "ResMed eShop (US)",
+      "retailer_slug": "resmed-direct",
+      "price_usd": 59,
+      "in_stock": true,
+      "matched_sku": "63028",
+      "checked_at_utc": "2026-12-30T12:36:47.752Z",
+      "compare_url": "https://cpapcompare.com/parts/63028?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63028",
+      "retailer": "MFI Medical",
+      "retailer_slug": "mfi-medical",
+      "price_usd": 69,
+      "in_stock": true,
+      "matched_sku": "REC-63028",
+      "checked_at_utc": "2026-12-30T12:36:48.903Z",
+      "compare_url": "https://cpapcompare.com/parts/63028?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63029",
+      "retailer": "CPAPSupplies.com",
+      "retailer_slug": "cpapsupplies",
+      "price_usd": 59,
+      "in_stock": true,
+      "matched_sku": "p_AT-F20-Cushion",
+      "checked_at_utc": "2026-12-30T12:36:39.206Z",
+      "compare_url": "https://cpapcompare.com/parts/63029?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63029",
+      "retailer": "Lofta",
+      "retailer_slug": "lofta",
+      "price_usd": 59,
+      "in_stock": true,
+      "matched_sku": "MK-CU-RMD-ATF20-SZ-M",
+      "checked_at_utc": "2026-12-30T12:36:40.273Z",
+      "compare_url": "https://cpapcompare.com/parts/63029?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63029",
+      "retailer": "Direct Home Medical",
+      "retailer_slug": "directhomemedical",
+      "price_usd": 59,
+      "in_stock": true,
+      "matched_sku": "63029",
+      "checked_at_utc": "2026-12-30T12:36:41.884Z",
+      "compare_url": "https://cpapcompare.com/parts/63029?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63029",
+      "retailer": "CPAPX",
+      "retailer_slug": "cpapx",
+      "price_usd": 59,
+      "in_stock": true,
+      "matched_sku": "63029",
+      "checked_at_utc": "2026-12-30T12:36:43.145Z",
+      "compare_url": "https://cpapcompare.com/parts/63029?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63029",
+      "retailer": "The CPAP Shop",
+      "retailer_slug": "thecpapshop",
+      "price_usd": 59,
+      "in_stock": true,
+      "matched_sku": "MK-CU-RMD-ATF20-SZ-M",
+      "checked_at_utc": "2026-12-30T12:36:44.717Z",
+      "compare_url": "https://cpapcompare.com/parts/63029?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63029",
+      "retailer": "ResMed eShop (US)",
+      "retailer_slug": "resmed-direct",
+      "price_usd": 59,
+      "in_stock": true,
+      "matched_sku": "63029",
+      "checked_at_utc": "2026-12-30T12:36:47.752Z",
+      "compare_url": "https://cpapcompare.com/parts/63029?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63029",
+      "retailer": "MFI Medical",
+      "retailer_slug": "mfi-medical",
+      "price_usd": 68.99,
+      "in_stock": true,
+      "matched_sku": "REC-63029",
+      "checked_at_utc": "2026-12-30T12:36:48.909Z",
+      "compare_url": "https://cpapcompare.com/parts/63029?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63030",
+      "retailer": "CPAPSupplies.com",
+      "retailer_slug": "cpapsupplies",
+      "price_usd": 59,
+      "in_stock": true,
+      "matched_sku": "p_AT-F20-Cushion",
+      "checked_at_utc": "2026-12-30T12:36:39.206Z",
+      "compare_url": "https://cpapcompare.com/parts/63030?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63030",
+      "retailer": "Lofta",
+      "retailer_slug": "lofta",
+      "price_usd": 59,
+      "in_stock": true,
+      "matched_sku": "MK-CU-RMD-ATF20-SZ-LG",
+      "checked_at_utc": "2026-12-30T12:36:40.273Z",
+      "compare_url": "https://cpapcompare.com/parts/63030?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63030",
+      "retailer": "Direct Home Medical",
+      "retailer_slug": "directhomemedical",
+      "price_usd": 59,
+      "in_stock": true,
+      "matched_sku": "63030",
+      "checked_at_utc": "2026-12-30T12:36:41.884Z",
+      "compare_url": "https://cpapcompare.com/parts/63030?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63030",
+      "retailer": "CPAPX",
+      "retailer_slug": "cpapx",
+      "price_usd": 59,
+      "in_stock": true,
+      "matched_sku": "63030",
+      "checked_at_utc": "2026-12-30T12:36:43.145Z",
+      "compare_url": "https://cpapcompare.com/parts/63030?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63030",
+      "retailer": "The CPAP Shop",
+      "retailer_slug": "thecpapshop",
+      "price_usd": 59,
+      "in_stock": true,
+      "matched_sku": "MK-CU-RMD-ATF20-SZ-LG",
+      "checked_at_utc": "2026-12-30T12:36:44.717Z",
+      "compare_url": "https://cpapcompare.com/parts/63030?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63030",
+      "retailer": "ResMed eShop (US)",
+      "retailer_slug": "resmed-direct",
+      "price_usd": 59,
+      "in_stock": true,
+      "matched_sku": "63030",
+      "checked_at_utc": "2026-12-30T12:36:47.752Z",
+      "compare_url": "https://cpapcompare.com/parts/63030?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63030",
+      "retailer": "MFI Medical",
+      "retailer_slug": "mfi-medical",
+      "price_usd": 69,
+      "in_stock": true,
+      "matched_sku": "REC-63030",
+      "checked_at_utc": "2026-12-30T12:36:48.992Z",
+      "compare_url": "https://cpapcompare.com/parts/63030?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63334",
+      "retailer": "CPAPSupplies.com",
+      "retailer_slug": "cpapsupplies",
+      "price_usd": 128,
+      "in_stock": true,
+      "matched_sku": "pb_AFit-F30i-FFM",
+      "checked_at_utc": "2026-12-30T12:36:49.533Z",
+      "compare_url": "https://cpapcompare.com/parts/63334?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63334",
+      "retailer": "Lofta",
+      "retailer_slug": "lofta",
+      "price_usd": 159,
+      "in_stock": true,
+      "matched_sku": "MS-FF-RMD-AFF30i-TP-CM-CS-M-FS-LG",
+      "checked_at_utc": "2026-12-30T12:36:50.343Z",
+      "compare_url": "https://cpapcompare.com/parts/63334?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63334",
+      "retailer": "Direct Home Medical",
+      "retailer_slug": "directhomemedical",
+      "price_usd": 159,
+      "in_stock": true,
+      "matched_sku": "63334",
+      "checked_at_utc": "2026-12-30T12:36:51.319Z",
+      "compare_url": "https://cpapcompare.com/parts/63334?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63334",
+      "retailer": "CPAPX",
+      "retailer_slug": "cpapx",
+      "price_usd": 159,
+      "in_stock": true,
+      "matched_sku": "63334",
+      "checked_at_utc": "2026-12-30T12:36:52.148Z",
+      "compare_url": "https://cpapcompare.com/parts/63334?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63334",
+      "retailer": "MFI Medical",
+      "retailer_slug": "mfi-medical",
+      "price_usd": 203.73,
+      "in_stock": true,
+      "matched_sku": "REC-63334",
+      "checked_at_utc": "2026-12-30T12:36:49.423Z",
+      "compare_url": "https://cpapcompare.com/parts/63334?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63401",
+      "retailer": "CPAPSupplies.com",
+      "retailer_slug": "cpapsupplies",
+      "price_usd": 124,
+      "in_stock": true,
+      "matched_sku": "pb_AF-F20-FFM",
+      "checked_at_utc": "2026-12-30T12:36:49.572Z",
+      "compare_url": "https://cpapcompare.com/parts/63401?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63401",
+      "retailer": "Lofta",
+      "retailer_slug": "lofta",
+      "price_usd": 155,
+      "in_stock": true,
+      "matched_sku": "MS-FF-RMD-AFF20-TP-CM-ST-ST-SZ-M",
+      "checked_at_utc": "2026-12-30T12:36:40.629Z",
+      "compare_url": "https://cpapcompare.com/parts/63401?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63401",
+      "retailer": "Direct Home Medical",
+      "retailer_slug": "directhomemedical",
+      "price_usd": 155,
+      "in_stock": true,
+      "matched_sku": "63401",
+      "checked_at_utc": "2026-12-30T12:36:42.186Z",
+      "compare_url": "https://cpapcompare.com/parts/63401?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63401",
+      "retailer": "The CPAP Shop",
+      "retailer_slug": "thecpapshop",
+      "price_usd": 155,
+      "in_stock": true,
+      "matched_sku": "MS-FF-RMD-AFF20-TP-CM-ST-ST-SZ-M",
+      "checked_at_utc": "2026-12-30T12:36:45.478Z",
+      "compare_url": "https://cpapcompare.com/parts/63401?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63401",
+      "retailer": "ResMed eShop (US)",
+      "retailer_slug": "resmed-direct",
+      "price_usd": 155,
+      "in_stock": true,
+      "matched_sku": "63401",
+      "checked_at_utc": "2026-12-30T12:36:48.037Z",
+      "compare_url": "https://cpapcompare.com/parts/63401?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63401",
+      "retailer": "MFI Medical",
+      "retailer_slug": "mfi-medical",
+      "price_usd": 331.1,
+      "in_stock": true,
+      "matched_sku": "REC-63401",
+      "checked_at_utc": "2026-12-30T12:36:49.280Z",
+      "compare_url": "https://cpapcompare.com/parts/63401?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63467",
+      "retailer": "CPAPSupplies.com",
+      "retailer_slug": "cpapsupplies",
+      "price_usd": 54,
+      "in_stock": true,
+      "matched_sku": "p_AFit-F20-cushion",
+      "checked_at_utc": "2026-12-30T12:36:39.202Z",
+      "compare_url": "https://cpapcompare.com/parts/63467?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63467",
+      "retailer": "Lofta",
+      "retailer_slug": "lofta",
+      "price_usd": 54,
+      "in_stock": true,
+      "matched_sku": "MK-CU-RMD-AFF20-SZ-S",
+      "checked_at_utc": "2026-12-30T12:36:40.264Z",
+      "compare_url": "https://cpapcompare.com/parts/63467?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63467",
+      "retailer": "Direct Home Medical",
+      "retailer_slug": "directhomemedical",
+      "price_usd": 54,
+      "in_stock": true,
+      "matched_sku": "63467",
+      "checked_at_utc": "2026-12-30T12:36:41.870Z",
+      "compare_url": "https://cpapcompare.com/parts/63467?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63467",
+      "retailer": "The CPAP Shop",
+      "retailer_slug": "thecpapshop",
+      "price_usd": 54,
+      "in_stock": true,
+      "matched_sku": "MK-CU-RMD-AFF20-SZ-S",
+      "checked_at_utc": "2026-12-30T12:36:44.706Z",
+      "compare_url": "https://cpapcompare.com/parts/63467?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63467",
+      "retailer": "ResMed eShop (US)",
+      "retailer_slug": "resmed-direct",
+      "price_usd": 54,
+      "in_stock": true,
+      "matched_sku": "63467",
+      "checked_at_utc": "2026-12-30T12:36:47.692Z",
+      "compare_url": "https://cpapcompare.com/parts/63467?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63467",
+      "retailer": "MFI Medical",
+      "retailer_slug": "mfi-medical",
+      "price_usd": 62.99,
+      "in_stock": true,
+      "matched_sku": "REC-63467",
+      "checked_at_utc": "2026-12-30T12:36:48.714Z",
+      "compare_url": "https://cpapcompare.com/parts/63467?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63468",
+      "retailer": "CPAPSupplies.com",
+      "retailer_slug": "cpapsupplies",
+      "price_usd": 54,
+      "in_stock": true,
+      "matched_sku": "p_AFit-F20-cushion",
+      "checked_at_utc": "2026-12-30T12:36:39.202Z",
+      "compare_url": "https://cpapcompare.com/parts/63468?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63468",
+      "retailer": "Lofta",
+      "retailer_slug": "lofta",
+      "price_usd": 54,
+      "in_stock": true,
+      "matched_sku": "MK-CU-RMD-AFF20-SZ-M",
+      "checked_at_utc": "2026-12-30T12:36:40.264Z",
+      "compare_url": "https://cpapcompare.com/parts/63468?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63468",
+      "retailer": "Direct Home Medical",
+      "retailer_slug": "directhomemedical",
+      "price_usd": 54,
+      "in_stock": true,
+      "matched_sku": "63468",
+      "checked_at_utc": "2026-12-30T12:36:41.870Z",
+      "compare_url": "https://cpapcompare.com/parts/63468?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63468",
+      "retailer": "The CPAP Shop",
+      "retailer_slug": "thecpapshop",
+      "price_usd": 54,
+      "in_stock": true,
+      "matched_sku": "MK-CU-RMD-AFF20-SZ-M",
+      "checked_at_utc": "2026-12-30T12:36:44.706Z",
+      "compare_url": "https://cpapcompare.com/parts/63468?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63468",
+      "retailer": "ResMed eShop (US)",
+      "retailer_slug": "resmed-direct",
+      "price_usd": 54,
+      "in_stock": true,
+      "matched_sku": "63468",
+      "checked_at_utc": "2026-12-30T12:36:47.692Z",
+      "compare_url": "https://cpapcompare.com/parts/63468?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63468",
+      "retailer": "MFI Medical",
+      "retailer_slug": "mfi-medical",
+      "price_usd": 63.99,
+      "in_stock": true,
+      "matched_sku": "REC-63468",
+      "checked_at_utc": "2026-12-30T12:36:48.788Z",
+      "compare_url": "https://cpapcompare.com/parts/63468?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63469",
+      "retailer": "CPAPSupplies.com",
+      "retailer_slug": "cpapsupplies",
+      "price_usd": 54,
+      "in_stock": true,
+      "matched_sku": "p_AFit-F20-cushion",
+      "checked_at_utc": "2026-12-30T12:36:39.202Z",
+      "compare_url": "https://cpapcompare.com/parts/63469?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63469",
+      "retailer": "Lofta",
+      "retailer_slug": "lofta",
+      "price_usd": 54,
+      "in_stock": true,
+      "matched_sku": "MK-CU-RMD-AFF20-SZ-LG",
+      "checked_at_utc": "2026-12-30T12:36:40.264Z",
+      "compare_url": "https://cpapcompare.com/parts/63469?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63469",
+      "retailer": "Direct Home Medical",
+      "retailer_slug": "directhomemedical",
+      "price_usd": 54,
+      "in_stock": true,
+      "matched_sku": "63469",
+      "checked_at_utc": "2026-12-30T12:36:41.870Z",
+      "compare_url": "https://cpapcompare.com/parts/63469?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63469",
+      "retailer": "The CPAP Shop",
+      "retailer_slug": "thecpapshop",
+      "price_usd": 54,
+      "in_stock": true,
+      "matched_sku": "MK-CU-RMD-AFF20-SZ-LG",
+      "checked_at_utc": "2026-12-30T12:36:44.706Z",
+      "compare_url": "https://cpapcompare.com/parts/63469?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63469",
+      "retailer": "ResMed eShop (US)",
+      "retailer_slug": "resmed-direct",
+      "price_usd": 54,
+      "in_stock": true,
+      "matched_sku": "63469",
+      "checked_at_utc": "2026-12-30T12:36:47.692Z",
+      "compare_url": "https://cpapcompare.com/parts/63469?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63469",
+      "retailer": "MFI Medical",
+      "retailer_slug": "mfi-medical",
+      "price_usd": 63.99,
+      "in_stock": true,
+      "matched_sku": "REC-63469",
+      "checked_at_utc": "2026-12-30T12:36:48.900Z",
+      "compare_url": "https://cpapcompare.com/parts/63469?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63471",
+      "retailer": "Lofta",
+      "retailer_slug": "lofta",
+      "price_usd": 34,
+      "in_stock": true,
+      "matched_sku": "MK-HG-RMD-AFF20-SZ-ST-CO-BLU",
+      "checked_at_utc": "2026-12-30T12:36:40.392Z",
+      "compare_url": "https://cpapcompare.com/parts/63471?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63471",
+      "retailer": "The CPAP Shop",
+      "retailer_slug": "thecpapshop",
+      "price_usd": 34,
+      "in_stock": true,
+      "matched_sku": "MK-HG-RMD-AFF20-SZ-ST-CO-BLU",
+      "checked_at_utc": "2026-12-30T12:36:44.988Z",
+      "compare_url": "https://cpapcompare.com/parts/63471?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63471",
+      "retailer": "ResMed eShop (US)",
+      "retailer_slug": "resmed-direct",
+      "price_usd": 34,
+      "in_stock": true,
+      "matched_sku": "63471",
+      "checked_at_utc": "2026-12-30T12:36:47.754Z",
+      "compare_url": "https://cpapcompare.com/parts/63471?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63471",
+      "retailer": "MFI Medical",
+      "retailer_slug": "mfi-medical",
+      "price_usd": 41.99,
+      "in_stock": true,
+      "matched_sku": "REC-63471",
+      "checked_at_utc": "2026-12-30T12:36:49.151Z",
+      "compare_url": "https://cpapcompare.com/parts/63471?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63494",
+      "retailer": "Direct Home Medical",
+      "retailer_slug": "directhomemedical",
+      "price_usd": 19.95,
+      "in_stock": true,
+      "matched_sku": "63494",
+      "checked_at_utc": "2026-12-30T12:36:41.907Z",
+      "compare_url": "https://cpapcompare.com/parts/63494?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63494",
+      "retailer": "ResMed eShop (US)",
+      "retailer_slug": "resmed-direct",
+      "price_usd": 20,
+      "in_stock": true,
+      "matched_sku": "63494",
+      "checked_at_utc": "2026-12-30T12:36:47.861Z",
+      "compare_url": "https://cpapcompare.com/parts/63494?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63494",
+      "retailer": "Lofta",
+      "retailer_slug": "lofta",
+      "price_usd": 23.99,
+      "in_stock": true,
+      "matched_sku": "MK-MK-RMD-F20",
+      "checked_at_utc": "2026-12-30T12:36:40.404Z",
+      "compare_url": "https://cpapcompare.com/parts/63494?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63501",
+      "retailer": "CPAPSupplies.com",
+      "retailer_slug": "cpapsupplies",
+      "price_usd": 74,
+      "in_stock": true,
+      "matched_sku": "pb_63501",
+      "checked_at_utc": "2026-12-30T12:36:49.568Z",
+      "compare_url": "https://cpapcompare.com/parts/63501?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63501",
+      "retailer": "Lofta",
+      "retailer_slug": "lofta",
+      "price_usd": 105,
+      "in_stock": true,
+      "matched_sku": "MS-NS-RMD-AFN20-TP-CM-ST-ST-SZ-M",
+      "checked_at_utc": "2026-12-30T12:36:40.618Z",
+      "compare_url": "https://cpapcompare.com/parts/63501?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63501",
+      "retailer": "Direct Home Medical",
+      "retailer_slug": "directhomemedical",
+      "price_usd": 105,
+      "in_stock": true,
+      "matched_sku": "63501",
+      "checked_at_utc": "2026-12-30T12:36:42.113Z",
+      "compare_url": "https://cpapcompare.com/parts/63501?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63501",
+      "retailer": "The CPAP Shop",
+      "retailer_slug": "thecpapshop",
+      "price_usd": 105,
+      "in_stock": true,
+      "matched_sku": "MS-NS-RMD-AFN20-TP-CM-ST-ST-SZ-M",
+      "checked_at_utc": "2026-12-30T12:36:45.222Z",
+      "compare_url": "https://cpapcompare.com/parts/63501?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63501",
+      "retailer": "ResMed eShop (US)",
+      "retailer_slug": "resmed-direct",
+      "price_usd": 105,
+      "in_stock": true,
+      "matched_sku": "63501",
+      "checked_at_utc": "2026-12-30T12:36:48.002Z",
+      "compare_url": "https://cpapcompare.com/parts/63501?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63501",
+      "retailer": "MFI Medical",
+      "retailer_slug": "mfi-medical",
+      "price_usd": 213.76,
+      "in_stock": true,
+      "matched_sku": "REC-63501",
+      "checked_at_utc": "2026-12-30T12:36:49.302Z",
+      "compare_url": "https://cpapcompare.com/parts/63501?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63550",
+      "retailer": "CPAPSupplies.com",
+      "retailer_slug": "cpapsupplies",
+      "price_usd": 34,
+      "in_stock": true,
+      "matched_sku": "p_AirFit-N20-Cushion",
+      "checked_at_utc": "2026-12-30T12:36:39.193Z",
+      "compare_url": "https://cpapcompare.com/parts/63550?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63550",
+      "retailer": "Lofta",
+      "retailer_slug": "lofta",
+      "price_usd": 34,
+      "in_stock": true,
+      "matched_sku": "MK-CU-RMD-AFN20-SZ-S",
+      "checked_at_utc": "2026-12-30T12:36:40.198Z",
+      "compare_url": "https://cpapcompare.com/parts/63550?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63550",
+      "retailer": "Direct Home Medical",
+      "retailer_slug": "directhomemedical",
+      "price_usd": 34,
+      "in_stock": true,
+      "matched_sku": "63550",
+      "checked_at_utc": "2026-12-30T12:36:41.676Z",
+      "compare_url": "https://cpapcompare.com/parts/63550?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63550",
+      "retailer": "The CPAP Shop",
+      "retailer_slug": "thecpapshop",
+      "price_usd": 34,
+      "in_stock": true,
+      "matched_sku": "MK-CU-RMD-AFN20-SZ-S",
+      "checked_at_utc": "2026-12-30T12:36:44.554Z",
+      "compare_url": "https://cpapcompare.com/parts/63550?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63550",
+      "retailer": "ResMed eShop (US)",
+      "retailer_slug": "resmed-direct",
+      "price_usd": 34,
+      "in_stock": true,
+      "matched_sku": "63550",
+      "checked_at_utc": "2026-12-30T12:36:47.566Z",
+      "compare_url": "https://cpapcompare.com/parts/63550?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63550",
+      "retailer": "MFI Medical",
+      "retailer_slug": "mfi-medical",
+      "price_usd": 79.95,
+      "in_stock": true,
+      "matched_sku": "REC-63550",
+      "checked_at_utc": "2026-12-30T12:36:48.559Z",
+      "compare_url": "https://cpapcompare.com/parts/63550?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63551",
+      "retailer": "CPAPSupplies.com",
+      "retailer_slug": "cpapsupplies",
+      "price_usd": 34,
+      "in_stock": true,
+      "matched_sku": "p_AirFit-N20-Cushion",
+      "checked_at_utc": "2026-12-30T12:36:39.193Z",
+      "compare_url": "https://cpapcompare.com/parts/63551?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63551",
+      "retailer": "Lofta",
+      "retailer_slug": "lofta",
+      "price_usd": 34,
+      "in_stock": true,
+      "matched_sku": "MK-CU-RMD-AFN20-SZ-M",
+      "checked_at_utc": "2026-12-30T12:36:40.198Z",
+      "compare_url": "https://cpapcompare.com/parts/63551?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63551",
+      "retailer": "Direct Home Medical",
+      "retailer_slug": "directhomemedical",
+      "price_usd": 34,
+      "in_stock": true,
+      "matched_sku": "63551",
+      "checked_at_utc": "2026-12-30T12:36:41.676Z",
+      "compare_url": "https://cpapcompare.com/parts/63551?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63551",
+      "retailer": "The CPAP Shop",
+      "retailer_slug": "thecpapshop",
+      "price_usd": 34,
+      "in_stock": true,
+      "matched_sku": "MK-CU-RMD-AFN20-SZ-M",
+      "checked_at_utc": "2026-12-30T12:36:44.554Z",
+      "compare_url": "https://cpapcompare.com/parts/63551?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63551",
+      "retailer": "ResMed eShop (US)",
+      "retailer_slug": "resmed-direct",
+      "price_usd": 34,
+      "in_stock": true,
+      "matched_sku": "63551",
+      "checked_at_utc": "2026-12-30T12:36:47.566Z",
+      "compare_url": "https://cpapcompare.com/parts/63551?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63551",
+      "retailer": "MFI Medical",
+      "retailer_slug": "mfi-medical",
+      "price_usd": 79.95,
+      "in_stock": true,
+      "matched_sku": "REC-63551",
+      "checked_at_utc": "2026-12-30T12:36:48.597Z",
+      "compare_url": "https://cpapcompare.com/parts/63551?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63552",
+      "retailer": "CPAPSupplies.com",
+      "retailer_slug": "cpapsupplies",
+      "price_usd": 34,
+      "in_stock": true,
+      "matched_sku": "p_AirFit-N20-Cushion",
+      "checked_at_utc": "2026-12-30T12:36:39.193Z",
+      "compare_url": "https://cpapcompare.com/parts/63552?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63552",
+      "retailer": "Lofta",
+      "retailer_slug": "lofta",
+      "price_usd": 34,
+      "in_stock": true,
+      "matched_sku": "MK-CU-RMD-AFN20-SZ-LG",
+      "checked_at_utc": "2026-12-30T12:36:40.198Z",
+      "compare_url": "https://cpapcompare.com/parts/63552?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63552",
+      "retailer": "Direct Home Medical",
+      "retailer_slug": "directhomemedical",
+      "price_usd": 34,
+      "in_stock": true,
+      "matched_sku": "63552",
+      "checked_at_utc": "2026-12-30T12:36:41.676Z",
+      "compare_url": "https://cpapcompare.com/parts/63552?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63552",
+      "retailer": "The CPAP Shop",
+      "retailer_slug": "thecpapshop",
+      "price_usd": 34,
+      "in_stock": true,
+      "matched_sku": "MK-CU-RMD-AFN20-SZ-LG",
+      "checked_at_utc": "2026-12-30T12:36:44.554Z",
+      "compare_url": "https://cpapcompare.com/parts/63552?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63552",
+      "retailer": "ResMed eShop (US)",
+      "retailer_slug": "resmed-direct",
+      "price_usd": 34,
+      "in_stock": true,
+      "matched_sku": "63552",
+      "checked_at_utc": "2026-12-30T12:36:47.566Z",
+      "compare_url": "https://cpapcompare.com/parts/63552?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63552",
+      "retailer": "MFI Medical",
+      "retailer_slug": "mfi-medical",
+      "price_usd": 79.95,
+      "in_stock": true,
+      "matched_sku": "REC-63552",
+      "checked_at_utc": "2026-12-30T12:36:48.660Z",
+      "compare_url": "https://cpapcompare.com/parts/63552?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63561",
+      "retailer": "CPAPSupplies.com",
+      "retailer_slug": "cpapsupplies",
+      "price_usd": 34,
+      "in_stock": true,
+      "matched_sku": "p_AirFit-AirTouch-N20-HG",
+      "checked_at_utc": "2026-12-30T12:36:39.200Z",
+      "compare_url": "https://cpapcompare.com/parts/63561?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63561",
+      "retailer": "Lofta",
+      "retailer_slug": "lofta",
+      "price_usd": 34,
+      "in_stock": true,
+      "matched_sku": "MK-HG-RMD-AFN20-SZ-ST-CO-BLU",
+      "checked_at_utc": "2026-12-30T12:36:40.249Z",
+      "compare_url": "https://cpapcompare.com/parts/63561?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63561",
+      "retailer": "Direct Home Medical",
+      "retailer_slug": "directhomemedical",
+      "price_usd": 34,
+      "in_stock": true,
+      "matched_sku": "63561",
+      "checked_at_utc": "2026-12-30T12:36:41.638Z",
+      "compare_url": "https://cpapcompare.com/parts/63561?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63561",
+      "retailer": "The CPAP Shop",
+      "retailer_slug": "thecpapshop",
+      "price_usd": 34,
+      "in_stock": true,
+      "matched_sku": "MK-HG-RMD-AFN20-SZ-ST-CO-BLU",
+      "checked_at_utc": "2026-12-30T12:36:44.549Z",
+      "compare_url": "https://cpapcompare.com/parts/63561?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63561",
+      "retailer": "ResMed eShop (US)",
+      "retailer_slug": "resmed-direct",
+      "price_usd": 34,
+      "in_stock": true,
+      "matched_sku": "63561",
+      "checked_at_utc": "2026-12-30T12:36:47.576Z",
+      "compare_url": "https://cpapcompare.com/parts/63561?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63561",
+      "retailer": "MFI Medical",
+      "retailer_slug": "mfi-medical",
+      "price_usd": 37.19,
+      "in_stock": true,
+      "matched_sku": "REC-63561",
+      "checked_at_utc": "2026-12-30T12:36:48.656Z",
+      "compare_url": "https://cpapcompare.com/parts/63561?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63800",
+      "retailer": "CPAPSupplies.com",
+      "retailer_slug": "cpapsupplies",
+      "price_usd": 84,
+      "in_stock": true,
+      "matched_sku": "pb_N30i-HG-FA",
+      "checked_at_utc": "2026-12-30T12:36:49.554Z",
+      "compare_url": "https://cpapcompare.com/parts/63800?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63800",
+      "retailer": "MFI Medical",
+      "retailer_slug": "mfi-medical",
+      "price_usd": 115,
+      "in_stock": true,
+      "matched_sku": "REC-63805",
+      "checked_at_utc": "2026-12-30T12:36:49.492Z",
+      "compare_url": "https://cpapcompare.com/parts/63800?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63800",
+      "retailer": "Lofta",
+      "retailer_slug": "lofta",
+      "price_usd": 115,
+      "in_stock": true,
+      "matched_sku": "MS-NS-RMD-AFN30i-TP-CM-CS-FP-FS-ST",
+      "checked_at_utc": "2026-12-30T12:36:50.706Z",
+      "compare_url": "https://cpapcompare.com/parts/63800?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63800",
+      "retailer": "Direct Home Medical",
+      "retailer_slug": "directhomemedical",
+      "price_usd": 115,
+      "in_stock": true,
+      "matched_sku": "63800",
+      "checked_at_utc": "2026-12-30T12:36:51.737Z",
+      "compare_url": "https://cpapcompare.com/parts/63800?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63800",
+      "retailer": "CPAPX",
+      "retailer_slug": "cpapx",
+      "price_usd": 115,
+      "in_stock": true,
+      "matched_sku": "63800",
+      "checked_at_utc": "2026-12-30T12:36:52.193Z",
+      "compare_url": "https://cpapcompare.com/parts/63800?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63850",
+      "retailer": "CPAPSupplies.com",
+      "retailer_slug": "cpapsupplies",
+      "price_usd": 84,
+      "in_stock": true,
+      "matched_sku": "pb_63851",
+      "checked_at_utc": "2026-12-30T12:36:49.547Z",
+      "compare_url": "https://cpapcompare.com/parts/63850?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63850",
+      "retailer": "Lofta",
+      "retailer_slug": "lofta",
+      "price_usd": 115,
+      "in_stock": true,
+      "matched_sku": "MS-NP-RMD-AFP30i-TP-CM-CS-FP-FS-ST",
+      "checked_at_utc": "2026-12-30T12:36:50.745Z",
+      "compare_url": "https://cpapcompare.com/parts/63850?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63850",
+      "retailer": "Direct Home Medical",
+      "retailer_slug": "directhomemedical",
+      "price_usd": 115,
+      "in_stock": true,
+      "matched_sku": "63850",
+      "checked_at_utc": "2026-12-30T12:36:51.332Z",
+      "compare_url": "https://cpapcompare.com/parts/63850?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63850",
+      "retailer": "CPAPX",
+      "retailer_slug": "cpapx",
+      "price_usd": 115,
+      "in_stock": true,
+      "matched_sku": "63850",
+      "checked_at_utc": "2026-12-30T12:36:52.084Z",
+      "compare_url": "https://cpapcompare.com/parts/63850?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "63850",
+      "retailer": "MFI Medical",
+      "retailer_slug": "mfi-medical",
+      "price_usd": 140,
+      "in_stock": true,
+      "matched_sku": "REC-63850",
+      "checked_at_utc": "2026-12-30T12:36:49.471Z",
+      "compare_url": "https://cpapcompare.com/parts/63850?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "64601",
+      "retailer": "CPAPSupplies.com",
+      "retailer_slug": "cpapsupplies",
+      "price_usd": 124,
+      "in_stock": true,
+      "matched_sku": "pb_AirFit-F40",
+      "checked_at_utc": "2026-12-30T12:36:49.550Z",
+      "compare_url": "https://cpapcompare.com/parts/64601?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "64601",
+      "retailer": "Lofta",
+      "retailer_slug": "lofta",
+      "price_usd": 155,
+      "in_stock": true,
+      "matched_sku": "MS-FF-RMD-AFF40-CS-M-FS-ST",
+      "checked_at_utc": "2026-12-30T12:36:50.215Z",
+      "compare_url": "https://cpapcompare.com/parts/64601?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "64601",
+      "retailer": "Direct Home Medical",
+      "retailer_slug": "directhomemedical",
+      "price_usd": 155,
+      "in_stock": true,
+      "matched_sku": "64601",
+      "checked_at_utc": "2026-12-30T12:36:51.162Z",
+      "compare_url": "https://cpapcompare.com/parts/64601?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "64601",
+      "retailer": "CPAPX",
+      "retailer_slug": "cpapx",
+      "price_usd": 155,
+      "in_stock": true,
+      "matched_sku": "64601",
+      "checked_at_utc": "2026-12-30T12:36:52.045Z",
+      "compare_url": "https://cpapcompare.com/parts/64601?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "64601",
+      "retailer": "MFI Medical",
+      "retailer_slug": "mfi-medical",
+      "price_usd": 289.95,
+      "in_stock": true,
+      "matched_sku": "REC-64603",
+      "checked_at_utc": "2026-12-30T12:36:49.420Z",
+      "compare_url": "https://cpapcompare.com/parts/64601?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "EVF1XMLA",
+      "retailer": "CPAPSupplies.com",
+      "retailer_slug": "cpapsupplies",
+      "price_usd": 97,
+      "in_stock": false,
+      "matched_sku": "pb_evora_full_face",
+      "checked_at_utc": "2026-12-30T12:36:52.628Z",
+      "compare_url": "https://cpapcompare.com/parts/EVF1XMLA?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "EVF1XMLA",
+      "retailer": "Lofta",
+      "retailer_slug": "lofta",
+      "price_usd": 149,
+      "in_stock": true,
+      "matched_sku": "MS-FF-FNP-EVO-SZ-FP",
+      "checked_at_utc": "2026-12-30T12:36:53.231Z",
+      "compare_url": "https://cpapcompare.com/parts/EVF1XMLA?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "EVF1XMLA",
+      "retailer": "Direct Home Medical",
+      "retailer_slug": "directhomemedical",
+      "price_usd": 149,
+      "in_stock": true,
+      "matched_sku": "EVF1XMLA",
+      "checked_at_utc": "2026-12-30T12:36:53.866Z",
+      "compare_url": "https://cpapcompare.com/parts/EVF1XMLA?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "EVF1XMLA",
+      "retailer": "CPAPX",
+      "retailer_slug": "cpapx",
+      "price_usd": 149,
+      "in_stock": true,
+      "matched_sku": "EVF1XMLA",
+      "checked_at_utc": "2026-12-30T12:36:54.790Z",
+      "compare_url": "https://cpapcompare.com/parts/EVF1XMLA?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "EVF1XMLA",
+      "retailer": "MFI Medical",
+      "retailer_slug": "mfi-medical",
+      "price_usd": 286.67,
+      "in_stock": true,
+      "matched_sku": "FPA-EVF1XMLA",
+      "checked_at_utc": "2026-12-30T12:36:52.587Z",
+      "compare_url": "https://cpapcompare.com/parts/EVF1XMLA?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "SLN1MA",
+      "retailer": "CPAPSupplies.com",
+      "retailer_slug": "cpapsupplies",
+      "price_usd": 78,
+      "in_stock": false,
+      "matched_sku": "pb_FP-Solo-Mask",
+      "checked_at_utc": "2026-12-30T12:36:52.615Z",
+      "compare_url": "https://cpapcompare.com/parts/SLN1MA?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "SLN1MA",
+      "retailer": "Lofta",
+      "retailer_slug": "lofta",
+      "price_usd": 119,
+      "in_stock": true,
+      "matched_sku": "MS-NS-FNP-SLN-SZ-M",
+      "checked_at_utc": "2026-12-30T12:36:52.955Z",
+      "compare_url": "https://cpapcompare.com/parts/SLN1MA?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "SLN1MA",
+      "retailer": "Direct Home Medical",
+      "retailer_slug": "directhomemedical",
+      "price_usd": 119,
+      "in_stock": true,
+      "matched_sku": "SLN1MA",
+      "checked_at_utc": "2026-12-30T12:36:53.662Z",
+      "compare_url": "https://cpapcompare.com/parts/SLN1MA?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "SLN1MA",
+      "retailer": "CPAPX",
+      "retailer_slug": "cpapx",
+      "price_usd": 119,
+      "in_stock": true,
+      "matched_sku": "SLN1MA",
+      "checked_at_utc": "2026-12-30T12:36:54.391Z",
+      "compare_url": "https://cpapcompare.com/parts/SLN1MA?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "SLN1MA",
+      "retailer": "MFI Medical",
+      "retailer_slug": "mfi-medical",
+      "price_usd": 173.17,
+      "in_stock": true,
+      "matched_sku": "FPA-SLN1MA",
+      "checked_at_utc": "2026-12-30T12:36:52.564Z",
+      "compare_url": "https://cpapcompare.com/parts/SLN1MA?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "VIT1SMLA",
+      "retailer": "Lofta",
+      "retailer_slug": "lofta",
+      "price_usd": 149,
+      "in_stock": true,
+      "matched_sku": "MS-FF-FNP-VTRA-TP-CM-SZ-FP",
+      "checked_at_utc": "2026-12-30T12:36:53.156Z",
+      "compare_url": "https://cpapcompare.com/parts/VIT1SMLA?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "VIT1SMLA",
+      "retailer": "Direct Home Medical",
+      "retailer_slug": "directhomemedical",
+      "price_usd": 149,
+      "in_stock": true,
+      "matched_sku": "VIT1SMLA",
+      "checked_at_utc": "2026-12-30T12:36:53.992Z",
+      "compare_url": "https://cpapcompare.com/parts/VIT1SMLA?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "VIT1SMLA",
+      "retailer": "CPAPX",
+      "retailer_slug": "cpapx",
+      "price_usd": 149,
+      "in_stock": true,
+      "matched_sku": "VIT1SMLA",
+      "checked_at_utc": "2026-12-30T12:36:54.788Z",
+      "compare_url": "https://cpapcompare.com/parts/VIT1SMLA?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    },
+    {
+      "mpn": "VIT1SMLA",
+      "retailer": "MFI Medical",
+      "retailer_slug": "mfi-medical",
+      "price_usd": 179,
+      "in_stock": true,
+      "matched_sku": "FPA-VIT1SMLA",
+      "checked_at_utc": "2026-12-30T12:36:52.744Z",
+      "compare_url": "https://cpapcompare.com/parts/VIT1SMLA?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp"
+    }
+  ]
+}
