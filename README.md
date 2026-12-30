@@ -75,3 +75,10 @@ Before choosing a seller on price alone, compare unopened restocking fees and co
 | Amazon | Per listing | Varies by listing | Often marked Non-Returnable on listing | No CPAP mask fit guarantee |
 
 All `lookup_resmed_mpn`, `compare_cpap_masks`, and `compare_cpap_machines` calls on `https://cpapcompare.com/api/mcp` now return structured `returnConditions` for every offer. Browse all public JSON/MCP endpoints at [cpapcompare.com/data](https://cpapcompare.com/data?utm_source=github&utm_medium=readme&utm_campaign=us-cpap-dataset-mcp).
+
+## US CPAP Prescription Rules, $35 Online Renewals & Home Sleep Test Benchmarks
+
+- Interactive FDA RX Checker & Price Comparison: https://cpapcompare.com/cpap-prescription
+- Live JSON feed: https://cpapcompare.com/rx-rules.json
+- Static repo files: `data/rx-rules.json` and `data/rx-rules.csv` (11 US FDA 21 CFR 868.5905 equipment categories: 69 zero-RX OEM replacement SKUs vs. 26 RX-required machines/complete masks, $0 HIPAA clinic copy vs. $35 online renewals, and $99 to $189 cash-pay home sleep tests)
+- MCP Tool: `check_cpap_rx` on `https://cpapcompare.com/api/mcp` (6 read-only tools total)
