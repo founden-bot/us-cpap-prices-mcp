@@ -1,0 +1,475 @@
+{
+  "name": "CPAPcompare.com Verified US CPAP Retailer Shipping Cutoffs & Expedited Delivery Dataset",
+  "url": "https://cpapcompare.com/travel-emergency",
+  "currency": "USD",
+  "country": "US",
+  "lastVerified": "2026-12-30",
+  "carrierHolidays": [
+    "2026-12-25",
+    "2027-01-01",
+    "2027-05-31",
+    "2027-07-05",
+    "2027-09-06",
+    "2027-11-25",
+    "2027-12-25"
+  ],
+  "amazonLockerNote": "Non-prescription OEM CPAP parts (power supplies, tubing, cushions, headgear, water chambers, AirMini setup packs, HumidX, filters) are widely available via Amazon Prime Same-Day, Overnight, and Amazon Hub Lockers near US hotels 7 days a week.",
+  "retailers": [
+    {
+      "sellerSlug": "lofta",
+      "sellerName": "Lofta",
+      "domain": "lofta.com",
+      "cutoffTimezone": "America/Los_Angeles",
+      "cutoffHour24": 12,
+      "cutoffMinute": 0,
+      "cutoffLabel": "12:00 PM PT (3:00 PM ET) Mon-Fri",
+      "excludedStates": [],
+      "expeditedExcludedStates": [
+        "AK",
+        "HI"
+      ],
+      "rxExpeditedAllowed": true,
+      "rxExpeditedNote": "RX items cannot dispatch until a valid prescription is verified on file.",
+      "requiresSupportForRush": false,
+      "saturdayDeliveryAvailable": true,
+      "shipsToHotels": true,
+      "hotelDeliveryNote": "Ships to US hotel street addresses (put Guest Name + c/o Hotel Front Desk). No PO boxes on expedited.",
+      "tiers": [
+        {
+          "id": "overnight",
+          "label": "Next Business Day Expedited",
+          "flatFeeUsd": 25,
+          "minBusinessDays": 1,
+          "maxBusinessDays": 1,
+          "contiguousUsOnly": true,
+          "note": "$25 flat in contiguous US (lowest published flat overnight rate; non-refundable)."
+        },
+        {
+          "id": "saturday",
+          "label": "Saturday Delivery",
+          "flatFeeUsd": 50,
+          "minBusinessDays": 1,
+          "maxBusinessDays": 1,
+          "deliversSaturday": true,
+          "contiguousUsOnly": true,
+          "note": "$50 flat for Saturday delivery when ordered & cleared before 12:00 PM PT Friday."
+        },
+        {
+          "id": "two-day",
+          "label": "2-Business Day Expedited",
+          "flatFeeUsd": 15,
+          "minBusinessDays": 2,
+          "maxBusinessDays": 2,
+          "contiguousUsOnly": true,
+          "note": "$15 flat in contiguous US (non-refundable)."
+        },
+        {
+          "id": "standard",
+          "label": "Standard US Shipping",
+          "flatFeeUsd": 7,
+          "minBusinessDays": 3,
+          "maxBusinessDays": 5,
+          "contiguousUsOnly": false,
+          "note": "Free on orders $50+; $7 flat under $50."
+        }
+      ],
+      "lastVerified": "2026-12-30"
+    },
+    {
+      "sellerSlug": "1800cpap",
+      "sellerName": "1800CPAP",
+      "domain": "1800cpap.com",
+      "cutoffTimezone": "America/New_York",
+      "cutoffHour24": 15,
+      "cutoffMinute": 30,
+      "cutoffLabel": "3:30 PM ET Mon-Fri (latest East Coast cutoff)",
+      "excludedStates": [],
+      "expeditedExcludedStates": [
+        "AK",
+        "HI"
+      ],
+      "rxExpeditedAllowed": true,
+      "rxExpeditedNote": "RX must be submitted and verified before the 3:30 PM ET cutoff to dispatch same day.",
+      "requiresSupportForRush": false,
+      "saturdayDeliveryAvailable": false,
+      "shipsToHotels": true,
+      "hotelDeliveryNote": "FedEx/UPS overnight delivers to US hotel front desks (no Sunday or holiday delivery).",
+      "tiers": [
+        {
+          "id": "overnight",
+          "label": "FedEx Standard / Priority Overnight",
+          "flatFeeUsd": null,
+          "minBusinessDays": 1,
+          "maxBusinessDays": 1,
+          "contiguousUsOnly": true,
+          "note": "Carrier-calculated at checkout (continental US; next business day after ship)."
+        },
+        {
+          "id": "two-day",
+          "label": "FedEx / UPS 2-Day Express",
+          "flatFeeUsd": null,
+          "minBusinessDays": 2,
+          "maxBusinessDays": 2,
+          "contiguousUsOnly": true,
+          "note": "Carrier-calculated at checkout."
+        },
+        {
+          "id": "standard",
+          "label": "Free Standard US Ground",
+          "flatFeeUsd": 0,
+          "minBusinessDays": 3,
+          "maxBusinessDays": 5,
+          "contiguousUsOnly": false,
+          "note": "Free standard US ground shipping on eligible orders."
+        }
+      ],
+      "lastVerified": "2026-12-30"
+    },
+    {
+      "sellerSlug": "thecpapshop",
+      "sellerName": "The CPAP Shop",
+      "domain": "thecpapshop.com",
+      "cutoffTimezone": "America/New_York",
+      "cutoffHour24": 15,
+      "cutoffMinute": 0,
+      "cutoffLabel": "3:00 PM ET Mon-Fri",
+      "excludedStates": [],
+      "expeditedExcludedStates": [
+        "AK",
+        "HI"
+      ],
+      "rxExpeditedAllowed": true,
+      "rxExpeditedNote": "RX items cannot be expedited or dispatched until prescription verification finishes.",
+      "requiresSupportForRush": false,
+      "saturdayDeliveryAvailable": false,
+      "shipsToHotels": true,
+      "hotelDeliveryNote": "UPS Next Day Air and 2-Day deliver to commercial hotel street addresses.",
+      "tiers": [
+        {
+          "id": "overnight",
+          "label": "UPS Next Day Air",
+          "flatFeeUsd": null,
+          "minBusinessDays": 1,
+          "maxBusinessDays": 1,
+          "contiguousUsOnly": true,
+          "note": "Carrier-calculated at checkout."
+        },
+        {
+          "id": "two-day",
+          "label": "UPS 2-Day Air",
+          "flatFeeUsd": null,
+          "minBusinessDays": 2,
+          "maxBusinessDays": 2,
+          "contiguousUsOnly": true,
+          "note": "Carrier-calculated at checkout."
+        },
+        {
+          "id": "standard",
+          "label": "Standard US Shipping",
+          "flatFeeUsd": null,
+          "minBusinessDays": 3,
+          "maxBusinessDays": 6,
+          "contiguousUsOnly": false,
+          "note": "Free on orders $99+; carrier rate under $99."
+        }
+      ],
+      "lastVerified": "2026-12-30"
+    },
+    {
+      "sellerSlug": "cpapx",
+      "sellerName": "CPAPX",
+      "domain": "cpapx.com",
+      "cutoffTimezone": "America/New_York",
+      "cutoffHour24": 14,
+      "cutoffMinute": 0,
+      "cutoffLabel": "2:00 PM ET Mon-Fri (express/overnight)",
+      "excludedStates": [],
+      "expeditedExcludedStates": [
+        "AK",
+        "HI"
+      ],
+      "rxExpeditedAllowed": true,
+      "rxExpeditedNote": "In-stock orders with verified RX on file dispatch same day if placed before 2:00 PM ET.",
+      "requiresSupportForRush": false,
+      "saturdayDeliveryAvailable": true,
+      "shipsToHotels": true,
+      "hotelDeliveryNote": "UPS Next Day Air (including optional Saturday Delivery) ships to hotel street addresses.",
+      "tiers": [
+        {
+          "id": "overnight",
+          "label": "UPS Next Day Air / USPS Priority Express",
+          "flatFeeUsd": null,
+          "minBusinessDays": 1,
+          "maxBusinessDays": 1,
+          "contiguousUsOnly": true,
+          "note": "Carrier-calculated at checkout; 2:00 PM ET cutoff for same-day packing."
+        },
+        {
+          "id": "saturday",
+          "label": "UPS Next Day Air Saturday Delivery",
+          "flatFeeUsd": null,
+          "minBusinessDays": 1,
+          "maxBusinessDays": 1,
+          "deliversSaturday": true,
+          "contiguousUsOnly": true,
+          "note": "Explicitly selectable at checkout for Friday orders placed before 2:00 PM ET."
+        },
+        {
+          "id": "two-day",
+          "label": "UPS 2nd Day Air",
+          "flatFeeUsd": null,
+          "minBusinessDays": 2,
+          "maxBusinessDays": 2,
+          "contiguousUsOnly": true,
+          "note": "Carrier-calculated at checkout."
+        },
+        {
+          "id": "standard",
+          "label": "Standard US Ground",
+          "flatFeeUsd": null,
+          "minBusinessDays": 3,
+          "maxBusinessDays": 6,
+          "contiguousUsOnly": false,
+          "note": "Free ground shipping on orders $49+; carrier rate under $49."
+        }
+      ],
+      "lastVerified": "2026-12-30"
+    },
+    {
+      "sellerSlug": "directhomemedical",
+      "sellerName": "Direct Home Medical",
+      "domain": "directhomemedical.com",
+      "cutoffTimezone": "America/New_York",
+      "cutoffHour24": 14,
+      "cutoffMinute": 0,
+      "cutoffLabel": "2:00 PM ET Mon-Fri (express; 3:00 PM ET standard)",
+      "excludedStates": [],
+      "expeditedExcludedStates": [
+        "AK",
+        "HI"
+      ],
+      "rxExpeditedAllowed": true,
+      "rxExpeditedNote": "RX orders hold until prescription verification is completed.",
+      "requiresSupportForRush": false,
+      "saturdayDeliveryAvailable": false,
+      "shipsToHotels": true,
+      "hotelDeliveryNote": "Ships to US hotel street addresses via UPS/USPS.",
+      "tiers": [
+        {
+          "id": "overnight",
+          "label": "Express / Overnight Shipping",
+          "flatFeeUsd": null,
+          "minBusinessDays": 1,
+          "maxBusinessDays": 1,
+          "contiguousUsOnly": true,
+          "note": "Carrier-calculated at checkout; order before 2:00 PM ET for same-day priority handling."
+        },
+        {
+          "id": "two-day",
+          "label": "2-Day Expedited Shipping",
+          "flatFeeUsd": null,
+          "minBusinessDays": 2,
+          "maxBusinessDays": 2,
+          "contiguousUsOnly": true,
+          "note": "Carrier-calculated at checkout."
+        },
+        {
+          "id": "standard",
+          "label": "Standard US Ground",
+          "flatFeeUsd": null,
+          "minBusinessDays": 3,
+          "maxBusinessDays": 6,
+          "contiguousUsOnly": false,
+          "note": "Free standard shipping on orders $49+; carrier rate under $49."
+        }
+      ],
+      "lastVerified": "2026-12-30"
+    },
+    {
+      "sellerSlug": "cpapsupplies",
+      "sellerName": "CPAPSupplies.com",
+      "domain": "cpapsupplies.com",
+      "cutoffTimezone": "America/New_York",
+      "cutoffHour24": 14,
+      "cutoffMinute": 0,
+      "cutoffLabel": "2:00 PM ET Mon-Fri (non-RX only; support-coordinated)",
+      "excludedStates": [],
+      "expeditedExcludedStates": [
+        "AK",
+        "HI"
+      ],
+      "rxExpeditedAllowed": false,
+      "rxExpeditedNote": "CPAPSupplies.com excludes prescription items from same-day, 2-day, and next-day expedited shipping.",
+      "requiresSupportForRush": true,
+      "saturdayDeliveryAvailable": false,
+      "shipsToHotels": true,
+      "hotelDeliveryNote": "Coordinate rush shipping with customer service before 2:00 PM ET; no rush after 2:00 PM ET Friday.",
+      "tiers": [
+        {
+          "id": "overnight",
+          "label": "Next Business-Day Delivery (Non-RX Only)",
+          "flatFeeUsd": 49.95,
+          "minBusinessDays": 1,
+          "maxBusinessDays": 1,
+          "contiguousUsOnly": true,
+          "note": "$49.95 flat; non-RX parts only; requires support coordination before 2:00 PM ET."
+        },
+        {
+          "id": "two-day",
+          "label": "2nd Business-Day Delivery (Non-RX Only)",
+          "flatFeeUsd": 39.95,
+          "minBusinessDays": 2,
+          "maxBusinessDays": 2,
+          "contiguousUsOnly": true,
+          "note": "$39.95 flat; non-RX parts only; requires support coordination before 2:00 PM ET."
+        },
+        {
+          "id": "standard",
+          "label": "Free Standard US Shipping",
+          "flatFeeUsd": 0,
+          "minBusinessDays": 3,
+          "maxBusinessDays": 6,
+          "contiguousUsOnly": false,
+          "note": "Free standard US shipping on all orders (no minimum)."
+        }
+      ],
+      "lastVerified": "2026-12-30"
+    },
+    {
+      "sellerSlug": "resmed-direct",
+      "sellerName": "ResMed eShop (US)",
+      "domain": "eshop.resmed.com",
+      "cutoffTimezone": "America/Los_Angeles",
+      "cutoffHour24": null,
+      "cutoffMinute": 0,
+      "cutoffLabel": "No published same-day cutoff (automated fulfillment; cannot rush by phone)",
+      "excludedStates": [
+        "AL",
+        "FL",
+        "KY",
+        "MT",
+        "ND",
+        "OH",
+        "TN"
+      ],
+      "expeditedExcludedStates": [
+        "AL",
+        "FL",
+        "KY",
+        "MT",
+        "ND",
+        "OH",
+        "TN"
+      ],
+      "rxExpeditedAllowed": true,
+      "rxExpeditedNote": "Automated processing only; orders cannot be edited or expedited by phone after checkout.",
+      "requiresSupportForRush": false,
+      "saturdayDeliveryAvailable": false,
+      "shipsToHotels": true,
+      "hotelDeliveryNote": "Does NOT deliver to PO boxes or AL, FL, KY, MT, ND, OH, or TN.",
+      "tiers": [
+        {
+          "id": "overnight",
+          "label": "Priority Express (1-2 Business Days)",
+          "flatFeeUsd": 40,
+          "minBusinessDays": 1,
+          "maxBusinessDays": 2,
+          "contiguousUsOnly": false,
+          "note": "$40 flat (1-2 business days; no guaranteed same-day cutoff)."
+        },
+        {
+          "id": "two-day",
+          "label": "Express (2-3 Business Days)",
+          "flatFeeUsd": 15,
+          "minBusinessDays": 2,
+          "maxBusinessDays": 3,
+          "contiguousUsOnly": false,
+          "note": "$15 flat (free when order includes a PAP device)."
+        },
+        {
+          "id": "standard",
+          "label": "Ground (5-8 Business Days)",
+          "flatFeeUsd": 5,
+          "minBusinessDays": 5,
+          "maxBusinessDays": 8,
+          "contiguousUsOnly": false,
+          "note": "$5 flat; free over $50."
+        }
+      ],
+      "lastVerified": "2026-12-30"
+    },
+    {
+      "sellerSlug": "mfi-medical",
+      "sellerName": "MFI Medical",
+      "domain": "mfimedical.com",
+      "cutoffTimezone": "America/Los_Angeles",
+      "cutoffHour24": null,
+      "cutoffMinute": 0,
+      "cutoffLabel": "No published same-day cutoff (handling lead time still applies; call 7am-5pm PT)",
+      "excludedStates": [],
+      "expeditedExcludedStates": [
+        "AK",
+        "HI"
+      ],
+      "rxExpeditedAllowed": true,
+      "rxExpeditedNote": "Expedited shipping reduces carrier transit time only, not warehouse handling/lead time.",
+      "requiresSupportForRush": false,
+      "saturdayDeliveryAvailable": false,
+      "shipsToHotels": true,
+      "hotelDeliveryNote": "Contiguous US parcel shipping is free; confirm same-day stock readiness before relying on overnight.",
+      "tiers": [
+        {
+          "id": "overnight",
+          "label": "Expedited Air (Transit Only)",
+          "flatFeeUsd": null,
+          "minBusinessDays": 2,
+          "maxBusinessDays": 3,
+          "contiguousUsOnly": true,
+          "note": "Carrier-calculated at checkout; reduces transit only (allow 1 business day handling unless confirmed by phone)."
+        },
+        {
+          "id": "standard",
+          "label": "Free Contiguous US Parcel",
+          "flatFeeUsd": 0,
+          "minBusinessDays": 4,
+          "maxBusinessDays": 7,
+          "contiguousUsOnly": true,
+          "note": "Free parcel shipping in contiguous US; AK/HI calculated at checkout."
+        }
+      ],
+      "lastVerified": "2026-12-30"
+    },
+    {
+      "sellerSlug": "greatermedical",
+      "sellerName": "GreaterMedical.com",
+      "domain": "greatermedical.com",
+      "cutoffTimezone": "America/New_York",
+      "cutoffHour24": null,
+      "cutoffMinute": 0,
+      "cutoffLabel": "No published overnight cutoff (partner-network fulfillment)",
+      "excludedStates": [],
+      "expeditedExcludedStates": [
+        "AK",
+        "HI"
+      ],
+      "rxExpeditedAllowed": true,
+      "rxExpeditedNote": "Partner-network fulfillment; best for planned trips or 4+ day buffers rather than next-morning hotel emergencies.",
+      "requiresSupportForRush": false,
+      "saturdayDeliveryAvailable": false,
+      "shipsToHotels": true,
+      "hotelDeliveryNote": "Exact per-item ground shipping shown upfront; confirm rush availability by phone before tight deadlines.",
+      "tiers": [
+        {
+          "id": "standard",
+          "label": "US Ground Parcel",
+          "flatFeeUsd": null,
+          "minBusinessDays": 3,
+          "maxBusinessDays": 6,
+          "contiguousUsOnly": true,
+          "note": "Per-item ground shipping shown upfront on CPAPcompare.com."
+        }
+      ],
+      "lastVerified": "2026-12-30"
+    }
+  ]
+}
