@@ -1,84 +1,66 @@
-# US CPAP Prices Dataset & Free Read-Only MCP Server (CPAPcompare.com)
+# US CPAP Cash-Pay Prices, Overnight Shipping Cutoffs & MCP Server
 
-Open, CC-BY-4.0 dataset and read-only **Model Context Protocol (MCP)** server for live US cash-pay CPAP machine, complete mask, and OEM replacement-part prices across **8 authorized US CPAP retailers**.
+Open dataset and remote Model Context Protocol (MCP) server published by **[CPAPcompare.com](https://cpapcompare.com)** covering **111 verified OEM CPAP part numbers (MPNs)** across **5 brands** (ResMed, Philips Respironics DreamWear, Fisher & Paykel, React Health Luna G3/G3 X, and Transcend Micro) and **9 authorized US online CPAP retailers**.
 
-Maintained by [CPAPcompare.com](https://cpapcompare.com/?utm_source=github&utm_medium=readme&utm_campaign=us-cpap-dataset-mcp).
+All prices, pack sizes, return policies, FDA prescription rules, and overnight shipping cutoffs are verified directly against primary retailer pages and official OEM documentation.
 
-## Dataset Snapshot (2026-12-30)
+## Live Tools on CPAPcompare.com
 
-- **81 official OEM US MPNs** across **5 manufacturers**: ResMed (AirSense 11, AirSense 10, AirMini, AirFit, AirTouch), Philips Respironics (DreamWear Nasal, Full Face, Silicone Pillows + modular cushions/frames/headgear), Fisher & Paykel (Solo, Evora Full, Vitera, SleepStyle), React Health (Luna G3 / G3 X G4600 + heated tubing/chambers/filters), and Transcend Micro (506001).
-- **385 live verified offers (368 in stock)** across 8 US shops: 1800CPAP, CPAPSupplies.com, CPAPX, Direct Home Medical, Lofta, MFI Medical, ResMed Direct, and The CPAP Shop.
-- Every record matches strictly by official OEM manufacturer part number (MPN) with FDA prescription status, box contents, and US shipping thresholds.
+- **Away From Home / Travel Emergency Finder**: [https://cpapcompare.com/travel-emergency](https://cpapcompare.com/travel-emergency) - Match missing CPAP power supplies, tubing, cushions, water chambers, or AirMini HumidX packs against exact OEM MPNs, safe emergency fallbacks, US state shipping exclusions, carrier holidays, and verified same-day overnight cutoffs.
+- **Pack-Normalized Repeat Supplies Calculator**: [https://cpapcompare.com/repeat-supplies](https://cpapcompare.com/repeat-supplies) - Compare exact total quantities across 1-, 2-, 6-, 12-, and 50-packs for cushions, filters, and HumidX cartridges.
+- **US CPAP Return Policies & Fit Guarantees**: [https://cpapcompare.com/return-policies](https://cpapcompare.com/return-policies)
+- **US CPAP Prescription Rules & $35 Online Renewals**: [https://cpapcompare.com/cpap-prescription](https://cpapcompare.com/cpap-prescription)
+- **Cash-Pay vs. DME Insurance Calculator**: [https://cpapcompare.com/cash-pay-vs-insurance](https://cpapcompare.com/cash-pay-vs-insurance)
 
-## Jan 1, 2027 Cash-Pay Machine Benchmarks (100% HSA/FSA Eligible)
+## Remote MCP Server (Zero Auth, JSON-RPC 2.0)
 
-| Model | OEM MPN | Lowest US Cash Price | Key Box Detail | Live Comparison |
-| :--- | :--- | :--- | :--- | :--- |
-| ResMed AirSense 11 AutoSet | 39000 | $849.95 | HumidAir 11 included; ClimateLineAir 11 (39102) $44.95 | [AirSense 11 vs. Luna G3](https://cpapcompare.com/compare/luna-g3-vs-airsense-11?utm_source=github&utm_medium=readme&utm_campaign=us-cpap-dataset-mcp) |
-| ResMed AirSense 10 AutoSet | 37208 | $839.95 | HumidAir + standard tube included | [AirSense 11 vs. 10](https://cpapcompare.com/compare/airsense-11-vs-airsense-10?utm_source=github&utm_medium=readme&utm_campaign=us-cpap-dataset-mcp) |
-| React Health G3 X Auto-CPAP | G4600 | $873.00 | Heated tube (LG3HT, $35.59 repl.) included in box | [Luna G3 vs. AirSense 11](https://cpapcompare.com/compare/luna-g3-vs-airsense-11?utm_source=github&utm_medium=readme&utm_campaign=us-cpap-dataset-mcp) |
-| Transcend Micro Travel CPAP | 506001 | $649.99 | 0.48 lb, fits any standard 22mm mask | [AirMini vs. Transcend Micro](https://cpapcompare.com/compare/airmini-vs-transcend-micro?utm_source=github&utm_medium=readme&utm_campaign=us-cpap-dataset-mcp) |
-| ResMed AirMini AutoSet | 38113 | $917.95 | 0.66 lb, waterless HumidX (needs $56-$62 setup pack) | [AirMini Travel & Power](https://cpapcompare.com/cpap-travel-and-power?utm_source=github&utm_medium=readme&utm_campaign=us-cpap-dataset-mcp) |
+Endpoint: `https://cpapcompare.com/api/mcp`
 
-## Live Machine-Readable Endpoints (Free, No Auth)
+```json
+{
+  "mcpServers": {
+    "cpapcompare": {
+      "url": "https://cpapcompare.com/api/mcp"
+    }
+  }
+}
+```
 
-| Resource | URL |
-|---|---|
-| MCP Server (JSON-RPC 2.0) | `https://cpapcompare.com/api/mcp` |
-| Live Offers Dataset JSON | `https://cpapcompare.com/offers.json` |
-| OpenAPI 3.1 Spec | `https://cpapcompare.com/openapi.json` |
-| A2A Agent Card | `https://cpapcompare.com/.well-known/agent-card.json` |
-| llms.txt / llms-full.txt | `https://cpapcompare.com/llms.txt` |
+### Available MCP Tools (8)
 
-## MCP Tools Available
+1. `find_urgent_cpap_part` - Travel emergency lookup: maps `(machine, missingPart, maskId, state, neededByDate)` to exact compatible OEM MPNs, safe emergency fallbacks (e.g. SlimLine `36810` for heated hoses, non-RX cushion+headgear for forgotten masks), US carrier holiday warnings, state exclusions (ResMed eShop excludes AL, FL, KY, MT, ND, OH, TN; AK/HI overnight limits), cheapest qualifying expedited shipping tier, and 7-day Amazon Hub Locker availability.
+2. `compare_repeat_supply_quantity` - Exact unit-count comparison across pack sizes (1-, 2-, 6-, 12-, 50-packs) with shipping thresholds and return fees.
+3. `compare_cpap_prices` - Delivered US cash-pay prices by OEM MPN or query across authorized US shops.
+4. `calculate_cpap_basket` - Multi-item basket delivered totals with shipping thresholds.
+5. `compare_cpap_cash_vs_dme` - Cash-pay + HSA/FSA vs. 10-13 month DME rental deductible math.
+6. `check_cpap_hcpcs` - Official Medicare HCPCS codes (E0601, A7030, A7034, A4604, etc.) and cash vs. DME billing rules.
+7. `check_cpap_rx` - FDA Class II prescription requirements by part category and exact MPN.
+8. `check_cpap_return_policy` - Verified unopened return windows, restocking fees, and opened mask fit guarantees by retailer and category.
 
-1. `compare_cpap_machines` - Live US cash-pay totals for ResMed AirSense 11 (39000), AirSense 10 (37208), AirMini (38113), React Health G3 X (G4600), and Transcend Micro (506001).
-2. `compare_cpap_masks` - Live US prices for 18 ResMed, Philips Respironics DreamWear, and Fisher & Paykel complete mask systems.
-3. `lookup_resmed_mpn` - Box contents, compatibility, FDA RX rules, and live shop offers for any of the 81 verified OEM MPNs across all 5 brands.
-4. `compare_cpap_basket` - Computes single-shop delivered order totals (shipping counted once per shop) vs. 2-shop split savings.
+## Verified US CPAP Overnight Shipping Cutoffs (2026-12-30)
 
-## Interactive US Cash-Pay Comparisons & Tools
+| US Retailer | Same-Day Cutoff | Overnight / 2-Day Fee | Key State / RX Rules |
+|---|---|---|---|
+| **1800CPAP** | 3:30 PM ET Mon-Fri (latest East Coast) | Carrier-calculated | RX must be verified before 3:30 PM ET; AK/HI excluded from continental overnight |
+| **The CPAP Shop** | 3:00 PM ET Mon-Fri | Carrier-calculated | RX orders hold until verification finishes |
+| **Lofta** | 12:00 PM PT (3:00 PM ET) Mon-Fri | $25 Overnight / $15 2-Day / $50 Saturday | Excludes AK, HI, PO boxes from expedited; RX verified first |
+| **CPAPX** | 2:00 PM ET Mon-Fri (express) | Carrier-calculated (incl. UPS Saturday) | In-stock RX orders ship same day once verified |
+| **Direct Home Medical** | 2:00 PM ET Mon-Fri (express) | Carrier-calculated | RX orders hold until verification completes |
+| **CPAPSupplies.com** | 2:00 PM ET Mon-Fri (non-RX only) | $49.95 Overnight / $39.95 2-Day | **Excludes prescription items** from expedited shipping |
+| **ResMed eShop (US)** | No published cutoff (automated) | $40 Priority Express (1-2d) / $15 Express | **Does NOT deliver to AL, FL, KY, MT, ND, OH, TN** or PO boxes |
+| **MFI Medical** | No published cutoff | Carrier-calculated | Expedited reduces transit time only, not warehouse handling |
+| **GreaterMedical.com** | No published overnight cutoff | Standard partner fulfillment | Best for planned trips / 4+ day buffers |
 
-- [All Side-by-Side CPAP Comparisons](https://cpapcompare.com/compare?utm_source=github&utm_medium=readme&utm_campaign=us-cpap-dataset-mcp)
-- [Cash-Pay vs. Insurance DME Calculator](https://cpapcompare.com/cash-pay-vs-insurance?utm_source=github&utm_medium=readme&utm_campaign=us-cpap-dataset-mcp)
-- [HSA & FSA CPAP Eligibility Guide](https://cpapcompare.com/hsa-fsa-cpap?utm_source=github&utm_medium=readme&utm_campaign=us-cpap-dataset-mcp)
-- [AirFit N30i vs. Philips DreamWear Nasal](https://cpapcompare.com/compare/airfit-n30i-vs-dreamwear-nasal?utm_source=github&utm_medium=readme&utm_campaign=us-cpap-dataset-mcp)
-- [No-Prescription CPAP Supplies (FDA Rules)](https://cpapcompare.com/no-prescription-cpap-supplies?utm_source=github&utm_medium=readme&utm_campaign=us-cpap-dataset-mcp)
-- [CPAP Replacement Schedule](https://cpapcompare.com/replacement-schedule?utm_source=github&utm_medium=readme&utm_campaign=us-cpap-dataset-mcp)
+## Open JSON & CSV Data Files
+
+| File | Live Endpoint | Description |
+|---|---|---|
+| `data/shipping-cutoffs.json` / `.csv` | [`/shipping-cutoffs.json`](https://cpapcompare.com/shipping-cutoffs.json) | Verified US retailer expedited cutoffs, fees, Saturday delivery, and state/RX exclusions |
+| `data/us-cpap-offers-2026-12-30.json` | [`/offers.json`](https://cpapcompare.com/offers.json) | Live US cash-pay delivered prices across 111 OEM MPNs |
+| `data/return-policies.json` / `.csv` | [`/return-policies.json`](https://cpapcompare.com/return-policies.json) | Unopened return windows, restocking fees, and 30-day mask guarantees |
+| `data/rx-rules.json` / `.csv` | [`/rx-rules.json`](https://cpapcompare.com/rx-rules.json) | FDA prescription vs. non-RX rules by part category |
+| `data/hcpcs-codes.json` / `.csv` | [`/openapi.json`](https://cpapcompare.com/openapi.json) | Medicare HCPCS reimbursement codes mapped to OEM MPNs |
 
 ## License
 
-Data files under `data/` are released under [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) with attribution to CPAPcompare.com.
-
-## Medicare CMS CPAP HCPCS Billing Code Map (Jan 1 Deductible Reset)
-
-- Interactive DME Bill Checker: https://cpapcompare.com/hcpcs-codes?utm_source=github&utm_medium=readme&utm_campaign=jan1-hcpcs
-- Machine-readable HCPCS datasets: [`data/hcpcs-codes.json`](data/hcpcs-codes.json) and [`data/hcpcs-codes.csv`](data/hcpcs-codes.csv) (13 Medicare LCD L33718 codes `E0601`, `A7030`-`A7046`, `A4604` mapped to 73 verified OEM MPNs with CMS replacement limits, FDA prescription status, and live US cash-pay lows).
-- MCP tool: call `lookup_hcpcs_code` on `https://cpapcompare.com/api/mcp` with any code (e.g. `{"code": "A4604"}` or `{"code": "all"}`).
-
-
-## Verified US CPAP Return Policies & Restocking Fees (10 Sellers)
-
-Before choosing a seller on price alone, compare unopened restocking fees and complete-mask fit guarantees across all 10 listed US sellers in `data/return-policies.json`, `data/return-policies.csv`, or live at [cpapcompare.com/return-policies](https://cpapcompare.com/return-policies?utm_source=github&utm_medium=readme&utm_campaign=us-cpap-dataset-mcp) and [cpapcompare.com/return-policies.json](https://cpapcompare.com/return-policies.json).
-
-| US Seller | Unopened Window | Unopened Restocking Fee | Opened Replacement Parts | Complete Mask Fit Guarantee |
-| :--- | :--- | :--- | :--- | :--- |
-| MFI Medical | 30 days (delivery) | 0% (free return shipping) | Non-returnable once opened | No opened fit guarantee |
-| Lofta | 60 nights (delivery) | 0% (label deducted) | 60-night store credit or -15% refund (power excluded) | 60-night mask exchange |
-| The CPAP Shop | 75 nights (ship) | 0% | Explicitly non-returnable once opened | 75-night mask fit exchange |
-| CPAPSupplies.com | 30 days (purchase) | 0% | Non-returnable for refund (select mask swaps) | 30-day free mask exchange |
-| ResMed eShop (US) | 30 days (delivery) | 0% | Non-returnable once opened | 30-day full-mask exchange only |
-| 1800CPAP | 45 days (delivery) | 5% (waived on exchange) | Non-returnable once opened | 30-day credit on select masks |
-| Direct Home Medical | 30 days (purchase) | 10% (waived for store credit) | Non-returnable once opened | DirectPromise (store credit) |
-| CPAPX | 30 days (ship) | 15% | Non-returnable once opened | Risk Free Trial (15-30d credit) |
-| GreaterMedical.com | 30 days (delivery) | RA required (25% if refused/no RA; no pre-ship cancel) | Non-returnable once opened | No opened fit guarantee |
-| Amazon | Per listing | Varies by listing | Often marked Non-Returnable on listing | No CPAP mask fit guarantee |
-
-All `lookup_resmed_mpn`, `compare_cpap_masks`, and `compare_cpap_machines` calls on `https://cpapcompare.com/api/mcp` now return structured `returnConditions` for every offer. Browse all public JSON/MCP endpoints at [cpapcompare.com/data](https://cpapcompare.com/data?utm_source=github&utm_medium=readme&utm_campaign=us-cpap-dataset-mcp).
-
-## US CPAP Prescription Rules, $35 Online Renewals & Home Sleep Test Benchmarks
-
-- Interactive FDA RX Checker & Price Comparison: https://cpapcompare.com/cpap-prescription
-- Live JSON feed: https://cpapcompare.com/rx-rules.json
-- Static repo files: `data/rx-rules.json` and `data/rx-rules.csv` (11 US FDA 21 CFR 868.5905 equipment categories: 69 zero-RX OEM replacement SKUs vs. 26 RX-required machines/complete masks, $0 HIPAA clinic copy vs. $35 online renewals, and $99 to $189 cash-pay home sleep tests)
-- MCP Tool: `check_cpap_rx` on `https://cpapcompare.com/api/mcp` (6 read-only tools total)
+Data files are released under **CC BY 4.0** with attribution to [CPAPcompare.com](https://cpapcompare.com).
