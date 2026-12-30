@@ -55,3 +55,23 @@ Data files under `data/` are released under [CC-BY-4.0](https://creativecommons.
 - Interactive DME Bill Checker: https://cpapcompare.com/hcpcs-codes?utm_source=github&utm_medium=readme&utm_campaign=jan1-hcpcs
 - Machine-readable HCPCS datasets: [`data/hcpcs-codes.json`](data/hcpcs-codes.json) and [`data/hcpcs-codes.csv`](data/hcpcs-codes.csv) (13 Medicare LCD L33718 codes `E0601`, `A7030`-`A7046`, `A4604` mapped to 73 verified OEM MPNs with CMS replacement limits, FDA prescription status, and live US cash-pay lows).
 - MCP tool: call `lookup_hcpcs_code` on `https://cpapcompare.com/api/mcp` with any code (e.g. `{"code": "A4604"}` or `{"code": "all"}`).
+
+
+## Verified US CPAP Return Policies & Restocking Fees (10 Sellers)
+
+Before choosing a seller on price alone, compare unopened restocking fees and complete-mask fit guarantees across all 10 listed US sellers in `data/return-policies.json`, `data/return-policies.csv`, or live at [cpapcompare.com/return-policies](https://cpapcompare.com/return-policies?utm_source=github&utm_medium=readme&utm_campaign=us-cpap-dataset-mcp) and [cpapcompare.com/return-policies.json](https://cpapcompare.com/return-policies.json).
+
+| US Seller | Unopened Window | Unopened Restocking Fee | Opened Replacement Parts | Complete Mask Fit Guarantee |
+| :--- | :--- | :--- | :--- | :--- |
+| MFI Medical | 30 days (delivery) | 0% (free return shipping) | Non-returnable once opened | No opened fit guarantee |
+| Lofta | 60 nights (delivery) | 0% (label deducted) | 60-night store credit or -15% refund (power excluded) | 60-night mask exchange |
+| The CPAP Shop | 75 nights (ship) | 0% | Explicitly non-returnable once opened | 75-night mask fit exchange |
+| CPAPSupplies.com | 30 days (purchase) | 0% | Non-returnable for refund (select mask swaps) | 30-day free mask exchange |
+| ResMed eShop (US) | 30 days (delivery) | 0% | Non-returnable once opened | 30-day full-mask exchange only |
+| 1800CPAP | 45 days (delivery) | 5% (waived on exchange) | Non-returnable once opened | 30-day credit on select masks |
+| Direct Home Medical | 30 days (purchase) | 10% (waived for store credit) | Non-returnable once opened | DirectPromise (store credit) |
+| CPAPX | 30 days (ship) | 15% | Non-returnable once opened | Risk Free Trial (15-30d credit) |
+| GreaterMedical.com | 30 days (delivery) | RA required (25% if refused/no RA; no pre-ship cancel) | Non-returnable once opened | No opened fit guarantee |
+| Amazon | Per listing | Varies by listing | Often marked Non-Returnable on listing | No CPAP mask fit guarantee |
+
+All `lookup_resmed_mpn`, `compare_cpap_masks`, and `compare_cpap_machines` calls on `https://cpapcompare.com/api/mcp` now return structured `returnConditions` for every offer. Browse all public JSON/MCP endpoints at [cpapcompare.com/data](https://cpapcompare.com/data?utm_source=github&utm_medium=readme&utm_campaign=us-cpap-dataset-mcp).
