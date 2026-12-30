@@ -1,0 +1,250 @@
+{
+  "source": "CPAPcompare.com (https://cpapcompare.com/hcpcs-codes)",
+  "license": "CC-BY-4.0",
+  "verified_at": null,
+  "cms_reference": "Medicare DMEPOS LCD L33718 / Policy Article A52467",
+  "codes": [
+    {
+      "hcpcs_code": "E0601",
+      "cms_description": "Continuous positive airway pressure (CPAP) device",
+      "cms_max_frequency": "1 per 5 years (RUL)",
+      "fda_rx_required": true,
+      "mapped_mpn_count": 5,
+      "mapped_mpns": [
+        "39000",
+        "37208",
+        "38113",
+        "G4600",
+        "506001"
+      ],
+      "lowest_cash_pay_usd": 649.99,
+      "lowest_cash_pay_mpn": "506001",
+      "lowest_cash_pay_shop": "Direct Home Medical",
+      "source_url": "https://cpapcompare.com/hcpcs-codes#e0601"
+    },
+    {
+      "hcpcs_code": "A7030",
+      "cms_description": "Full face mask used with PAP device",
+      "cms_max_frequency": "1 per 3 months",
+      "fda_rx_required": true,
+      "mapped_mpn_count": 8,
+      "mapped_mpns": [
+        "63401",
+        "63000",
+        "64601",
+        "63334",
+        "EVF1XMLA",
+        "VIT1SMLA",
+        "1133381",
+        "1133400"
+      ],
+      "lowest_cash_pay_usd": 99.99,
+      "lowest_cash_pay_mpn": "1133381",
+      "lowest_cash_pay_shop": "The CPAP Shop",
+      "source_url": "https://cpapcompare.com/hcpcs-codes#a7030"
+    },
+    {
+      "hcpcs_code": "A7031",
+      "cms_description": "Full face mask replacement cushion",
+      "cms_max_frequency": "1 per 1 month",
+      "fda_rx_required": false,
+      "mapped_mpn_count": 11,
+      "mapped_mpns": [
+        "63467",
+        "63468",
+        "63469",
+        "63028",
+        "63029",
+        "63030",
+        "64628",
+        "63351",
+        "400EVF115",
+        "400VIT115",
+        "1133431"
+      ],
+      "lowest_cash_pay_usd": 43.95,
+      "lowest_cash_pay_mpn": "1133431",
+      "lowest_cash_pay_shop": "1800CPAP",
+      "source_url": "https://cpapcompare.com/hcpcs-codes#a7031"
+    },
+    {
+      "hcpcs_code": "A7034",
+      "cms_description": "Nasal mask or nasal pillow system",
+      "cms_max_frequency": "1 per 3 months",
+      "fda_rx_required": true,
+      "mapped_mpn_count": 10,
+      "mapped_mpns": [
+        "63501",
+        "63800",
+        "62300",
+        "63850",
+        "62900",
+        "38824",
+        "38878",
+        "SLN1MA",
+        "1116700",
+        "1146411"
+      ],
+      "lowest_cash_pay_usd": 74,
+      "lowest_cash_pay_mpn": "63501",
+      "lowest_cash_pay_shop": "CPAPSupplies.com",
+      "source_url": "https://cpapcompare.com/hcpcs-codes#a7034"
+    },
+    {
+      "hcpcs_code": "A7032",
+      "cms_description": "Nasal mask replacement cushion",
+      "cms_max_frequency": "2 per 1 month",
+      "fda_rx_required": false,
+      "mapped_mpn_count": 7,
+      "mapped_mpns": [
+        "63550",
+        "63551",
+        "63552",
+        "62331",
+        "63811",
+        "400SLN116",
+        "1116741"
+      ],
+      "lowest_cash_pay_usd": 30,
+      "lowest_cash_pay_mpn": "1116741",
+      "lowest_cash_pay_shop": "CPAPX",
+      "source_url": "https://cpapcompare.com/hcpcs-codes#a7032"
+    },
+    {
+      "hcpcs_code": "A7033",
+      "cms_description": "Nasal pillow replacement insert",
+      "cms_max_frequency": "2 pairs per 1 month",
+      "fda_rx_required": false,
+      "mapped_mpn_count": 5,
+      "mapped_mpns": [
+        "62931",
+        "62932",
+        "62933",
+        "63862",
+        "1146473"
+      ],
+      "lowest_cash_pay_usd": 22,
+      "lowest_cash_pay_mpn": "62931",
+      "lowest_cash_pay_shop": "The CPAP Shop",
+      "source_url": "https://cpapcompare.com/hcpcs-codes#a7033"
+    },
+    {
+      "hcpcs_code": "A7035",
+      "cms_description": "CPAP mask replacement headgear",
+      "cms_max_frequency": "1 per 6 months",
+      "fda_rx_required": false,
+      "mapped_mpn_count": 5,
+      "mapped_mpns": [
+        "63561",
+        "63471",
+        "62935",
+        "1133450",
+        "1116751"
+      ],
+      "lowest_cash_pay_usd": 28,
+      "lowest_cash_pay_mpn": "62935",
+      "lowest_cash_pay_shop": "CPAPX",
+      "source_url": "https://cpapcompare.com/hcpcs-codes#a7035"
+    },
+    {
+      "hcpcs_code": "A4604",
+      "cms_description": "Heated CPAP tubing",
+      "cms_max_frequency": "1 per 3 months",
+      "fda_rx_required": false,
+      "mapped_mpn_count": 4,
+      "mapped_mpns": [
+        "39102",
+        "37298",
+        "LG3HT",
+        "900SPS120"
+      ],
+      "lowest_cash_pay_usd": 34,
+      "lowest_cash_pay_mpn": "LG3HT",
+      "lowest_cash_pay_shop": "CPAPX",
+      "source_url": "https://cpapcompare.com/hcpcs-codes#a4604"
+    },
+    {
+      "hcpcs_code": "A7037",
+      "cms_description": "Non-heated CPAP tubing & AirMini setup tubing",
+      "cms_max_frequency": "1 per 3 months",
+      "fda_rx_required": false,
+      "mapped_mpn_count": 3,
+      "mapped_mpns": [
+        "38822",
+        "38823",
+        "38011"
+      ],
+      "lowest_cash_pay_usd": 37,
+      "lowest_cash_pay_mpn": "38822",
+      "lowest_cash_pay_shop": "CPAPSupplies.com",
+      "source_url": "https://cpapcompare.com/hcpcs-codes#a7037"
+    },
+    {
+      "hcpcs_code": "A7046",
+      "cms_description": "Humidifier replacement water chamber",
+      "cms_max_frequency": "1 per 6 months",
+      "fda_rx_required": false,
+      "mapped_mpn_count": 4,
+      "mapped_mpns": [
+        "39100",
+        "37299",
+        "LG34510",
+        "900SPS100"
+      ],
+      "lowest_cash_pay_usd": 22,
+      "lowest_cash_pay_mpn": "LG34510",
+      "lowest_cash_pay_shop": "CPAPX",
+      "source_url": "https://cpapcompare.com/hcpcs-codes#a7046"
+    },
+    {
+      "hcpcs_code": "A7038",
+      "cms_description": "Disposable CPAP air intake filters",
+      "cms_max_frequency": "2 per 1 month",
+      "fda_rx_required": false,
+      "mapped_mpn_count": 6,
+      "mapped_mpns": [
+        "39301",
+        "39302",
+        "36851",
+        "36852",
+        "38815",
+        "38816"
+      ],
+      "lowest_cash_pay_usd": 7.95,
+      "lowest_cash_pay_mpn": "38815",
+      "lowest_cash_pay_shop": "1800CPAP",
+      "source_url": "https://cpapcompare.com/hcpcs-codes#a7038"
+    },
+    {
+      "hcpcs_code": "A7039",
+      "cms_description": "Non-disposable foam CPAP air filter",
+      "cms_max_frequency": "1 per 6 months",
+      "fda_rx_required": false,
+      "mapped_mpn_count": 1,
+      "mapped_mpns": [
+        "LG38008"
+      ],
+      "lowest_cash_pay_usd": 6,
+      "lowest_cash_pay_mpn": "LG38008",
+      "lowest_cash_pay_shop": "Lofta",
+      "source_url": "https://cpapcompare.com/hcpcs-codes#a7039"
+    },
+    {
+      "hcpcs_code": "A7045",
+      "cms_description": "Exhalation port, elbow, frame, or connector",
+      "cms_max_frequency": "Clinical wear",
+      "fda_rx_required": false,
+      "mapped_mpn_count": 4,
+      "mapped_mpns": [
+        "63494",
+        "1116746",
+        "38844",
+        "38843"
+      ],
+      "lowest_cash_pay_usd": 19,
+      "lowest_cash_pay_mpn": "38843",
+      "lowest_cash_pay_shop": "CPAPX",
+      "source_url": "https://cpapcompare.com/hcpcs-codes#a7045"
+    }
+  ]
+}
