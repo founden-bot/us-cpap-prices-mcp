@@ -27,10 +27,15 @@ Maintained by [CPAPcompare.com](https://cpapcompare.com/?utm_source=github&utm_m
 3. `lookup_resmed_mpn` - Box contents, compatibility, FDA RX rules, and live shop offers for any of the 65 verified ResMed, Philips DreamWear, or Fisher & Paykel MPNs.
 4. `compare_cpap_basket` - Computes single-shop delivered order totals (shipping counted once per shop) vs. 2-shop split savings.
 
-## Interactive US Cash-Pay Guides
+## Interactive US Cash-Pay Comparisons & Tools
 
+- [All Side-by-Side CPAP Comparisons](https://cpapcompare.com/compare?utm_source=github&utm_medium=readme&utm_campaign=us-cpap-dataset-mcp)
 - [AirSense 11 vs. AirSense 10 Live Price & Parts Comparison](https://cpapcompare.com/compare/airsense-11-vs-airsense-10?utm_source=github&utm_medium=readme&utm_campaign=us-cpap-dataset-mcp)
+- [AirMini vs. AirSense 11 Year-One Ownership Cost](https://cpapcompare.com/compare/airmini-vs-airsense-11?utm_source=github&utm_medium=readme&utm_campaign=us-cpap-dataset-mcp)
+- [AirFit / AirTouch N30i vs. Philips DreamWear Nasal](https://cpapcompare.com/compare/airfit-n30i-vs-dreamwear-nasal?utm_source=github&utm_medium=readme&utm_campaign=us-cpap-dataset-mcp)
+- [AirFit F40 vs. AirFit F20 & AirTouch F20](https://cpapcompare.com/compare/airfit-f40-vs-airfit-f20?utm_source=github&utm_medium=readme&utm_campaign=us-cpap-dataset-mcp)
 - [ResMed AirMini Travel CPAP, Setup Packs & Power Accessories](https://cpapcompare.com/cpap-travel-and-power?utm_source=github&utm_medium=readme&utm_campaign=us-cpap-dataset-mcp)
+- [HSA & FSA Eligible CPAP Machines, Masks & Supplies](https://cpapcompare.com/hsa-fsa-cpap?utm_source=github&utm_medium=readme&utm_campaign=us-cpap-dataset-mcp)
 - [CPAP Supply Replacement Schedule & Annual Cash-Pay Cost](https://cpapcompare.com/replacement-schedule?utm_source=github&utm_medium=readme&utm_campaign=us-cpap-dataset-mcp)
 - [No-Prescription CPAP Supplies Hub (US FDA Rules)](https://cpapcompare.com/no-prescription-cpap-supplies?utm_source=github&utm_medium=readme&utm_campaign=us-cpap-dataset-mcp)
 - [Jan 1 Deductible Reset: Cash-Pay vs. Insurance DME Calculator](https://cpapcompare.com/cash-pay-vs-insurance?utm_source=github&utm_medium=readme&utm_campaign=us-cpap-dataset-mcp)
