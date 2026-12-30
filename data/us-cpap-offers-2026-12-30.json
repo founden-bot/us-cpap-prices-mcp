@@ -3,16 +3,16 @@
   "url": "https://cpapcompare.com",
   "currency": "USD",
   "country": "US",
-  "dateModified": "2026-12-30T22:31:38.164Z",
+  "dateModified": "2026-12-30T23:25:24.557Z",
   "sourceMode": "database+snapshot",
   "counts": {
-    "parts": 111,
+    "parts": 118,
     "supplyFamilies": 12,
     "retailers": 9,
     "baskets": 9,
-    "offers": 495,
-    "inStockOffers": 479,
-    "outOfStockOffers": 16
+    "offers": 515,
+    "inStockOffers": 498,
+    "outOfStockOffers": 17
   },
   "supplyFamilies": [
     {
@@ -4617,6 +4617,86 @@
       "partPageUrl": "https://cpapcompare.com/parts/38837"
     },
     {
+      "mpn": "38839",
+      "supplyFamilyId": null,
+      "partName": "ResMed AirMini 65W 12V/24V DC-to-DC Converter",
+      "category": "power",
+      "machineGenerations": [
+        "AirMini"
+      ],
+      "rxRequired": false,
+      "sellerSlug": "resmed-direct",
+      "sellerName": "ResMed eShop (US)",
+      "priceUsd": 89,
+      "unitsPerPack": 1,
+      "packLabel": "DC converter",
+      "pricePerUnitUsd": 89,
+      "inStock": true,
+      "stockNote": "In stock",
+      "checkedAt": "2026-12-30T23:19:40.101Z",
+      "partPageUrl": "https://cpapcompare.com/parts/38839"
+    },
+    {
+      "mpn": "38839",
+      "supplyFamilyId": null,
+      "partName": "ResMed AirMini 65W 12V/24V DC-to-DC Converter",
+      "category": "power",
+      "machineGenerations": [
+        "AirMini"
+      ],
+      "rxRequired": false,
+      "sellerSlug": "lofta",
+      "sellerName": "Lofta",
+      "priceUsd": 89,
+      "unitsPerPack": 1,
+      "packLabel": "DC converter",
+      "pricePerUnitUsd": 89,
+      "inStock": true,
+      "stockNote": "In stock",
+      "checkedAt": "2026-12-30T23:19:40.107Z",
+      "partPageUrl": "https://cpapcompare.com/parts/38839"
+    },
+    {
+      "mpn": "38839",
+      "supplyFamilyId": null,
+      "partName": "ResMed AirMini 65W 12V/24V DC-to-DC Converter",
+      "category": "power",
+      "machineGenerations": [
+        "AirMini"
+      ],
+      "rxRequired": false,
+      "sellerSlug": "cpapx",
+      "sellerName": "CPAPX",
+      "priceUsd": 89,
+      "unitsPerPack": 1,
+      "packLabel": "DC converter",
+      "pricePerUnitUsd": 89,
+      "inStock": true,
+      "stockNote": "In stock",
+      "checkedAt": "2026-12-30T23:19:40.117Z",
+      "partPageUrl": "https://cpapcompare.com/parts/38839"
+    },
+    {
+      "mpn": "38839",
+      "supplyFamilyId": null,
+      "partName": "ResMed AirMini 65W 12V/24V DC-to-DC Converter",
+      "category": "power",
+      "machineGenerations": [
+        "AirMini"
+      ],
+      "rxRequired": false,
+      "sellerSlug": "directhomemedical",
+      "sellerName": "Direct Home Medical",
+      "priceUsd": 89,
+      "unitsPerPack": 1,
+      "packLabel": "DC converter",
+      "pricePerUnitUsd": 89,
+      "inStock": true,
+      "stockNote": "In stock",
+      "checkedAt": "2026-12-30T23:19:40.282Z",
+      "partPageUrl": "https://cpapcompare.com/parts/38839"
+    },
+    {
       "mpn": "38843",
       "supplyFamilyId": null,
       "partName": "ResMed F20 to AirMini Connector (Standalone)",
@@ -5357,6 +5437,66 @@
       "partPageUrl": "https://cpapcompare.com/parts/39205"
     },
     {
+      "mpn": "39231",
+      "supplyFamilyId": null,
+      "partName": "ResMed AirSense 11 / AirCurve 11 65W 12V/24V DC-to-DC Converter",
+      "category": "power",
+      "machineGenerations": [
+        "AirSense 11"
+      ],
+      "rxRequired": false,
+      "sellerSlug": "1800cpap",
+      "sellerName": "1800CPAP",
+      "priceUsd": 91.95,
+      "unitsPerPack": 1,
+      "packLabel": "DC converter",
+      "pricePerUnitUsd": 91.95,
+      "inStock": false,
+      "stockNote": "Out of stock",
+      "checkedAt": "2026-12-30T23:19:40.181Z",
+      "partPageUrl": "https://cpapcompare.com/parts/39231"
+    },
+    {
+      "mpn": "39231",
+      "supplyFamilyId": null,
+      "partName": "ResMed AirSense 11 / AirCurve 11 65W 12V/24V DC-to-DC Converter",
+      "category": "power",
+      "machineGenerations": [
+        "AirSense 11"
+      ],
+      "rxRequired": false,
+      "sellerSlug": "cpapx",
+      "sellerName": "CPAPX",
+      "priceUsd": 95,
+      "unitsPerPack": 1,
+      "packLabel": "DC converter",
+      "pricePerUnitUsd": 95,
+      "inStock": true,
+      "stockNote": "In stock",
+      "checkedAt": "2026-12-30T23:19:40.129Z",
+      "partPageUrl": "https://cpapcompare.com/parts/39231"
+    },
+    {
+      "mpn": "39231",
+      "supplyFamilyId": null,
+      "partName": "ResMed AirSense 11 / AirCurve 11 65W 12V/24V DC-to-DC Converter",
+      "category": "power",
+      "machineGenerations": [
+        "AirSense 11"
+      ],
+      "rxRequired": false,
+      "sellerSlug": "directhomemedical",
+      "sellerName": "Direct Home Medical",
+      "priceUsd": 95,
+      "unitsPerPack": 1,
+      "packLabel": "DC converter",
+      "pricePerUnitUsd": 95,
+      "inStock": true,
+      "stockNote": "In stock",
+      "checkedAt": "2026-12-30T23:19:40.272Z",
+      "partPageUrl": "https://cpapcompare.com/parts/39231"
+    },
+    {
       "mpn": "39300",
       "supplyFamilyId": "airsense-11-std-filter",
       "partName": "ResMed AirSense 11 / AirCurve 11 Standard Disposable Filter (1-Pack)",
@@ -5927,6 +6067,86 @@
       "stockNote": "In stock",
       "checkedAt": "2026-12-30T18:01:03.875+00:00",
       "partPageUrl": "https://cpapcompare.com/parts/400VIT115"
+    },
+    {
+      "mpn": "505001",
+      "supplyFamilyId": null,
+      "partName": "Transcend Micro PowerAway P8 Portable CPAP Battery",
+      "category": "power",
+      "machineGenerations": [
+        "Transcend Micro"
+      ],
+      "rxRequired": false,
+      "sellerSlug": "lofta",
+      "sellerName": "Lofta",
+      "priceUsd": 349.95,
+      "unitsPerPack": 1,
+      "packLabel": "backup battery",
+      "pricePerUnitUsd": 349.95,
+      "inStock": true,
+      "stockNote": "In stock",
+      "checkedAt": "2026-12-30T23:19:40.126Z",
+      "partPageUrl": "https://cpapcompare.com/parts/505001"
+    },
+    {
+      "mpn": "505001",
+      "supplyFamilyId": null,
+      "partName": "Transcend Micro PowerAway P8 Portable CPAP Battery",
+      "category": "power",
+      "machineGenerations": [
+        "Transcend Micro"
+      ],
+      "rxRequired": false,
+      "sellerSlug": "cpapx",
+      "sellerName": "CPAPX",
+      "priceUsd": 349.95,
+      "unitsPerPack": 1,
+      "packLabel": "backup battery",
+      "pricePerUnitUsd": 349.95,
+      "inStock": true,
+      "stockNote": "In stock",
+      "checkedAt": "2026-12-30T23:19:40.142Z",
+      "partPageUrl": "https://cpapcompare.com/parts/505001"
+    },
+    {
+      "mpn": "505001",
+      "supplyFamilyId": null,
+      "partName": "Transcend Micro PowerAway P8 Portable CPAP Battery",
+      "category": "power",
+      "machineGenerations": [
+        "Transcend Micro"
+      ],
+      "rxRequired": false,
+      "sellerSlug": "directhomemedical",
+      "sellerName": "Direct Home Medical",
+      "priceUsd": 349.95,
+      "unitsPerPack": 1,
+      "packLabel": "backup battery",
+      "pricePerUnitUsd": 349.95,
+      "inStock": true,
+      "stockNote": "In stock",
+      "checkedAt": "2026-12-30T23:19:40.248Z",
+      "partPageUrl": "https://cpapcompare.com/parts/505001"
+    },
+    {
+      "mpn": "505001",
+      "supplyFamilyId": null,
+      "partName": "Transcend Micro PowerAway P8 Portable CPAP Battery",
+      "category": "power",
+      "machineGenerations": [
+        "Transcend Micro"
+      ],
+      "rxRequired": false,
+      "sellerSlug": "thecpapshop",
+      "sellerName": "The CPAP Shop",
+      "priceUsd": 349.95,
+      "unitsPerPack": 1,
+      "packLabel": "backup battery",
+      "pricePerUnitUsd": 349.95,
+      "inStock": true,
+      "stockNote": "In stock",
+      "checkedAt": "2026-12-30T23:19:40.142Z",
+      "partPageUrl": "https://cpapcompare.com/parts/505001"
     },
     {
       "mpn": "506001",
@@ -10719,6 +10939,102 @@
       "partPageUrl": "https://cpapcompare.com/parts/PILOT-12"
     },
     {
+      "mpn": "PILOT-FLEX",
+      "supplyFamilyId": null,
+      "partName": "Medistrom Pilot-Flex Dual-Voltage (12V/24V) CPAP Backup Battery (98 Wh)",
+      "category": "power",
+      "machineGenerations": [
+        "AirSense 11",
+        "AirSense 10",
+        "AirMini",
+        "DreamStation",
+        "Luna G3"
+      ],
+      "rxRequired": false,
+      "sellerSlug": "cpapx",
+      "sellerName": "CPAPX",
+      "priceUsd": 359,
+      "unitsPerPack": 1,
+      "packLabel": "backup battery",
+      "pricePerUnitUsd": 359,
+      "inStock": true,
+      "stockNote": "In stock",
+      "checkedAt": "2026-12-30T23:19:40.165Z",
+      "partPageUrl": "https://cpapcompare.com/parts/PILOT-FLEX"
+    },
+    {
+      "mpn": "PILOT-FLEX",
+      "supplyFamilyId": null,
+      "partName": "Medistrom Pilot-Flex Dual-Voltage (12V/24V) CPAP Backup Battery (98 Wh)",
+      "category": "power",
+      "machineGenerations": [
+        "AirSense 11",
+        "AirSense 10",
+        "AirMini",
+        "DreamStation",
+        "Luna G3"
+      ],
+      "rxRequired": false,
+      "sellerSlug": "directhomemedical",
+      "sellerName": "Direct Home Medical",
+      "priceUsd": 359,
+      "unitsPerPack": 1,
+      "packLabel": "backup battery",
+      "pricePerUnitUsd": 359,
+      "inStock": true,
+      "stockNote": "In stock",
+      "checkedAt": "2026-12-30T23:19:40.263Z",
+      "partPageUrl": "https://cpapcompare.com/parts/PILOT-FLEX"
+    },
+    {
+      "mpn": "PILOT-FLEX",
+      "supplyFamilyId": null,
+      "partName": "Medistrom Pilot-Flex Dual-Voltage (12V/24V) CPAP Backup Battery (98 Wh)",
+      "category": "power",
+      "machineGenerations": [
+        "AirSense 11",
+        "AirSense 10",
+        "AirMini",
+        "DreamStation",
+        "Luna G3"
+      ],
+      "rxRequired": false,
+      "sellerSlug": "lofta",
+      "sellerName": "Lofta",
+      "priceUsd": 365,
+      "unitsPerPack": 1,
+      "packLabel": "backup battery",
+      "pricePerUnitUsd": 365,
+      "inStock": true,
+      "stockNote": "In stock",
+      "checkedAt": "2026-12-30T23:19:40.102Z",
+      "partPageUrl": "https://cpapcompare.com/parts/PILOT-FLEX"
+    },
+    {
+      "mpn": "PILOT-FLEX",
+      "supplyFamilyId": null,
+      "partName": "Medistrom Pilot-Flex Dual-Voltage (12V/24V) CPAP Backup Battery (98 Wh)",
+      "category": "power",
+      "machineGenerations": [
+        "AirSense 11",
+        "AirSense 10",
+        "AirMini",
+        "DreamStation",
+        "Luna G3"
+      ],
+      "rxRequired": false,
+      "sellerSlug": "thecpapshop",
+      "sellerName": "The CPAP Shop",
+      "priceUsd": 365,
+      "unitsPerPack": 1,
+      "packLabel": "backup battery",
+      "pricePerUnitUsd": 365,
+      "inStock": true,
+      "stockNote": "In stock",
+      "checkedAt": "2026-12-30T23:19:40.165Z",
+      "partPageUrl": "https://cpapcompare.com/parts/PILOT-FLEX"
+    },
+    {
       "mpn": "SLN1MA",
       "supplyFamilyId": null,
       "partName": "Fisher & Paykel Solo AutoFit Nasal CPAP Mask (Medium, RX)",
@@ -10906,6 +11222,134 @@
       "stockNote": "In stock",
       "checkedAt": "2026-12-30T18:01:03.28+00:00",
       "partPageUrl": "https://cpapcompare.com/parts/VIT1SMLA"
+    },
+    {
+      "mpn": "ZOPEC-4000",
+      "supplyFamilyId": null,
+      "partName": "Zopec Explore 4000 CPAP Backup Battery with Online UPS (130 Wh)",
+      "category": "power",
+      "machineGenerations": [
+        "AirSense 11",
+        "AirSense 10",
+        "AirMini",
+        "DreamStation",
+        "Luna G3",
+        "SleepStyle",
+        "Transcend Micro"
+      ],
+      "rxRequired": false,
+      "sellerSlug": "lofta",
+      "sellerName": "Lofta",
+      "priceUsd": 379,
+      "unitsPerPack": 1,
+      "packLabel": "backup battery",
+      "pricePerUnitUsd": 379,
+      "inStock": true,
+      "stockNote": "In stock",
+      "checkedAt": "2026-12-30T23:19:40.107Z",
+      "partPageUrl": "https://cpapcompare.com/parts/ZOPEC-4000"
+    },
+    {
+      "mpn": "ZOPEC-4000",
+      "supplyFamilyId": null,
+      "partName": "Zopec Explore 4000 CPAP Backup Battery with Online UPS (130 Wh)",
+      "category": "power",
+      "machineGenerations": [
+        "AirSense 11",
+        "AirSense 10",
+        "AirMini",
+        "DreamStation",
+        "Luna G3",
+        "SleepStyle",
+        "Transcend Micro"
+      ],
+      "rxRequired": false,
+      "sellerSlug": "thecpapshop",
+      "sellerName": "The CPAP Shop",
+      "priceUsd": 379.99,
+      "unitsPerPack": 1,
+      "packLabel": "backup battery",
+      "pricePerUnitUsd": 379.99,
+      "inStock": true,
+      "stockNote": "In stock",
+      "checkedAt": "2026-12-30T23:19:40.181Z",
+      "partPageUrl": "https://cpapcompare.com/parts/ZOPEC-4000"
+    },
+    {
+      "mpn": "ZOPEC-8000",
+      "supplyFamilyId": null,
+      "partName": "Zopec Explore 8000 Multi-Night CPAP Power Station with Online UPS (288 Wh)",
+      "category": "power",
+      "machineGenerations": [
+        "AirSense 11",
+        "AirSense 10",
+        "AirMini",
+        "DreamStation",
+        "Luna G3",
+        "SleepStyle",
+        "Transcend Micro"
+      ],
+      "rxRequired": false,
+      "sellerSlug": "lofta",
+      "sellerName": "Lofta",
+      "priceUsd": 539,
+      "unitsPerPack": 1,
+      "packLabel": "backup power station",
+      "pricePerUnitUsd": 539,
+      "inStock": true,
+      "stockNote": "In stock",
+      "checkedAt": "2026-12-30T23:19:40.111Z",
+      "partPageUrl": "https://cpapcompare.com/parts/ZOPEC-8000"
+    },
+    {
+      "mpn": "ZOPEC-MINI",
+      "supplyFamilyId": null,
+      "partName": "Zopec Explore Mini CPAP Backup Battery with Online UPS (98 Wh)",
+      "category": "power",
+      "machineGenerations": [
+        "AirMini",
+        "AirSense 11",
+        "AirSense 10",
+        "DreamStation",
+        "Luna G3",
+        "Transcend Micro"
+      ],
+      "rxRequired": false,
+      "sellerSlug": "lofta",
+      "sellerName": "Lofta",
+      "priceUsd": 349,
+      "unitsPerPack": 1,
+      "packLabel": "backup battery",
+      "pricePerUnitUsd": 349,
+      "inStock": true,
+      "stockNote": "In stock",
+      "checkedAt": "2026-12-30T23:19:40.142Z",
+      "partPageUrl": "https://cpapcompare.com/parts/ZOPEC-MINI"
+    },
+    {
+      "mpn": "ZOPEC-MINI",
+      "supplyFamilyId": null,
+      "partName": "Zopec Explore Mini CPAP Backup Battery with Online UPS (98 Wh)",
+      "category": "power",
+      "machineGenerations": [
+        "AirMini",
+        "AirSense 11",
+        "AirSense 10",
+        "DreamStation",
+        "Luna G3",
+        "Transcend Micro"
+      ],
+      "rxRequired": false,
+      "sellerSlug": "thecpapshop",
+      "sellerName": "The CPAP Shop",
+      "priceUsd": 349.99,
+      "unitsPerPack": 1,
+      "packLabel": "backup battery",
+      "pricePerUnitUsd": 349.99,
+      "inStock": true,
+      "stockNote": "In stock",
+      "checkedAt": "2026-12-30T23:19:40.115Z",
+      "partPageUrl": "https://cpapcompare.com/parts/ZOPEC-MINI"
     }
   ]
 }
