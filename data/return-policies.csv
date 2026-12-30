@@ -1,0 +1,11 @@
+seller_slug,seller_name,domain,unopened_window_days,unopened_window_basis,unopened_restocking_fee_pct,unopened_fee_waiver_note,unopened_return_shipping,rma_required,opened_parts_allowed,supports_mask_fit_guarantee,mask_fit_guarantee_label,canonical_url,last_verified
+cpapsupplies,CPAPSupplies.com,cpapsupplies.com,30,purchase,0,,Customer pays return shipping,true,false,true,30-day free mask exchange,https://cpapcompare.com/return-policies#cpapsupplies,2026-12-30
+lofta,Lofta,lofta.com,60,delivery,0,,Return shipping deducted from refund,true,true,true,60-night mask exchange,https://cpapcompare.com/return-policies#lofta,2026-12-30
+directhomemedical,Direct Home Medical,directhomemedical.com,30,purchase,10,Waived for store credit,Customer pays return shipping,false,false,true,DirectPromise mask trial (store credit),https://cpapcompare.com/return-policies#directhomemedical,2026-12-30
+cpapx,CPAPX,cpapx.com,30,ship,15,,Customer pays return shipping,false,false,true,Risk Free Trial (15-30d store credit),https://cpapcompare.com/return-policies#cpapx,2026-12-30
+thecpapshop,The CPAP Shop,thecpapshop.com,75,ship,0,,Customer pays return shipping (unless Redo protection added),true,false,true,75-night mask fit exchange,https://cpapcompare.com/return-policies#thecpapshop,2026-12-30
+1800cpap,1800CPAP,1800cpap.com,45,delivery,5,Waived on exchange,Customer pays return shipping,true,false,true,30-day guarantee on select masks (store credit),https://cpapcompare.com/return-policies#1800cpap,2026-12-30
+resmed-direct,ResMed eShop (US),eshop.resmed.com,30,delivery,0,,Prior authorization required via ResMed eShop support,true,false,true,30-day full-mask exchange only,https://cpapcompare.com/return-policies#resmed-direct,2026-12-30
+mfi-medical,MFI Medical,mfimedical.com,30,delivery,0,,Free return shipping (contiguous US),true,false,false,No opened mask fit guarantee,https://cpapcompare.com/return-policies#mfi-medical,2026-12-30
+greatermedical,GreaterMedical.com,greatermedical.com,30,delivery,,,Customer pays return shipping; RA required (25% fee if refused or no RA),true,false,false,No opened mask fit guarantee,https://cpapcompare.com/return-policies#greatermedical,2026-12-30
+amazon,Amazon,amazon.com,,per-listing,,,Varies by listing and Prime eligibility,false,false,false,No CPAP mask fit guarantee,https://cpapcompare.com/return-policies#amazon,2026-12-30
