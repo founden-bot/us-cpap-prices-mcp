@@ -6,8 +6,8 @@ Maintained by [CPAPcompare.com](https://cpapcompare.com/?utm_source=github&utm_m
 
 ## Dataset Snapshot (2026-12-30)
 
-- **65 official OEM US MPNs** across **3 manufacturers**: ResMed (AirSense 11, AirSense 10, AirMini, AirFit, AirTouch), Philips Respironics (DreamWear Nasal, Full Face, Pillow parts), and Fisher & Paykel (Solo, Evora Full, Vitera).
-- **320 live verified offers (312 in stock)** across 8 US shops: 1800CPAP, CPAPSupplies.com, CPAPX, Direct Home Medical, Lofta, MFI Medical, ResMed Direct, and The CPAP Shop.
+- **70 official OEM US MPNs** across **3 manufacturers**: ResMed (AirSense 11, AirSense 10, AirMini, AirFit, AirTouch), Philips Respironics (DreamWear Nasal FitPack 1116700 + cushions/frames/headgear), and Fisher & Paykel (Solo, Evora Full, Vitera).
+- **339 live verified offers (331 in stock)** across 8 US shops: 1800CPAP, CPAPSupplies.com, CPAPX, Direct Home Medical, Lofta, MFI Medical, ResMed Direct, and The CPAP Shop.
 - Every record matches strictly by official OEM manufacturer part number (MPN) with FDA prescription status, box contents, and US shipping thresholds.
 
 ## Live Machine-Readable Endpoints (Free, No Auth)
@@ -23,8 +23,8 @@ Maintained by [CPAPcompare.com](https://cpapcompare.com/?utm_source=github&utm_m
 ## MCP Tools Available
 
 1. `compare_cpap_machines` - Live US cash-pay totals for ResMed AirSense 11 (39000), AirSense 10 (37208), and AirMini (38113).
-2. `compare_cpap_masks` - Live US prices for 13 ResMed and Fisher & Paykel complete mask systems.
-3. `lookup_resmed_mpn` - Box contents, compatibility, FDA RX rules, and live shop offers for any of the 65 verified ResMed, Philips DreamWear, or Fisher & Paykel MPNs.
+2. `compare_cpap_masks` - Live US prices for 14 ResMed, Philips Respironics DreamWear, and Fisher & Paykel complete mask systems.
+3. `lookup_resmed_mpn` - Box contents, compatibility, FDA RX rules, and live shop offers for any of the 70 verified ResMed, Philips DreamWear, or Fisher & Paykel MPNs.
 4. `compare_cpap_basket` - Computes single-shop delivered order totals (shipping counted once per shop) vs. 2-shop split savings.
 
 ## Interactive US Cash-Pay Comparisons & Tools
