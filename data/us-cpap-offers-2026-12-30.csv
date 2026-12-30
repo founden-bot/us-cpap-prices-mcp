@@ -1,0 +1,286 @@
+mpn,retailer,retailer_slug,price_usd,in_stock,matched_sku,checked_at_utc,compare_url
+36851,ResMed eShop (US),resmed-direct,9,True,36851,2026-12-30T12:36:47.574Z,https://cpapcompare.com/parts/36851?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+36852,CPAPSupplies.com,cpapsupplies,28,True,4263,2026-12-30T12:36:39.192Z,https://cpapcompare.com/parts/36852?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+36852,ResMed eShop (US),resmed-direct,29,True,36852,2026-12-30T12:36:47.574Z,https://cpapcompare.com/parts/36852?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+36852,Lofta,lofta,32,True,MP-FT-RMD-10F12,2026-12-30T12:36:40.058Z,https://cpapcompare.com/parts/36852?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+36852,1800CPAP,1800cpap,37.95,True,36852,2026-12-30T12:36:46.514Z,https://cpapcompare.com/parts/36852?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+37208,1800CPAP,1800cpap,839.95,True,37208,2026-12-30T12:36:50.185Z,https://cpapcompare.com/parts/37208?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+37208,CPAPSupplies.com,cpapsupplies,960,False,9444,2026-12-30T12:36:49.531Z,https://cpapcompare.com/parts/37208?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+37208,Lofta,lofta,960,True,MC-AA-RMD-AS10C,2026-12-30T12:36:50.127Z,https://cpapcompare.com/parts/37208?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+37208,Direct Home Medical,directhomemedical,960,True,37208,2026-12-30T12:36:50.861Z,https://cpapcompare.com/parts/37208?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+37208,CPAPX,cpapx,960,True,37208,2026-12-30T12:36:51.631Z,https://cpapcompare.com/parts/37208?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+37298,1800CPAP,1800cpap,44.95,True,37298,2026-12-30T12:36:46.518Z,https://cpapcompare.com/parts/37298?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+37298,CPAPSupplies.com,cpapsupplies,46,True,9715,2026-12-30T12:36:39.181Z,https://cpapcompare.com/parts/37298?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+37298,Lofta,lofta,46,True,HS-HE-RMD-CLMLN-TP-A10,2026-12-30T12:36:39.985Z,https://cpapcompare.com/parts/37298?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+37298,Direct Home Medical,directhomemedical,46,True,37298,2026-12-30T12:36:41.629Z,https://cpapcompare.com/parts/37298?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+37298,CPAPX,cpapx,46,True,37298,2026-12-30T12:36:43.008Z,https://cpapcompare.com/parts/37298?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+37298,The CPAP Shop,thecpapshop,46,True,HS-HE-RMD-CLMLN-TP-A10,2026-12-30T12:36:44.175Z,https://cpapcompare.com/parts/37298?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+37298,ResMed eShop (US),resmed-direct,49,True,37298,2026-12-30T12:36:47.405Z,https://cpapcompare.com/parts/37298?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+37299,1800CPAP,1800cpap,27.95,True,37299,2026-12-30T12:36:46.487Z,https://cpapcompare.com/parts/37299?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+37299,Lofta,lofta,29,True,HU-CH-RMD-A10S-TP-ST,2026-12-30T12:36:40.051Z,https://cpapcompare.com/parts/37299?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+37299,Direct Home Medical,directhomemedical,29,True,37299,2026-12-30T12:36:41.615Z,https://cpapcompare.com/parts/37299?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+37299,CPAPX,cpapx,29,True,37299,2026-12-30T12:36:43.133Z,https://cpapcompare.com/parts/37299?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+37299,The CPAP Shop,thecpapshop,29,True,HU-CH-RMD-A10S-TP-ST,2026-12-30T12:36:44.346Z,https://cpapcompare.com/parts/37299?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+37299,ResMed eShop (US),resmed-direct,31,True,37299,2026-12-30T12:36:47.519Z,https://cpapcompare.com/parts/37299?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+37299,CPAPSupplies.com,cpapsupplies,38.67,True,9212,2026-12-30T12:36:39.188Z,https://cpapcompare.com/parts/37299?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+37299,MFI Medical,mfi-medical,44.74,True,REC-37299,2026-12-30T12:36:48.480Z,https://cpapcompare.com/parts/37299?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38011,Lofta,lofta,56,True,MP-MP-RMD-AMMSP-TP-T20,2026-12-30T12:36:39.465Z,https://cpapcompare.com/parts/38011?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38011,Direct Home Medical,directhomemedical,56,True,38011,2026-12-30T12:36:40.839Z,https://cpapcompare.com/parts/38011?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38011,CPAPX,cpapx,56,True,38011,2026-12-30T12:36:42.288Z,https://cpapcompare.com/parts/38011?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38011,The CPAP Shop,thecpapshop,56,True,MP-MP-RMD-AMMSP-TP-T20,2026-12-30T12:36:43.937Z,https://cpapcompare.com/parts/38011?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38011,ResMed eShop (US),resmed-direct,56,True,38011,2026-12-30T12:36:46.813Z,https://cpapcompare.com/parts/38011?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38012,1800CPAP,1800cpap,39.95,False,38012,2026-12-30T12:36:45.827Z,https://cpapcompare.com/parts/38012?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38012,CPAPSupplies.com,cpapsupplies,44,False,27631,2026-12-30T12:36:39.176Z,https://cpapcompare.com/parts/38012?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38012,Lofta,lofta,44,True,HU-HP-RMD-HX-SZ-3-TP-F20,2026-12-30T12:36:39.684Z,https://cpapcompare.com/parts/38012?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38012,Direct Home Medical,directhomemedical,44,True,38012,2026-12-30T12:36:41.327Z,https://cpapcompare.com/parts/38012?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38012,CPAPX,cpapx,44,True,38012,2026-12-30T12:36:42.715Z,https://cpapcompare.com/parts/38012?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38012,ResMed eShop (US),resmed-direct,44,True,38012,2026-12-30T12:36:47.159Z,https://cpapcompare.com/parts/38012?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38012,MFI Medical,mfi-medical,44,True,REC-38012,2026-12-30T12:36:48.450Z,https://cpapcompare.com/parts/38012?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38013,MFI Medical,mfi-medical,62.02,True,REC-38013,2026-12-30T12:36:48.217Z,https://cpapcompare.com/parts/38013?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38013,Lofta,lofta,74,True,HU-HP-RMD-HX-SZ-6-TP-F20,2026-12-30T12:36:39.684Z,https://cpapcompare.com/parts/38013?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38013,Direct Home Medical,directhomemedical,74,True,38013,2026-12-30T12:36:41.327Z,https://cpapcompare.com/parts/38013?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38013,CPAPX,cpapx,74,True,38013,2026-12-30T12:36:42.715Z,https://cpapcompare.com/parts/38013?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38013,ResMed eShop (US),resmed-direct,74,True,38013,2026-12-30T12:36:47.159Z,https://cpapcompare.com/parts/38013?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38113,1800CPAP,1800cpap,917.95,True,38113,2026-12-30T12:36:50.002Z,https://cpapcompare.com/parts/38113?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38113,CPAPSupplies.com,cpapsupplies,919,True,15759,2026-12-30T12:36:49.516Z,https://cpapcompare.com/parts/38113?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38113,Lofta,lofta,919,True,MC-AA-RMD-AMIN,2026-12-30T12:36:50.236Z,https://cpapcompare.com/parts/38113?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38113,Direct Home Medical,directhomemedical,919,True,38113-BUNDLE,2026-12-30T12:36:51.093Z,https://cpapcompare.com/parts/38113?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38113,CPAPX,cpapx,919,True,38113-BUNDLE,2026-12-30T12:36:51.853Z,https://cpapcompare.com/parts/38113?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38809,CPAPSupplies.com,cpapsupplies,37,True,15763,2026-12-30T12:36:39.164Z,https://cpapcompare.com/parts/38809?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38809,Lofta,lofta,37,True,HU-HP-RMD-HX-SZ-3-TP-ST,2026-12-30T12:36:39.672Z,https://cpapcompare.com/parts/38809?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38809,Direct Home Medical,directhomemedical,37,True,38809,2026-12-30T12:36:41.147Z,https://cpapcompare.com/parts/38809?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38809,CPAPX,cpapx,37,True,38809,2026-12-30T12:36:42.487Z,https://cpapcompare.com/parts/38809?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38809,The CPAP Shop,thecpapshop,37,True,HU-HP-RMD-HX-SZ-3-TP-ST,2026-12-30T12:36:44.182Z,https://cpapcompare.com/parts/38809?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38809,ResMed eShop (US),resmed-direct,37,True,38809,2026-12-30T12:36:46.997Z,https://cpapcompare.com/parts/38809?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38810,1800CPAP,1800cpap,57.95,True,38810,2026-12-30T12:36:45.566Z,https://cpapcompare.com/parts/38810?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38810,CPAPSupplies.com,cpapsupplies,62,True,19256,2026-12-30T12:36:39.169Z,https://cpapcompare.com/parts/38810?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38810,Lofta,lofta,62,True,HU-HP-RMD-HX-SZ-6-TP-ST,2026-12-30T12:36:39.672Z,https://cpapcompare.com/parts/38810?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38810,Direct Home Medical,directhomemedical,62,True,38810,2026-12-30T12:36:41.147Z,https://cpapcompare.com/parts/38810?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38810,CPAPX,cpapx,62,True,38810,2026-12-30T12:36:42.487Z,https://cpapcompare.com/parts/38810?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38810,The CPAP Shop,thecpapshop,62,True,HU-HP-RMD-HX-SZ-6-TP-ST,2026-12-30T12:36:44.182Z,https://cpapcompare.com/parts/38810?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38810,ResMed eShop (US),resmed-direct,62,True,38810,2026-12-30T12:36:46.997Z,https://cpapcompare.com/parts/38810?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38813,1800CPAP,1800cpap,52.95,True,38813,2026-12-30T12:36:45.832Z,https://cpapcompare.com/parts/38813?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38813,Lofta,lofta,62,True,HU-HP-RMD-HX-SZ-6-TP-PLS,2026-12-30T12:36:39.698Z,https://cpapcompare.com/parts/38813?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38813,Direct Home Medical,directhomemedical,62,True,38813,2026-12-30T12:36:41.323Z,https://cpapcompare.com/parts/38813?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38813,CPAPX,cpapx,62,True,38813,2026-12-30T12:36:42.617Z,https://cpapcompare.com/parts/38813?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38813,The CPAP Shop,thecpapshop,62,True,HU-HP-RMD-HX-SZ-6-TP-PLS,2026-12-30T12:36:44.182Z,https://cpapcompare.com/parts/38813?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38813,ResMed eShop (US),resmed-direct,62,True,38813,2026-12-30T12:36:46.997Z,https://cpapcompare.com/parts/38813?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38815,1800CPAP,1800cpap,7.95,True,38815,2026-12-30T12:36:45.851Z,https://cpapcompare.com/parts/38815?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38815,ResMed eShop (US),resmed-direct,8,True,38815,2026-12-30T12:36:47.218Z,https://cpapcompare.com/parts/38815?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38815,MFI Medical,mfi-medical,16.4,True,REC-38815,2026-12-30T12:36:48.371Z,https://cpapcompare.com/parts/38815?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38816,1800CPAP,1800cpap,35.95,True,38816,2026-12-30T12:36:46.160Z,https://cpapcompare.com/parts/38816?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38816,Lofta,lofta,42,True,MP-FT-COM-AMF12,2026-12-30T12:36:39.866Z,https://cpapcompare.com/parts/38816?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38816,ResMed eShop (US),resmed-direct,42,True,38816,2026-12-30T12:36:47.218Z,https://cpapcompare.com/parts/38816?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38822,MFI Medical,mfi-medical,28.82,False,REC-38822,2026-12-30T12:36:48.194Z,https://cpapcompare.com/parts/38822?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38822,CPAPSupplies.com,cpapsupplies,37,True,19228,2026-12-30T12:36:39.167Z,https://cpapcompare.com/parts/38822?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38822,Lofta,lofta,37,True,HS-SD-RMD-AMTUB,2026-12-30T12:36:39.670Z,https://cpapcompare.com/parts/38822?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38822,The CPAP Shop,thecpapshop,37,True,HS-SD-RMD-AMTUB,2026-12-30T12:36:43.729Z,https://cpapcompare.com/parts/38822?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38822,ResMed eShop (US),resmed-direct,37,True,38822,2026-12-30T12:36:47.041Z,https://cpapcompare.com/parts/38822?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38823,CPAPSupplies.com,cpapsupplies,62,True,15761,2026-12-30T12:36:39.152Z,https://cpapcompare.com/parts/38823?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38823,Lofta,lofta,62,True,MP-MP-RMD-AMMKPK-TP-AFN20,2026-12-30T12:36:39.485Z,https://cpapcompare.com/parts/38823?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38823,Direct Home Medical,directhomemedical,62,True,38823,2026-12-30T12:36:40.835Z,https://cpapcompare.com/parts/38823?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38823,The CPAP Shop,thecpapshop,62,True,MP-MP-RMD-AMMKPK-TP-AFN20,2026-12-30T12:36:43.673Z,https://cpapcompare.com/parts/38823?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38823,ResMed eShop (US),resmed-direct,62,True,38823,2026-12-30T12:36:46.556Z,https://cpapcompare.com/parts/38823?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38824,Lofta,lofta,165,True,MP-MP-RMD-AMMKPK-TP-AFP10,2026-12-30T12:36:39.474Z,https://cpapcompare.com/parts/38824?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38824,Direct Home Medical,directhomemedical,165,True,38824,2026-12-30T12:36:41.034Z,https://cpapcompare.com/parts/38824?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38824,The CPAP Shop,thecpapshop,165,True,MP-MP-RMD-AMMKPK-TP-AFP10,2026-12-30T12:36:43.675Z,https://cpapcompare.com/parts/38824?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38824,ResMed eShop (US),resmed-direct,165,True,38824,2026-12-30T12:36:46.810Z,https://cpapcompare.com/parts/38824?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38843,Direct Home Medical,directhomemedical,19,True,38843,2026-12-30T12:36:41.098Z,https://cpapcompare.com/parts/38843?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38843,CPAPX,cpapx,19,True,38843,2026-12-30T12:36:42.476Z,https://cpapcompare.com/parts/38843?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38843,ResMed eShop (US),resmed-direct,19,True,38843,2026-12-30T12:36:47.062Z,https://cpapcompare.com/parts/38843?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38844,CPAPSupplies.com,cpapsupplies,19,True,20542,2026-12-30T12:36:39.161Z,https://cpapcompare.com/parts/38844?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38844,Lofta,lofta,19,True,HS-CC-RMD-MKCON-TP-AFN20,2026-12-30T12:36:39.487Z,https://cpapcompare.com/parts/38844?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38844,Direct Home Medical,directhomemedical,19,True,38844,2026-12-30T12:36:41.037Z,https://cpapcompare.com/parts/38844?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38844,CPAPX,cpapx,19,True,38844,2026-12-30T12:36:42.434Z,https://cpapcompare.com/parts/38844?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+38844,ResMed eShop (US),resmed-direct,19,True,38844,2026-12-30T12:36:47.072Z,https://cpapcompare.com/parts/38844?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+39000,1800CPAP,1800cpap,849.95,True,39000,2026-12-30T12:36:49.951Z,https://cpapcompare.com/parts/39000?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+39000,Lofta,lofta,1004,True,MC-AA-RMD-AS11S,2026-12-30T12:36:49.846Z,https://cpapcompare.com/parts/39000?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+39000,Direct Home Medical,directhomemedical,1004,True,39000,2026-12-30T12:36:50.838Z,https://cpapcompare.com/parts/39000?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+39000,CPAPX,cpapx,1004,True,39000,2026-12-30T12:36:51.815Z,https://cpapcompare.com/parts/39000?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+39000,CPAPSupplies.com,cpapsupplies,1044,True,24358,2026-12-30T12:36:49.489Z,https://cpapcompare.com/parts/39000?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+39100,1800CPAP,1800cpap,28.95,True,39100,2026-12-30T12:36:46.172Z,https://cpapcompare.com/parts/39100?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+39100,CPAPSupplies.com,cpapsupplies,29,True,24359,2026-12-30T12:36:39.183Z,https://cpapcompare.com/parts/39100?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+39100,Lofta,lofta,29,True,HU-CH-RMD-S11,2026-12-30T12:36:39.982Z,https://cpapcompare.com/parts/39100?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+39100,Direct Home Medical,directhomemedical,29,True,39100,2026-12-30T12:36:41.368Z,https://cpapcompare.com/parts/39100?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+39100,CPAPX,cpapx,29,True,39100,2026-12-30T12:36:42.815Z,https://cpapcompare.com/parts/39100?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+39100,The CPAP Shop,thecpapshop,29,True,HU-CH-RMD-S11,2026-12-30T12:36:44.034Z,https://cpapcompare.com/parts/39100?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+39100,ResMed eShop (US),resmed-direct,31,True,39100,2026-12-30T12:36:47.321Z,https://cpapcompare.com/parts/39100?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+39100,MFI Medical,mfi-medical,44.99,True,REC-39100,2026-12-30T12:36:48.417Z,https://cpapcompare.com/parts/39100?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+39102,1800CPAP,1800cpap,44.95,True,39102,2026-12-30T12:36:46.164Z,https://cpapcompare.com/parts/39102?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+39102,CPAPSupplies.com,cpapsupplies,46,True,24362,2026-12-30T12:36:39.179Z,https://cpapcompare.com/parts/39102?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+39102,Lofta,lofta,46,True,HS-HE-RMD-CLMLN-TP-A11,2026-12-30T12:36:39.862Z,https://cpapcompare.com/parts/39102?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+39102,Direct Home Medical,directhomemedical,46,True,39102,2026-12-30T12:36:41.364Z,https://cpapcompare.com/parts/39102?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+39102,CPAPX,cpapx,46,True,39102,2026-12-30T12:36:42.832Z,https://cpapcompare.com/parts/39102?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+39102,ResMed eShop (US),resmed-direct,49,True,39102,2026-12-30T12:36:47.224Z,https://cpapcompare.com/parts/39102?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+39301,CPAPX,cpapx,8,True,39301,2026-12-30T12:36:42.906Z,https://cpapcompare.com/parts/39301?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+39301,1800CPAP,1800cpap,8.95,True,39301,2026-12-30T12:36:46.168Z,https://cpapcompare.com/parts/39301?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+39301,ResMed eShop (US),resmed-direct,9,True,39301,2026-12-30T12:36:47.379Z,https://cpapcompare.com/parts/39301?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+39302,CPAPX,cpapx,28,True,39302,2026-12-30T12:36:42.906Z,https://cpapcompare.com/parts/39302?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+39302,ResMed eShop (US),resmed-direct,29,True,39302,2026-12-30T12:36:47.379Z,https://cpapcompare.com/parts/39302?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+400EVF115,Lofta,lofta,54,True,MK-CU-FNP-EVOFF-SZ-SM,2026-12-30T12:36:53.140Z,https://cpapcompare.com/parts/400EVF115?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+400EVF115,Direct Home Medical,directhomemedical,54,True,400EVF115,2026-12-30T12:36:54.019Z,https://cpapcompare.com/parts/400EVF115?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+400EVF115,CPAPX,cpapx,54,True,400EVF115,2026-12-30T12:36:54.663Z,https://cpapcompare.com/parts/400EVF115?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+400EVF115,MFI Medical,mfi-medical,91.24,True,FPA-400EVF115,2026-12-30T12:36:52.580Z,https://cpapcompare.com/parts/400EVF115?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+400SLN116,Lofta,lofta,39,True,MK-CU-FNP-SLN-SZ-M,2026-12-30T12:36:53.093Z,https://cpapcompare.com/parts/400SLN116?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+400SLN116,Direct Home Medical,directhomemedical,39,True,400SLN116,2026-12-30T12:36:53.860Z,https://cpapcompare.com/parts/400SLN116?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+400SLN116,CPAPX,cpapx,39,True,400SLN116,2026-12-30T12:36:54.482Z,https://cpapcompare.com/parts/400SLN116?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+400SLN116,MFI Medical,mfi-medical,43.95,True,FPA-400SLN116,2026-12-30T12:36:52.661Z,https://cpapcompare.com/parts/400SLN116?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+400VIT115,Lofta,lofta,54,True,MK-CU-FNP-VTRA-SZ-M,2026-12-30T12:36:53.283Z,https://cpapcompare.com/parts/400VIT115?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+400VIT115,Direct Home Medical,directhomemedical,54,True,400VIT115,2026-12-30T12:36:54.140Z,https://cpapcompare.com/parts/400VIT115?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+400VIT115,CPAPX,cpapx,54,True,400VIT115,2026-12-30T12:36:54.807Z,https://cpapcompare.com/parts/400VIT115?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+400VIT115,MFI Medical,mfi-medical,58.95,True,FPA-400VIT115,2026-12-30T12:36:52.762Z,https://cpapcompare.com/parts/400VIT115?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+62300,CPAPSupplies.com,cpapsupplies,94,True,pb_AT_N30i,2026-12-30T12:36:52.601Z,https://cpapcompare.com/parts/62300?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+62300,Lofta,lofta,130,True,MS-NS-RMD-ATN30I-TP-CM-CS-SPK-FS-ST,2026-12-30T12:36:52.839Z,https://cpapcompare.com/parts/62300?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+62300,Direct Home Medical,directhomemedical,130,True,62300,2026-12-30T12:36:53.492Z,https://cpapcompare.com/parts/62300?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+62300,CPAPX,cpapx,130,True,62300,2026-12-30T12:36:54.214Z,https://cpapcompare.com/parts/62300?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+62300,MFI Medical,mfi-medical,207.75,True,REC-62300,2026-12-30T12:36:52.291Z,https://cpapcompare.com/parts/62300?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+62331,Lofta,lofta,37,True,MK-CU-RMD-ATN30I-M,2026-12-30T12:36:52.864Z,https://cpapcompare.com/parts/62331?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+62331,Direct Home Medical,directhomemedical,37,True,62331,2026-12-30T12:36:53.479Z,https://cpapcompare.com/parts/62331?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+62331,CPAPX,cpapx,37,True,62331,2026-12-30T12:36:54.255Z,https://cpapcompare.com/parts/62331?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+62331,MFI Medical,mfi-medical,79.95,True,REC-62331,2026-12-30T12:36:52.341Z,https://cpapcompare.com/parts/62331?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+62900,CPAPSupplies.com,cpapsupplies,80,True,pb_P10-Frame-system,2026-12-30T12:36:49.560Z,https://cpapcompare.com/parts/62900?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+62900,Lofta,lofta,105,True,MS-NP-RMD-AFP10-TP-CM-ST-ST-SZ-OS,2026-12-30T12:36:50.479Z,https://cpapcompare.com/parts/62900?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+62900,Direct Home Medical,directhomemedical,105,True,62900,2026-12-30T12:36:51.522Z,https://cpapcompare.com/parts/62900?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+62900,CPAPX,cpapx,105,True,62900,2026-12-30T12:36:52.398Z,https://cpapcompare.com/parts/62900?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+62900,MFI Medical,mfi-medical,129.85,True,REC-62900,2026-12-30T12:36:49.611Z,https://cpapcompare.com/parts/62900?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+62931,CPAPSupplies.com,cpapsupplies,22,True,p_airfit_p10_pillows,2026-12-30T12:36:39.211Z,https://cpapcompare.com/parts/62931?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+62931,Lofta,lofta,22,True,MK-CU-RMD-AFP10-SZ-S,2026-12-30T12:36:40.514Z,https://cpapcompare.com/parts/62931?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+62931,The CPAP Shop,thecpapshop,22,True,MK-CU-RMD-AFP10-SZ-S,2026-12-30T12:36:44.980Z,https://cpapcompare.com/parts/62931?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+62931,ResMed eShop (US),resmed-direct,22,True,62931,2026-12-30T12:36:47.874Z,https://cpapcompare.com/parts/62931?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+62931,MFI Medical,mfi-medical,31.99,True,REC-62931,2026-12-30T12:36:49.093Z,https://cpapcompare.com/parts/62931?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+62932,CPAPSupplies.com,cpapsupplies,22,True,p_airfit_p10_pillows,2026-12-30T12:36:39.211Z,https://cpapcompare.com/parts/62932?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+62932,Lofta,lofta,22,True,MK-CU-RMD-AFP10-SZ-M,2026-12-30T12:36:40.514Z,https://cpapcompare.com/parts/62932?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+62932,The CPAP Shop,thecpapshop,22,True,MK-CU-RMD-AFP10-SZ-M,2026-12-30T12:36:44.980Z,https://cpapcompare.com/parts/62932?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+62932,ResMed eShop (US),resmed-direct,22,True,62932,2026-12-30T12:36:47.874Z,https://cpapcompare.com/parts/62932?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+62933,CPAPSupplies.com,cpapsupplies,22,True,p_airfit_p10_pillows,2026-12-30T12:36:39.211Z,https://cpapcompare.com/parts/62933?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+62933,Lofta,lofta,22,True,MK-CU-RMD-AFP10-SZ-LG,2026-12-30T12:36:40.514Z,https://cpapcompare.com/parts/62933?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+62933,The CPAP Shop,thecpapshop,22,True,MK-CU-RMD-AFP10-SZ-LG,2026-12-30T12:36:44.980Z,https://cpapcompare.com/parts/62933?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+62933,ResMed eShop (US),resmed-direct,22,True,62933,2026-12-30T12:36:47.874Z,https://cpapcompare.com/parts/62933?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+62933,MFI Medical,mfi-medical,29,True,REC-62933,2026-12-30T12:36:49.087Z,https://cpapcompare.com/parts/62933?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+62935,CPAPSupplies.com,cpapsupplies,28,True,8509,2026-12-30T12:36:39.215Z,https://cpapcompare.com/parts/62935?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+62935,Lofta,lofta,28,True,MK-HG-RMD-AFP10-CO-BLU,2026-12-30T12:36:40.530Z,https://cpapcompare.com/parts/62935?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+62935,Direct Home Medical,directhomemedical,28,True,62935,2026-12-30T12:36:41.976Z,https://cpapcompare.com/parts/62935?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+62935,CPAPX,cpapx,28,True,62935,2026-12-30T12:36:43.161Z,https://cpapcompare.com/parts/62935?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+62935,The CPAP Shop,thecpapshop,28,True,MK-HG-RMD-AFP10-CO-BLU,2026-12-30T12:36:45.124Z,https://cpapcompare.com/parts/62935?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+62935,ResMed eShop (US),resmed-direct,28,True,62935,2026-12-30T12:36:47.991Z,https://cpapcompare.com/parts/62935?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+62935,MFI Medical,mfi-medical,31.32,False,REC-62935,2026-12-30T12:36:49.174Z,https://cpapcompare.com/parts/62935?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63000,Lofta,lofta,159,True,MS-FF-RMD-ATF20-TP-CM-ST-ST-SZ-S,2026-12-30T12:36:52.980Z,https://cpapcompare.com/parts/63000?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63000,Direct Home Medical,directhomemedical,159,True,63000,2026-12-30T12:36:53.685Z,https://cpapcompare.com/parts/63000?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63000,CPAPX,cpapx,159,True,63000,2026-12-30T12:36:54.284Z,https://cpapcompare.com/parts/63000?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63000,MFI Medical,mfi-medical,209.99,True,REC-63000,2026-12-30T12:36:52.391Z,https://cpapcompare.com/parts/63000?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63028,CPAPSupplies.com,cpapsupplies,59,True,p_AT-F20-Cushion,2026-12-30T12:36:39.206Z,https://cpapcompare.com/parts/63028?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63028,Lofta,lofta,59,True,MK-CU-RMD-ATF20-SZ-S,2026-12-30T12:36:40.273Z,https://cpapcompare.com/parts/63028?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63028,Direct Home Medical,directhomemedical,59,True,63028,2026-12-30T12:36:41.884Z,https://cpapcompare.com/parts/63028?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63028,CPAPX,cpapx,59,True,63028,2026-12-30T12:36:43.145Z,https://cpapcompare.com/parts/63028?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63028,The CPAP Shop,thecpapshop,59,True,MK-CU-RMD-ATF20-SZ-S,2026-12-30T12:36:44.717Z,https://cpapcompare.com/parts/63028?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63028,ResMed eShop (US),resmed-direct,59,True,63028,2026-12-30T12:36:47.752Z,https://cpapcompare.com/parts/63028?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63028,MFI Medical,mfi-medical,69,True,REC-63028,2026-12-30T12:36:48.903Z,https://cpapcompare.com/parts/63028?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63029,CPAPSupplies.com,cpapsupplies,59,True,p_AT-F20-Cushion,2026-12-30T12:36:39.206Z,https://cpapcompare.com/parts/63029?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63029,Lofta,lofta,59,True,MK-CU-RMD-ATF20-SZ-M,2026-12-30T12:36:40.273Z,https://cpapcompare.com/parts/63029?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63029,Direct Home Medical,directhomemedical,59,True,63029,2026-12-30T12:36:41.884Z,https://cpapcompare.com/parts/63029?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63029,CPAPX,cpapx,59,True,63029,2026-12-30T12:36:43.145Z,https://cpapcompare.com/parts/63029?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63029,The CPAP Shop,thecpapshop,59,True,MK-CU-RMD-ATF20-SZ-M,2026-12-30T12:36:44.717Z,https://cpapcompare.com/parts/63029?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63029,ResMed eShop (US),resmed-direct,59,True,63029,2026-12-30T12:36:47.752Z,https://cpapcompare.com/parts/63029?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63029,MFI Medical,mfi-medical,68.99,True,REC-63029,2026-12-30T12:36:48.909Z,https://cpapcompare.com/parts/63029?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63030,CPAPSupplies.com,cpapsupplies,59,True,p_AT-F20-Cushion,2026-12-30T12:36:39.206Z,https://cpapcompare.com/parts/63030?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63030,Lofta,lofta,59,True,MK-CU-RMD-ATF20-SZ-LG,2026-12-30T12:36:40.273Z,https://cpapcompare.com/parts/63030?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63030,Direct Home Medical,directhomemedical,59,True,63030,2026-12-30T12:36:41.884Z,https://cpapcompare.com/parts/63030?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63030,CPAPX,cpapx,59,True,63030,2026-12-30T12:36:43.145Z,https://cpapcompare.com/parts/63030?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63030,The CPAP Shop,thecpapshop,59,True,MK-CU-RMD-ATF20-SZ-LG,2026-12-30T12:36:44.717Z,https://cpapcompare.com/parts/63030?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63030,ResMed eShop (US),resmed-direct,59,True,63030,2026-12-30T12:36:47.752Z,https://cpapcompare.com/parts/63030?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63030,MFI Medical,mfi-medical,69,True,REC-63030,2026-12-30T12:36:48.992Z,https://cpapcompare.com/parts/63030?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63334,CPAPSupplies.com,cpapsupplies,128,True,pb_AFit-F30i-FFM,2026-12-30T12:36:49.533Z,https://cpapcompare.com/parts/63334?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63334,Lofta,lofta,159,True,MS-FF-RMD-AFF30i-TP-CM-CS-M-FS-LG,2026-12-30T12:36:50.343Z,https://cpapcompare.com/parts/63334?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63334,Direct Home Medical,directhomemedical,159,True,63334,2026-12-30T12:36:51.319Z,https://cpapcompare.com/parts/63334?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63334,CPAPX,cpapx,159,True,63334,2026-12-30T12:36:52.148Z,https://cpapcompare.com/parts/63334?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63334,MFI Medical,mfi-medical,203.73,True,REC-63334,2026-12-30T12:36:49.423Z,https://cpapcompare.com/parts/63334?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63401,CPAPSupplies.com,cpapsupplies,124,True,pb_AF-F20-FFM,2026-12-30T12:36:49.572Z,https://cpapcompare.com/parts/63401?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63401,Lofta,lofta,155,True,MS-FF-RMD-AFF20-TP-CM-ST-ST-SZ-M,2026-12-30T12:36:40.629Z,https://cpapcompare.com/parts/63401?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63401,Direct Home Medical,directhomemedical,155,True,63401,2026-12-30T12:36:42.186Z,https://cpapcompare.com/parts/63401?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63401,The CPAP Shop,thecpapshop,155,True,MS-FF-RMD-AFF20-TP-CM-ST-ST-SZ-M,2026-12-30T12:36:45.478Z,https://cpapcompare.com/parts/63401?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63401,ResMed eShop (US),resmed-direct,155,True,63401,2026-12-30T12:36:48.037Z,https://cpapcompare.com/parts/63401?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63401,MFI Medical,mfi-medical,331.1,True,REC-63401,2026-12-30T12:36:49.280Z,https://cpapcompare.com/parts/63401?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63467,CPAPSupplies.com,cpapsupplies,54,True,p_AFit-F20-cushion,2026-12-30T12:36:39.202Z,https://cpapcompare.com/parts/63467?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63467,Lofta,lofta,54,True,MK-CU-RMD-AFF20-SZ-S,2026-12-30T12:36:40.264Z,https://cpapcompare.com/parts/63467?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63467,Direct Home Medical,directhomemedical,54,True,63467,2026-12-30T12:36:41.870Z,https://cpapcompare.com/parts/63467?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63467,The CPAP Shop,thecpapshop,54,True,MK-CU-RMD-AFF20-SZ-S,2026-12-30T12:36:44.706Z,https://cpapcompare.com/parts/63467?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63467,ResMed eShop (US),resmed-direct,54,True,63467,2026-12-30T12:36:47.692Z,https://cpapcompare.com/parts/63467?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63467,MFI Medical,mfi-medical,62.99,True,REC-63467,2026-12-30T12:36:48.714Z,https://cpapcompare.com/parts/63467?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63468,CPAPSupplies.com,cpapsupplies,54,True,p_AFit-F20-cushion,2026-12-30T12:36:39.202Z,https://cpapcompare.com/parts/63468?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63468,Lofta,lofta,54,True,MK-CU-RMD-AFF20-SZ-M,2026-12-30T12:36:40.264Z,https://cpapcompare.com/parts/63468?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63468,Direct Home Medical,directhomemedical,54,True,63468,2026-12-30T12:36:41.870Z,https://cpapcompare.com/parts/63468?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63468,The CPAP Shop,thecpapshop,54,True,MK-CU-RMD-AFF20-SZ-M,2026-12-30T12:36:44.706Z,https://cpapcompare.com/parts/63468?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63468,ResMed eShop (US),resmed-direct,54,True,63468,2026-12-30T12:36:47.692Z,https://cpapcompare.com/parts/63468?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63468,MFI Medical,mfi-medical,63.99,True,REC-63468,2026-12-30T12:36:48.788Z,https://cpapcompare.com/parts/63468?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63469,CPAPSupplies.com,cpapsupplies,54,True,p_AFit-F20-cushion,2026-12-30T12:36:39.202Z,https://cpapcompare.com/parts/63469?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63469,Lofta,lofta,54,True,MK-CU-RMD-AFF20-SZ-LG,2026-12-30T12:36:40.264Z,https://cpapcompare.com/parts/63469?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63469,Direct Home Medical,directhomemedical,54,True,63469,2026-12-30T12:36:41.870Z,https://cpapcompare.com/parts/63469?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63469,The CPAP Shop,thecpapshop,54,True,MK-CU-RMD-AFF20-SZ-LG,2026-12-30T12:36:44.706Z,https://cpapcompare.com/parts/63469?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63469,ResMed eShop (US),resmed-direct,54,True,63469,2026-12-30T12:36:47.692Z,https://cpapcompare.com/parts/63469?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63469,MFI Medical,mfi-medical,63.99,True,REC-63469,2026-12-30T12:36:48.900Z,https://cpapcompare.com/parts/63469?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63471,Lofta,lofta,34,True,MK-HG-RMD-AFF20-SZ-ST-CO-BLU,2026-12-30T12:36:40.392Z,https://cpapcompare.com/parts/63471?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63471,The CPAP Shop,thecpapshop,34,True,MK-HG-RMD-AFF20-SZ-ST-CO-BLU,2026-12-30T12:36:44.988Z,https://cpapcompare.com/parts/63471?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63471,ResMed eShop (US),resmed-direct,34,True,63471,2026-12-30T12:36:47.754Z,https://cpapcompare.com/parts/63471?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63471,MFI Medical,mfi-medical,41.99,True,REC-63471,2026-12-30T12:36:49.151Z,https://cpapcompare.com/parts/63471?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63494,Direct Home Medical,directhomemedical,19.95,True,63494,2026-12-30T12:36:41.907Z,https://cpapcompare.com/parts/63494?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63494,ResMed eShop (US),resmed-direct,20,True,63494,2026-12-30T12:36:47.861Z,https://cpapcompare.com/parts/63494?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63494,Lofta,lofta,23.99,True,MK-MK-RMD-F20,2026-12-30T12:36:40.404Z,https://cpapcompare.com/parts/63494?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63501,CPAPSupplies.com,cpapsupplies,74,True,pb_63501,2026-12-30T12:36:49.568Z,https://cpapcompare.com/parts/63501?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63501,Lofta,lofta,105,True,MS-NS-RMD-AFN20-TP-CM-ST-ST-SZ-M,2026-12-30T12:36:40.618Z,https://cpapcompare.com/parts/63501?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63501,Direct Home Medical,directhomemedical,105,True,63501,2026-12-30T12:36:42.113Z,https://cpapcompare.com/parts/63501?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63501,The CPAP Shop,thecpapshop,105,True,MS-NS-RMD-AFN20-TP-CM-ST-ST-SZ-M,2026-12-30T12:36:45.222Z,https://cpapcompare.com/parts/63501?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63501,ResMed eShop (US),resmed-direct,105,True,63501,2026-12-30T12:36:48.002Z,https://cpapcompare.com/parts/63501?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63501,MFI Medical,mfi-medical,213.76,True,REC-63501,2026-12-30T12:36:49.302Z,https://cpapcompare.com/parts/63501?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63550,CPAPSupplies.com,cpapsupplies,34,True,p_AirFit-N20-Cushion,2026-12-30T12:36:39.193Z,https://cpapcompare.com/parts/63550?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63550,Lofta,lofta,34,True,MK-CU-RMD-AFN20-SZ-S,2026-12-30T12:36:40.198Z,https://cpapcompare.com/parts/63550?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63550,Direct Home Medical,directhomemedical,34,True,63550,2026-12-30T12:36:41.676Z,https://cpapcompare.com/parts/63550?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63550,The CPAP Shop,thecpapshop,34,True,MK-CU-RMD-AFN20-SZ-S,2026-12-30T12:36:44.554Z,https://cpapcompare.com/parts/63550?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63550,ResMed eShop (US),resmed-direct,34,True,63550,2026-12-30T12:36:47.566Z,https://cpapcompare.com/parts/63550?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63550,MFI Medical,mfi-medical,79.95,True,REC-63550,2026-12-30T12:36:48.559Z,https://cpapcompare.com/parts/63550?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63551,CPAPSupplies.com,cpapsupplies,34,True,p_AirFit-N20-Cushion,2026-12-30T12:36:39.193Z,https://cpapcompare.com/parts/63551?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63551,Lofta,lofta,34,True,MK-CU-RMD-AFN20-SZ-M,2026-12-30T12:36:40.198Z,https://cpapcompare.com/parts/63551?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63551,Direct Home Medical,directhomemedical,34,True,63551,2026-12-30T12:36:41.676Z,https://cpapcompare.com/parts/63551?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63551,The CPAP Shop,thecpapshop,34,True,MK-CU-RMD-AFN20-SZ-M,2026-12-30T12:36:44.554Z,https://cpapcompare.com/parts/63551?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63551,ResMed eShop (US),resmed-direct,34,True,63551,2026-12-30T12:36:47.566Z,https://cpapcompare.com/parts/63551?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63551,MFI Medical,mfi-medical,79.95,True,REC-63551,2026-12-30T12:36:48.597Z,https://cpapcompare.com/parts/63551?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63552,CPAPSupplies.com,cpapsupplies,34,True,p_AirFit-N20-Cushion,2026-12-30T12:36:39.193Z,https://cpapcompare.com/parts/63552?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63552,Lofta,lofta,34,True,MK-CU-RMD-AFN20-SZ-LG,2026-12-30T12:36:40.198Z,https://cpapcompare.com/parts/63552?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63552,Direct Home Medical,directhomemedical,34,True,63552,2026-12-30T12:36:41.676Z,https://cpapcompare.com/parts/63552?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63552,The CPAP Shop,thecpapshop,34,True,MK-CU-RMD-AFN20-SZ-LG,2026-12-30T12:36:44.554Z,https://cpapcompare.com/parts/63552?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63552,ResMed eShop (US),resmed-direct,34,True,63552,2026-12-30T12:36:47.566Z,https://cpapcompare.com/parts/63552?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63552,MFI Medical,mfi-medical,79.95,True,REC-63552,2026-12-30T12:36:48.660Z,https://cpapcompare.com/parts/63552?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63561,CPAPSupplies.com,cpapsupplies,34,True,p_AirFit-AirTouch-N20-HG,2026-12-30T12:36:39.200Z,https://cpapcompare.com/parts/63561?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63561,Lofta,lofta,34,True,MK-HG-RMD-AFN20-SZ-ST-CO-BLU,2026-12-30T12:36:40.249Z,https://cpapcompare.com/parts/63561?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63561,Direct Home Medical,directhomemedical,34,True,63561,2026-12-30T12:36:41.638Z,https://cpapcompare.com/parts/63561?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63561,The CPAP Shop,thecpapshop,34,True,MK-HG-RMD-AFN20-SZ-ST-CO-BLU,2026-12-30T12:36:44.549Z,https://cpapcompare.com/parts/63561?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63561,ResMed eShop (US),resmed-direct,34,True,63561,2026-12-30T12:36:47.576Z,https://cpapcompare.com/parts/63561?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63561,MFI Medical,mfi-medical,37.19,True,REC-63561,2026-12-30T12:36:48.656Z,https://cpapcompare.com/parts/63561?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63800,CPAPSupplies.com,cpapsupplies,84,True,pb_N30i-HG-FA,2026-12-30T12:36:49.554Z,https://cpapcompare.com/parts/63800?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63800,MFI Medical,mfi-medical,115,True,REC-63805,2026-12-30T12:36:49.492Z,https://cpapcompare.com/parts/63800?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63800,Lofta,lofta,115,True,MS-NS-RMD-AFN30i-TP-CM-CS-FP-FS-ST,2026-12-30T12:36:50.706Z,https://cpapcompare.com/parts/63800?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63800,Direct Home Medical,directhomemedical,115,True,63800,2026-12-30T12:36:51.737Z,https://cpapcompare.com/parts/63800?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63800,CPAPX,cpapx,115,True,63800,2026-12-30T12:36:52.193Z,https://cpapcompare.com/parts/63800?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63850,CPAPSupplies.com,cpapsupplies,84,True,pb_63851,2026-12-30T12:36:49.547Z,https://cpapcompare.com/parts/63850?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63850,Lofta,lofta,115,True,MS-NP-RMD-AFP30i-TP-CM-CS-FP-FS-ST,2026-12-30T12:36:50.745Z,https://cpapcompare.com/parts/63850?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63850,Direct Home Medical,directhomemedical,115,True,63850,2026-12-30T12:36:51.332Z,https://cpapcompare.com/parts/63850?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63850,CPAPX,cpapx,115,True,63850,2026-12-30T12:36:52.084Z,https://cpapcompare.com/parts/63850?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+63850,MFI Medical,mfi-medical,140,True,REC-63850,2026-12-30T12:36:49.471Z,https://cpapcompare.com/parts/63850?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+64601,CPAPSupplies.com,cpapsupplies,124,True,pb_AirFit-F40,2026-12-30T12:36:49.550Z,https://cpapcompare.com/parts/64601?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+64601,Lofta,lofta,155,True,MS-FF-RMD-AFF40-CS-M-FS-ST,2026-12-30T12:36:50.215Z,https://cpapcompare.com/parts/64601?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+64601,Direct Home Medical,directhomemedical,155,True,64601,2026-12-30T12:36:51.162Z,https://cpapcompare.com/parts/64601?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+64601,CPAPX,cpapx,155,True,64601,2026-12-30T12:36:52.045Z,https://cpapcompare.com/parts/64601?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+64601,MFI Medical,mfi-medical,289.95,True,REC-64603,2026-12-30T12:36:49.420Z,https://cpapcompare.com/parts/64601?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+EVF1XMLA,CPAPSupplies.com,cpapsupplies,97,False,pb_evora_full_face,2026-12-30T12:36:52.628Z,https://cpapcompare.com/parts/EVF1XMLA?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+EVF1XMLA,Lofta,lofta,149,True,MS-FF-FNP-EVO-SZ-FP,2026-12-30T12:36:53.231Z,https://cpapcompare.com/parts/EVF1XMLA?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+EVF1XMLA,Direct Home Medical,directhomemedical,149,True,EVF1XMLA,2026-12-30T12:36:53.866Z,https://cpapcompare.com/parts/EVF1XMLA?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+EVF1XMLA,CPAPX,cpapx,149,True,EVF1XMLA,2026-12-30T12:36:54.790Z,https://cpapcompare.com/parts/EVF1XMLA?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+EVF1XMLA,MFI Medical,mfi-medical,286.67,True,FPA-EVF1XMLA,2026-12-30T12:36:52.587Z,https://cpapcompare.com/parts/EVF1XMLA?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+SLN1MA,CPAPSupplies.com,cpapsupplies,78,False,pb_FP-Solo-Mask,2026-12-30T12:36:52.615Z,https://cpapcompare.com/parts/SLN1MA?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+SLN1MA,Lofta,lofta,119,True,MS-NS-FNP-SLN-SZ-M,2026-12-30T12:36:52.955Z,https://cpapcompare.com/parts/SLN1MA?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+SLN1MA,Direct Home Medical,directhomemedical,119,True,SLN1MA,2026-12-30T12:36:53.662Z,https://cpapcompare.com/parts/SLN1MA?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+SLN1MA,CPAPX,cpapx,119,True,SLN1MA,2026-12-30T12:36:54.391Z,https://cpapcompare.com/parts/SLN1MA?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+SLN1MA,MFI Medical,mfi-medical,173.17,True,FPA-SLN1MA,2026-12-30T12:36:52.564Z,https://cpapcompare.com/parts/SLN1MA?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+VIT1SMLA,Lofta,lofta,149,True,MS-FF-FNP-VTRA-TP-CM-SZ-FP,2026-12-30T12:36:53.156Z,https://cpapcompare.com/parts/VIT1SMLA?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+VIT1SMLA,Direct Home Medical,directhomemedical,149,True,VIT1SMLA,2026-12-30T12:36:53.992Z,https://cpapcompare.com/parts/VIT1SMLA?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+VIT1SMLA,CPAPX,cpapx,149,True,VIT1SMLA,2026-12-30T12:36:54.788Z,https://cpapcompare.com/parts/VIT1SMLA?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
+VIT1SMLA,MFI Medical,mfi-medical,179,True,FPA-VIT1SMLA,2026-12-30T12:36:52.744Z,https://cpapcompare.com/parts/VIT1SMLA?utm_source=github&utm_medium=dataset&utm_campaign=us-cpap-dataset-mcp
