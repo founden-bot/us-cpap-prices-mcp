@@ -49,3 +49,9 @@ Maintained by [CPAPcompare.com](https://cpapcompare.com/?utm_source=github&utm_m
 ## License
 
 Data files under `data/` are released under [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) with attribution to CPAPcompare.com.
+
+## Medicare CMS CPAP HCPCS Billing Code Map (Jan 1 Deductible Reset)
+
+- Interactive DME Bill Checker: https://cpapcompare.com/hcpcs-codes?utm_source=github&utm_medium=readme&utm_campaign=jan1-hcpcs
+- Machine-readable HCPCS datasets: [`data/hcpcs-codes.json`](data/hcpcs-codes.json) and [`data/hcpcs-codes.csv`](data/hcpcs-codes.csv) (13 Medicare LCD L33718 codes `E0601`, `A7030`-`A7046`, `A4604` mapped to 73 verified OEM MPNs with CMS replacement limits, FDA prescription status, and live US cash-pay lows).
+- MCP tool: call `lookup_hcpcs_code` on `https://cpapcompare.com/api/mcp` with any code (e.g. `{"code": "A4604"}` or `{"code": "all"}`).
