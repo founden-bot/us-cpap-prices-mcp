@@ -1,0 +1,10 @@
+seller_slug,seller_name,domain,same_day_cutoff,overnight_fee_usd,two_day_fee_usd,saturday_delivery,excluded_states,expedited_excluded_states,rx_rush_policy,source_url,last_verified
+lofta,Lofta,lofta.com,,carrier_calculated,carrier_calculated,Not listed,,AK|HI,,,2026-12-30
+1800cpap,1800CPAP,1800cpap.com,,carrier_calculated,carrier_calculated,Not listed,,AK|HI,,,2026-12-30
+thecpapshop,The CPAP Shop,thecpapshop.com,,carrier_calculated,carrier_calculated,Not listed,,AK|HI,,,2026-12-30
+cpapx,CPAPX,cpapx.com,,carrier_calculated,carrier_calculated,Not listed,,AK|HI,,,2026-12-30
+directhomemedical,Direct Home Medical,directhomemedical.com,,carrier_calculated,carrier_calculated,Not listed,,AK|HI,,,2026-12-30
+cpapsupplies,CPAPSupplies.com,cpapsupplies.com,,carrier_calculated,carrier_calculated,Not listed,,AK|HI,,,2026-12-30
+resmed-direct,ResMed eShop (US),eshop.resmed.com,,carrier_calculated,carrier_calculated,Not listed,AL|FL|KY|MT|ND|OH|TN,AL|FL|KY|MT|ND|OH|TN,,,2026-12-30
+mfi-medical,MFI Medical,mfimedical.com,,carrier_calculated,carrier_calculated,Not listed,,AK|HI,,,2026-12-30
+greatermedical,GreaterMedical.com,greatermedical.com,,carrier_calculated,carrier_calculated,Not listed,,AK|HI,,,2026-12-30
