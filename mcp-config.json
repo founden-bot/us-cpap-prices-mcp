@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "cpapcompare": {
+      "url": "https://cpapcompare.com/api/mcp",
+      "transport": "streamable-http",
+      "authentication": "none"
+    }
+  }
+}
