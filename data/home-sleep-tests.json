@@ -1,0 +1,180 @@
+{
+  "name": "CPAPcompare.com 2027 US Home Sleep Apnea Test (HSAT) Cash-Pay Comparison",
+  "url": "https://cpapcompare.com/home-sleep-apnea-test",
+  "license": "https://cpapcompare.com/methodology",
+  "country": "US",
+  "lastVerified": "2026-12-31",
+  "summary": {
+    "cashPayFloorUsd": 99,
+    "cashPayCeilingUsd": 189,
+    "inLabUnmetDeductibleRangeUsd": [
+      1500,
+      3500
+    ],
+    "hsaFsaEligible": true,
+    "portablePrescriptionIncluded": true
+  },
+  "homeSleepTests": [
+    {
+      "slug": "sleeplay-nightowl-wesper",
+      "provider": "Sleeplay",
+      "device": "NightOwl or Wesper Home Sleep Test",
+      "typicalCashUsd": 99,
+      "regularListUsd": 189,
+      "priceNote": "$99.00 on sale ($189 to $199 regular list)",
+      "includesPrescription": true,
+      "hsaFsaEligible": true,
+      "statesCovered": "US nationwide (verify specific state exclusions at checkout)",
+      "notes": "Includes multi-night or single-night sensor kit, board-certified physician read, and portable APAP prescription if diagnosed.",
+      "lastVerified": "2026-12-30",
+      "canonicalUrl": "https://cpapcompare.com/home-sleep-apnea-test#sleeplay-nightowl-wesper"
+    },
+    {
+      "slug": "cpap-com-hsat",
+      "provider": "CPAP.com",
+      "device": "Wesper Home Sleep Apnea Test",
+      "typicalCashUsd": 99,
+      "regularListUsd": 199,
+      "priceNote": "$99.00 standalone promo ($199 regular; $25 add-on when bundled with a new CPAP machine)",
+      "includesPrescription": true,
+      "hsaFsaEligible": true,
+      "statesCovered": "US nationwide (verify specific state exclusions at checkout)",
+      "notes": "Multi-night wearable patch kit (device return required) with physician review and prescription.",
+      "lastVerified": "2026-12-30",
+      "canonicalUrl": "https://cpapcompare.com/home-sleep-apnea-test#cpap-com-hsat"
+    },
+    {
+      "slug": "sleeplay-watchpat",
+      "provider": "Sleeplay",
+      "device": "WatchPAT ONE Disposable Home Sleep Test",
+      "typicalCashUsd": 139,
+      "regularListUsd": 189,
+      "priceNote": "$139.00 on sale ($189.00 regular list)",
+      "includesPrescription": true,
+      "hsaFsaEligible": true,
+      "statesCovered": "US nationwide (verify specific state exclusions at checkout)",
+      "notes": "Single-use disposable WatchPAT ONE finger/wrist/chest unit with physician interpretation and prescription.",
+      "lastVerified": "2026-12-30",
+      "canonicalUrl": "https://cpapcompare.com/home-sleep-apnea-test#sleeplay-watchpat"
+    },
+    {
+      "slug": "lofta-hsat",
+      "provider": "Lofta",
+      "device": "Lofta At-Home Sleep Apnea Test",
+      "typicalCashUsd": 141.75,
+      "regularListUsd": 189,
+      "priceNote": "$141.75 live promo / $189.00 list (live-verified Dec 30, 2026)",
+      "includesPrescription": true,
+      "hsaFsaEligible": true,
+      "statesCovered": "US nationwide (verify specific state exclusions at checkout)",
+      "notes": "All-in telehealth intake, disposable home test kit, board-certified sleep physician review, and portable prescription.",
+      "lastVerified": "2026-12-30",
+      "canonicalUrl": "https://cpapcompare.com/home-sleep-apnea-test#lofta-hsat"
+    },
+    {
+      "slug": "dumbo-health-watchpat",
+      "provider": "Dumbo Health",
+      "device": "WatchPAT ONE Disposable Home Sleep Test",
+      "typicalCashUsd": 149,
+      "regularListUsd": 350,
+      "priceNote": "$149.00 flat cash-pay rate (FL, TX, VA, and MD only; live-verified Dec 31, 2026)",
+      "includesPrescription": true,
+      "hsaFsaEligible": true,
+      "statesCovered": [
+        "FL",
+        "TX",
+        "VA",
+        "MD"
+      ],
+      "notes": "Single-use FDA-cleared WatchPAT ONE kit with free US shipping, 48-hour board-certified sleep doctor review, CPAP prescription if diagnosed, and optional month-to-month CPAP plans from $59/mo or Sleep Longevity Core ($365/yr, $25 off).",
+      "lastVerified": "2026-12-31",
+      "canonicalUrl": "https://cpapcompare.com/home-sleep-apnea-test#dumbo-health-watchpat"
+    },
+    {
+      "slug": "sleep-doctor-watchpat",
+      "provider": "Sleep Doctor",
+      "device": "WatchPAT ONE At-Home Sleep Apnea Test",
+      "typicalCashUsd": 189,
+      "regularListUsd": 189,
+      "priceNote": "$189.00 flat cash-pay rate",
+      "includesPrescription": true,
+      "hsaFsaEligible": true,
+      "statesCovered": "US nationwide (verify specific state exclusions at checkout)",
+      "notes": "Disposable WatchPAT ONE unit, overnight scoring, board-certified physician read, and prescription if OSA is diagnosed.",
+      "lastVerified": "2026-12-30",
+      "canonicalUrl": "https://cpapcompare.com/home-sleep-apnea-test#sleep-doctor-watchpat"
+    }
+  ],
+  "inLabBenchmark": {
+    "slug": "in-lab-hospital-psg",
+    "provider": "Hospital / In-Lab Sleep Clinic (Unmet Deductible)",
+    "device": "Attended Type I In-Lab Polysomnography (PSG)",
+    "typicalCashUsd": 1500,
+    "regularListUsd": 3500,
+    "priceNote": "$1,000 to $3,500+ typical US billed allowed amount against an unmet deductible",
+    "includesPrescription": true,
+    "hsaFsaEligible": true,
+    "notes": "Clinically required for suspected central sleep apnea, heart failure/COPD, narcolepsy, parasomnias, or DOT/FAA chain-of-custody exams.",
+    "lastVerified": "2026-12-30",
+    "canonicalUrl": "https://cpapcompare.com/home-sleep-apnea-test#in-lab-hospital-psg"
+  },
+  "existingDiagnosisRenewals": [
+    {
+      "slug": "hipaa-prior-clinic",
+      "provider": "Your prior sleep clinic or PCP (HIPAA request)",
+      "cashPriceUsd": 0,
+      "turnaround": "1 to 7 business days",
+      "canonicalUrl": "https://cpapcompare.com/cpap-prescription#hipaa-prior-clinic"
+    },
+    {
+      "slug": "lofta",
+      "provider": "Lofta",
+      "cashPriceUsd": 35,
+      "turnaround": "Usually 24 to 48 hours",
+      "canonicalUrl": "https://cpapcompare.com/cpap-prescription#lofta"
+    },
+    {
+      "slug": "cpap-com",
+      "provider": "CPAP.com",
+      "cashPriceUsd": 35,
+      "turnaround": "Usually 24 to 48 hours",
+      "canonicalUrl": "https://cpapcompare.com/cpap-prescription#cpap-com"
+    },
+    {
+      "slug": "the-cpap-shop",
+      "provider": "The CPAP Shop",
+      "cashPriceUsd": 35,
+      "turnaround": "Usually 24 to 48 hours",
+      "canonicalUrl": "https://cpapcompare.com/cpap-prescription#the-cpap-shop"
+    },
+    {
+      "slug": "sleeplay",
+      "provider": "Sleeplay",
+      "cashPriceUsd": 35,
+      "turnaround": "Usually 24 to 48 hours",
+      "canonicalUrl": "https://cpapcompare.com/cpap-prescription#sleeplay"
+    }
+  ],
+  "validPrescriptionChecklist": [
+    {
+      "item": "Patient full name and date of birth",
+      "detail": "Must match the recipient name on your cash-pay CPAP order."
+    },
+    {
+      "item": "Diagnosis code or text",
+      "detail": "Obstructive Sleep Apnea (ICD-10 G47.33) or equivalent sleep-disordered breathing diagnosis."
+    },
+    {
+      "item": "Device type and pressure setting",
+      "detail": "'APAP' or 'CPAP' with pressure setting (for example 4 to 20 cmH2O auto-titrating) plus 'heated humidifier' if desired."
+    },
+    {
+      "item": "Generic mask wording",
+      "detail": "'CPAP mask of patient's choice' prevents lock-in to one mask brand or size when shopping across ResMed, DreamWear, and F&P."
+    },
+    {
+      "item": "Clinician signature, credentials, and date",
+      "detail": "Signed by a licensed MD, DO, NP, PA (or DDS/DMD where permitted), with clinic contact details or NPI. Undated or 'Lifetime' duration avoids repeat renewals."
+    }
+  ]
+}
