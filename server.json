@@ -1,10 +1,14 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.cpapcompare/us-cpap-prices",
-  "title": "CPAPcompare.com: live US cash-pay CPAP machine, mask & supply prices",
-  "description": "Free, keyless read-only US cash-pay CPAP price & compatibility lookup across ResMed AirSense 11, AirMini, AirSense 10, DreamStation, Luna G3, and 17 popular masks, cushions, hoses, filters, and AirMini HumidX, plus Jan 1 annual DME-vs-cash replacement cost calculator.",
-  "version": "2.0.0",
+  "title": "CPAPcompare.com US CPAP Prices, DME Reset & Zepbound MCP",
+  "description": "Keyless 16-tool MCP: US CPAP prices (118 MPNs), Jan 1 DME reset, Zepbound vs CPAP & FAA batteries.",
+  "version": "2.1.0",
   "websiteUrl": "https://cpapcompare.com",
+  "repository": {
+    "url": "https://github.com/founden-bot/us-cpap-prices-mcp",
+    "source": "github"
+  },
   "remotes": [
     {
       "type": "streamable-http",
