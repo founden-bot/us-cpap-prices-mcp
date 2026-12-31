@@ -1,6 +1,6 @@
 {
   "title": "CPAPcompare.com January 1 Deductible Reset: Annual & Single-Invoice US DME vs. Cash-Pay Benchmark",
-  "checkedAt": "2026-12-31T06:01:10.452+00:00",
+  "checkedAt": "2026-12-31T12:01:09.663+00:00",
   "currency": "USD",
   "calculatorUrl": "https://cpapcompare.com/cash-pay-vs-insurance",
   "mcpEndpoint": "https://cpapcompare.com/api/mcp",
@@ -203,15 +203,6 @@
           "dmeAnnualBilledUsd": 768,
           "lowestShopName": "1800CPAP",
           "inStockShopCount": 7,
-          "activePayingMerchants": [
-            {
-              "sellerName": "MFI Medical",
-              "sellerSlug": "mfi-medical",
-              "itemPriceUsd": 63.99,
-              "deliveredUsd": 63.99,
-              "shippingNote": "Free US standard shipping"
-            }
-          ],
           "amazonNoRxEligible": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/63468"
         },
@@ -235,7 +226,6 @@
           "dmeAnnualBilledUsd": 232,
           "lowestShopName": "1800CPAP",
           "inStockShopCount": 6,
-          "activePayingMerchants": [],
           "amazonNoRxEligible": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/39102"
         },
@@ -259,15 +249,6 @@
           "dmeAnnualBilledUsd": 72,
           "lowestShopName": "1800CPAP",
           "inStockShopCount": 8,
-          "activePayingMerchants": [
-            {
-              "sellerName": "MFI Medical",
-              "sellerSlug": "mfi-medical",
-              "itemPriceUsd": 44.99,
-              "deliveredUsd": 44.99,
-              "shippingNote": "Free US standard shipping"
-            }
-          ],
           "amazonNoRxEligible": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/39100"
         },
@@ -291,15 +272,6 @@
           "dmeAnnualBilledUsd": 144,
           "lowestShopName": "CPAPX",
           "inStockShopCount": 3,
-          "activePayingMerchants": [
-            {
-              "sellerName": "MFI Medical",
-              "sellerSlug": "mfi-medical",
-              "itemPriceUsd": 40,
-              "deliveredUsd": 40,
-              "shippingNote": "Free US standard shipping"
-            }
-          ],
           "amazonNoRxEligible": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/39302"
         },
@@ -323,15 +295,6 @@
           "dmeAnnualBilledUsd": 76,
           "lowestShopName": "Lofta",
           "inStockShopCount": 4,
-          "activePayingMerchants": [
-            {
-              "sellerName": "MFI Medical",
-              "sellerSlug": "mfi-medical",
-              "itemPriceUsd": 41.99,
-              "deliveredUsd": 41.99,
-              "shippingNote": "Free US standard shipping"
-            }
-          ],
           "amazonNoRxEligible": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/63471"
         },
@@ -355,15 +318,6 @@
           "dmeAnnualBilledUsd": 185,
           "lowestShopName": "CPAPSupplies.com",
           "inStockShopCount": 6,
-          "activePayingMerchants": [
-            {
-              "sellerName": "MFI Medical",
-              "sellerSlug": "mfi-medical",
-              "itemPriceUsd": 331.1,
-              "deliveredUsd": 331.1,
-              "shippingNote": "Free US standard shipping"
-            }
-          ],
           "amazonNoRxEligible": false,
           "canonicalPartUrl": "https://cpapcompare.com/parts/63401"
         }
@@ -377,10 +331,9 @@
       "annualCashSavingsVsDmeUsd": 1083.04,
       "annualCashSavingsAfterHsaUsd": 844.77,
       "allSelectedNoRx": true,
-      "payingMerchantSkuCount": 6,
       "canonicalCalculatorUrl": "https://cpapcompare.com/cash-pay-vs-insurance?mode=annual&machine=airsense-11&mask=airfit-f20&cadence=practical&deductible=2500",
       "canonicalScheduleUrl": "https://cpapcompare.com/replacement-schedule",
-      "trackedHubUrls": {
+      "hubUrls": {
         "annualCalculator": "https://cpapcompare.com/cash-pay-vs-insurance?mode=annual&machine=airsense-11&mask=airfit-f20&cadence=practical&deductible=2500",
         "replacementSchedule": "https://cpapcompare.com/replacement-schedule",
         "machinesHub": "https://cpapcompare.com/machines",
@@ -450,15 +403,6 @@
           "dmeAnnualBilledUsd": 456,
           "lowestShopName": "CPAPX",
           "inStockShopCount": 4,
-          "activePayingMerchants": [
-            {
-              "sellerName": "MFI Medical",
-              "sellerSlug": "mfi-medical",
-              "itemPriceUsd": 58.16,
-              "deliveredUsd": 58.16,
-              "shippingNote": "Free US standard shipping"
-            }
-          ],
           "amazonNoRxEligible": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/63811"
         },
@@ -482,7 +426,6 @@
           "dmeAnnualBilledUsd": 232,
           "lowestShopName": "1800CPAP",
           "inStockShopCount": 6,
-          "activePayingMerchants": [],
           "amazonNoRxEligible": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/39102"
         },
@@ -506,15 +449,6 @@
           "dmeAnnualBilledUsd": 72,
           "lowestShopName": "1800CPAP",
           "inStockShopCount": 8,
-          "activePayingMerchants": [
-            {
-              "sellerName": "MFI Medical",
-              "sellerSlug": "mfi-medical",
-              "itemPriceUsd": 44.99,
-              "deliveredUsd": 44.99,
-              "shippingNote": "Free US standard shipping"
-            }
-          ],
           "amazonNoRxEligible": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/39100"
         },
@@ -538,15 +472,6 @@
           "dmeAnnualBilledUsd": 144,
           "lowestShopName": "CPAPX",
           "inStockShopCount": 3,
-          "activePayingMerchants": [
-            {
-              "sellerName": "MFI Medical",
-              "sellerSlug": "mfi-medical",
-              "itemPriceUsd": 40,
-              "deliveredUsd": 40,
-              "shippingNote": "Free US standard shipping"
-            }
-          ],
           "amazonNoRxEligible": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/39302"
         },
@@ -570,15 +495,6 @@
           "dmeAnnualBilledUsd": 125,
           "lowestShopName": "CPAPSupplies.com",
           "inStockShopCount": 5,
-          "activePayingMerchants": [
-            {
-              "sellerName": "MFI Medical",
-              "sellerSlug": "mfi-medical",
-              "itemPriceUsd": 115,
-              "deliveredUsd": 115,
-              "shippingNote": "Free US standard shipping"
-            }
-          ],
           "amazonNoRxEligible": false,
           "canonicalPartUrl": "https://cpapcompare.com/parts/63800"
         }
@@ -592,10 +508,9 @@
       "annualCashSavingsVsDmeUsd": 733,
       "annualCashSavingsAfterHsaUsd": 571.74,
       "allSelectedNoRx": true,
-      "payingMerchantSkuCount": 5,
       "canonicalCalculatorUrl": "https://cpapcompare.com/cash-pay-vs-insurance?mode=annual&machine=airsense-11&mask=airfit-n30i&cadence=practical&deductible=2500",
       "canonicalScheduleUrl": "https://cpapcompare.com/replacement-schedule",
-      "trackedHubUrls": {
+      "hubUrls": {
         "annualCalculator": "https://cpapcompare.com/cash-pay-vs-insurance?mode=annual&machine=airsense-11&mask=airfit-n30i&cadence=practical&deductible=2500",
         "replacementSchedule": "https://cpapcompare.com/replacement-schedule",
         "machinesHub": "https://cpapcompare.com/machines",
@@ -666,15 +581,6 @@
           "dmeAnnualBilledUsd": 768,
           "lowestShopName": "1800CPAP",
           "inStockShopCount": 8,
-          "activePayingMerchants": [
-            {
-              "sellerName": "MFI Medical",
-              "sellerSlug": "mfi-medical",
-              "itemPriceUsd": 68.99,
-              "deliveredUsd": 68.99,
-              "shippingNote": "Free US standard shipping"
-            }
-          ],
           "amazonNoRxEligible": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/63029"
         },
@@ -698,7 +604,6 @@
           "dmeAnnualBilledUsd": 232,
           "lowestShopName": "1800CPAP",
           "inStockShopCount": 6,
-          "activePayingMerchants": [],
           "amazonNoRxEligible": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/39102"
         },
@@ -722,15 +627,6 @@
           "dmeAnnualBilledUsd": 72,
           "lowestShopName": "1800CPAP",
           "inStockShopCount": 8,
-          "activePayingMerchants": [
-            {
-              "sellerName": "MFI Medical",
-              "sellerSlug": "mfi-medical",
-              "itemPriceUsd": 44.99,
-              "deliveredUsd": 44.99,
-              "shippingNote": "Free US standard shipping"
-            }
-          ],
           "amazonNoRxEligible": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/39100"
         },
@@ -754,15 +650,6 @@
           "dmeAnnualBilledUsd": 144,
           "lowestShopName": "CPAPX",
           "inStockShopCount": 3,
-          "activePayingMerchants": [
-            {
-              "sellerName": "MFI Medical",
-              "sellerSlug": "mfi-medical",
-              "itemPriceUsd": 40,
-              "deliveredUsd": 40,
-              "shippingNote": "Free US standard shipping"
-            }
-          ],
           "amazonNoRxEligible": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/39302"
         },
@@ -786,15 +673,6 @@
           "dmeAnnualBilledUsd": 76,
           "lowestShopName": "Lofta",
           "inStockShopCount": 4,
-          "activePayingMerchants": [
-            {
-              "sellerName": "MFI Medical",
-              "sellerSlug": "mfi-medical",
-              "itemPriceUsd": 41.99,
-              "deliveredUsd": 41.99,
-              "shippingNote": "Free US standard shipping"
-            }
-          ],
           "amazonNoRxEligible": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/63471"
         },
@@ -818,15 +696,6 @@
           "dmeAnnualBilledUsd": 185,
           "lowestShopName": "CPAPX",
           "inStockShopCount": 4,
-          "activePayingMerchants": [
-            {
-              "sellerName": "MFI Medical",
-              "sellerSlug": "mfi-medical",
-              "itemPriceUsd": 209.99,
-              "deliveredUsd": 209.99,
-              "shippingNote": "Free US standard shipping"
-            }
-          ],
           "amazonNoRxEligible": false,
           "canonicalPartUrl": "https://cpapcompare.com/parts/63000"
         }
@@ -840,10 +709,9 @@
       "annualCashSavingsVsDmeUsd": 827,
       "annualCashSavingsAfterHsaUsd": 645.06,
       "allSelectedNoRx": true,
-      "payingMerchantSkuCount": 6,
       "canonicalCalculatorUrl": "https://cpapcompare.com/cash-pay-vs-insurance?mode=annual&machine=airsense-11&mask=airtouch-f20&cadence=practical&deductible=2500",
       "canonicalScheduleUrl": "https://cpapcompare.com/replacement-schedule",
-      "trackedHubUrls": {
+      "hubUrls": {
         "annualCalculator": "https://cpapcompare.com/cash-pay-vs-insurance?mode=annual&machine=airsense-11&mask=airtouch-f20&cadence=practical&deductible=2500",
         "replacementSchedule": "https://cpapcompare.com/replacement-schedule",
         "machinesHub": "https://cpapcompare.com/machines",
@@ -922,15 +790,6 @@
           "dmeAnnualBilledUsd": 0,
           "lowestShopName": "1800CPAP",
           "inStockShopCount": 7,
-          "activePayingMerchants": [
-            {
-              "sellerName": "MFI Medical",
-              "sellerSlug": "mfi-medical",
-              "itemPriceUsd": 63.99,
-              "deliveredUsd": 63.99,
-              "shippingNote": "Free US standard shipping"
-            }
-          ],
           "amazonNoRxEligible": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/63468"
         },
@@ -954,7 +813,6 @@
           "dmeAnnualBilledUsd": 0,
           "lowestShopName": "CPAPSupplies.com",
           "inStockShopCount": 4,
-          "activePayingMerchants": [],
           "amazonNoRxEligible": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/38822"
         },
@@ -978,15 +836,6 @@
           "dmeAnnualBilledUsd": 0,
           "lowestShopName": "MFI Medical",
           "inStockShopCount": 7,
-          "activePayingMerchants": [
-            {
-              "sellerName": "MFI Medical",
-              "sellerSlug": "mfi-medical",
-              "itemPriceUsd": 62.02,
-              "deliveredUsd": 62.02,
-              "shippingNote": "Free US standard shipping"
-            }
-          ],
           "amazonNoRxEligible": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/38013"
         },
@@ -1010,15 +859,6 @@
           "dmeAnnualBilledUsd": 0,
           "lowestShopName": "1800CPAP",
           "inStockShopCount": 4,
-          "activePayingMerchants": [
-            {
-              "sellerName": "MFI Medical",
-              "sellerSlug": "mfi-medical",
-              "itemPriceUsd": 16.4,
-              "deliveredUsd": 16.4,
-              "shippingNote": "Free US standard shipping"
-            }
-          ],
           "amazonNoRxEligible": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/38816"
         },
@@ -1042,15 +882,6 @@
           "dmeAnnualBilledUsd": 0,
           "lowestShopName": "Lofta",
           "inStockShopCount": 4,
-          "activePayingMerchants": [
-            {
-              "sellerName": "MFI Medical",
-              "sellerSlug": "mfi-medical",
-              "itemPriceUsd": 41.99,
-              "deliveredUsd": 41.99,
-              "shippingNote": "Free US standard shipping"
-            }
-          ],
           "amazonNoRxEligible": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/63471"
         },
@@ -1074,15 +905,6 @@
           "dmeAnnualBilledUsd": 0,
           "lowestShopName": "CPAPSupplies.com",
           "inStockShopCount": 6,
-          "activePayingMerchants": [
-            {
-              "sellerName": "MFI Medical",
-              "sellerSlug": "mfi-medical",
-              "itemPriceUsd": 331.1,
-              "deliveredUsd": 331.1,
-              "shippingNote": "Free US standard shipping"
-            }
-          ],
           "amazonNoRxEligible": false,
           "canonicalPartUrl": "https://cpapcompare.com/parts/63401"
         }
@@ -1096,10 +918,9 @@
       "annualCashSavingsVsDmeUsd": 0,
       "annualCashSavingsAfterHsaUsd": 0,
       "allSelectedNoRx": true,
-      "payingMerchantSkuCount": 6,
       "canonicalCalculatorUrl": "https://cpapcompare.com/cash-pay-vs-insurance?mode=annual&machine=airmini&mask=airfit-f20&cadence=practical&deductible=2500",
       "canonicalScheduleUrl": "https://cpapcompare.com/replacement-schedule",
-      "trackedHubUrls": {
+      "hubUrls": {
         "annualCalculator": "https://cpapcompare.com/cash-pay-vs-insurance?mode=annual&machine=airmini&mask=airfit-f20&cadence=practical&deductible=2500",
         "replacementSchedule": "https://cpapcompare.com/replacement-schedule",
         "machinesHub": "https://cpapcompare.com/machines",
@@ -1178,15 +999,6 @@
           "dmeAnnualBilledUsd": 0,
           "lowestShopName": "1800CPAP",
           "inStockShopCount": 7,
-          "activePayingMerchants": [
-            {
-              "sellerName": "MFI Medical",
-              "sellerSlug": "mfi-medical",
-              "itemPriceUsd": 79.95,
-              "deliveredUsd": 79.95,
-              "shippingNote": "Free US standard shipping"
-            }
-          ],
           "amazonNoRxEligible": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/63551"
         },
@@ -1210,7 +1022,6 @@
           "dmeAnnualBilledUsd": 0,
           "lowestShopName": "CPAPSupplies.com",
           "inStockShopCount": 4,
-          "activePayingMerchants": [],
           "amazonNoRxEligible": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/38822"
         },
@@ -1234,7 +1045,6 @@
           "dmeAnnualBilledUsd": 0,
           "lowestShopName": "1800CPAP",
           "inStockShopCount": 7,
-          "activePayingMerchants": [],
           "amazonNoRxEligible": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/38810"
         },
@@ -1258,15 +1068,6 @@
           "dmeAnnualBilledUsd": 0,
           "lowestShopName": "1800CPAP",
           "inStockShopCount": 4,
-          "activePayingMerchants": [
-            {
-              "sellerName": "MFI Medical",
-              "sellerSlug": "mfi-medical",
-              "itemPriceUsd": 16.4,
-              "deliveredUsd": 16.4,
-              "shippingNote": "Free US standard shipping"
-            }
-          ],
           "amazonNoRxEligible": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/38816"
         },
@@ -1290,15 +1091,6 @@
           "dmeAnnualBilledUsd": 0,
           "lowestShopName": "CPAPSupplies.com",
           "inStockShopCount": 6,
-          "activePayingMerchants": [
-            {
-              "sellerName": "MFI Medical",
-              "sellerSlug": "mfi-medical",
-              "itemPriceUsd": 37.19,
-              "deliveredUsd": 37.19,
-              "shippingNote": "Free US standard shipping"
-            }
-          ],
           "amazonNoRxEligible": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/63561"
         },
@@ -1322,15 +1114,6 @@
           "dmeAnnualBilledUsd": 0,
           "lowestShopName": "CPAPSupplies.com",
           "inStockShopCount": 6,
-          "activePayingMerchants": [
-            {
-              "sellerName": "MFI Medical",
-              "sellerSlug": "mfi-medical",
-              "itemPriceUsd": 213.76,
-              "deliveredUsd": 213.76,
-              "shippingNote": "Free US standard shipping"
-            }
-          ],
           "amazonNoRxEligible": false,
           "canonicalPartUrl": "https://cpapcompare.com/parts/63501"
         }
@@ -1344,10 +1127,9 @@
       "annualCashSavingsVsDmeUsd": 0,
       "annualCashSavingsAfterHsaUsd": 0,
       "allSelectedNoRx": true,
-      "payingMerchantSkuCount": 6,
       "canonicalCalculatorUrl": "https://cpapcompare.com/cash-pay-vs-insurance?mode=annual&machine=airmini&mask=airfit-n20&cadence=practical&deductible=2500",
       "canonicalScheduleUrl": "https://cpapcompare.com/replacement-schedule",
-      "trackedHubUrls": {
+      "hubUrls": {
         "annualCalculator": "https://cpapcompare.com/cash-pay-vs-insurance?mode=annual&machine=airmini&mask=airfit-n20&cadence=practical&deductible=2500",
         "replacementSchedule": "https://cpapcompare.com/replacement-schedule",
         "machinesHub": "https://cpapcompare.com/machines",
@@ -1409,14 +1191,6 @@
           "lowestItemPriceUsd": 49.99,
           "lowestShopName": "1800CPAP",
           "inStockShopCount": 7,
-          "activePayingMerchants": [
-            {
-              "retailer": "MFI Medical",
-              "priceUsd": 63.99,
-              "deliveredUsd": 63.99,
-              "shippingNote": "Free US standard shipping"
-            }
-          ],
           "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/63468"
         },
@@ -1433,7 +1207,6 @@
           "lowestItemPriceUsd": 46,
           "lowestShopName": "1800CPAP",
           "inStockShopCount": 6,
-          "activePayingMerchants": [],
           "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/39102"
         },
@@ -1450,7 +1223,6 @@
           "lowestItemPriceUsd": 28,
           "lowestShopName": "CPAPX",
           "inStockShopCount": 3,
-          "activePayingMerchants": [],
           "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/39302"
         }
@@ -1510,14 +1282,6 @@
           "lowestItemPriceUsd": 34,
           "lowestShopName": "CPAPX",
           "inStockShopCount": 4,
-          "activePayingMerchants": [
-            {
-              "retailer": "MFI Medical",
-              "priceUsd": 58.16,
-              "deliveredUsd": 58.16,
-              "shippingNote": "Free US standard shipping"
-            }
-          ],
           "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/63811"
         },
@@ -1534,7 +1298,6 @@
           "lowestItemPriceUsd": 46,
           "lowestShopName": "1800CPAP",
           "inStockShopCount": 6,
-          "activePayingMerchants": [],
           "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/39102"
         },
@@ -1551,7 +1314,6 @@
           "lowestItemPriceUsd": 28,
           "lowestShopName": "CPAPX",
           "inStockShopCount": 3,
-          "activePayingMerchants": [],
           "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/39302"
         }
@@ -1611,14 +1373,6 @@
           "lowestItemPriceUsd": 27.99,
           "lowestShopName": "1800CPAP",
           "inStockShopCount": 7,
-          "activePayingMerchants": [
-            {
-              "retailer": "MFI Medical",
-              "priceUsd": 79.95,
-              "deliveredUsd": 79.95,
-              "shippingNote": "Free US standard shipping"
-            }
-          ],
           "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/63551"
         },
@@ -1635,14 +1389,6 @@
           "lowestItemPriceUsd": 34,
           "lowestShopName": "CPAPSupplies.com",
           "inStockShopCount": 6,
-          "activePayingMerchants": [
-            {
-              "retailer": "MFI Medical",
-              "priceUsd": 37.19,
-              "deliveredUsd": 37.19,
-              "shippingNote": "Free US standard shipping"
-            }
-          ],
           "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/63561"
         },
@@ -1659,7 +1405,6 @@
           "lowestItemPriceUsd": 46,
           "lowestShopName": "1800CPAP",
           "inStockShopCount": 6,
-          "activePayingMerchants": [],
           "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/39102"
         },
@@ -1676,14 +1421,6 @@
           "lowestItemPriceUsd": 29,
           "lowestShopName": "1800CPAP",
           "inStockShopCount": 8,
-          "activePayingMerchants": [
-            {
-              "retailer": "MFI Medical",
-              "priceUsd": 44.99,
-              "deliveredUsd": 44.99,
-              "shippingNote": "Free US standard shipping"
-            }
-          ],
           "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/39100"
         },
@@ -1700,7 +1437,6 @@
           "lowestItemPriceUsd": 28,
           "lowestShopName": "CPAPX",
           "inStockShopCount": 3,
-          "activePayingMerchants": [],
           "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/39302"
         }
@@ -1760,14 +1496,6 @@
           "lowestItemPriceUsd": 22,
           "lowestShopName": "CPAPSupplies.com",
           "inStockShopCount": 5,
-          "activePayingMerchants": [
-            {
-              "retailer": "MFI Medical",
-              "priceUsd": 31.99,
-              "deliveredUsd": 31.99,
-              "shippingNote": "Free US standard shipping"
-            }
-          ],
           "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/62931"
         },
@@ -1784,7 +1512,6 @@
           "lowestItemPriceUsd": 46,
           "lowestShopName": "1800CPAP",
           "inStockShopCount": 6,
-          "activePayingMerchants": [],
           "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/39102"
         },
@@ -1801,7 +1528,6 @@
           "lowestItemPriceUsd": 28,
           "lowestShopName": "CPAPX",
           "inStockShopCount": 3,
-          "activePayingMerchants": [],
           "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/39302"
         }
@@ -1860,14 +1586,6 @@
           "lowestItemPriceUsd": 49.99,
           "lowestShopName": "1800CPAP",
           "inStockShopCount": 7,
-          "activePayingMerchants": [
-            {
-              "retailer": "MFI Medical",
-              "priceUsd": 63.99,
-              "deliveredUsd": 63.99,
-              "shippingNote": "Free US standard shipping"
-            }
-          ],
           "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/63468"
         },
@@ -1884,7 +1602,6 @@
           "lowestItemPriceUsd": 46,
           "lowestShopName": "1800CPAP",
           "inStockShopCount": 7,
-          "activePayingMerchants": [],
           "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/37298"
         },
@@ -1901,14 +1618,6 @@
           "lowestItemPriceUsd": 27.99,
           "lowestShopName": "1800CPAP",
           "inStockShopCount": 8,
-          "activePayingMerchants": [
-            {
-              "retailer": "MFI Medical",
-              "priceUsd": 44.74,
-              "deliveredUsd": 44.74,
-              "shippingNote": "Free US standard shipping"
-            }
-          ],
           "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/37299"
         },
@@ -1925,7 +1634,6 @@
           "lowestItemPriceUsd": 28,
           "lowestShopName": "CPAPSupplies.com",
           "inStockShopCount": 6,
-          "activePayingMerchants": [],
           "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/36852"
         }
@@ -1985,20 +1693,6 @@
           "lowestItemPriceUsd": 30,
           "lowestShopName": "CPAPX",
           "inStockShopCount": 5,
-          "activePayingMerchants": [
-            {
-              "retailer": "MFI Medical",
-              "priceUsd": 32.5,
-              "deliveredUsd": 32.5,
-              "shippingNote": "Free US standard shipping"
-            },
-            {
-              "retailer": "GreaterMedical.com",
-              "priceUsd": 45.54,
-              "deliveredUsd": 53.38,
-              "shippingNote": "$7.84 US ground shipping"
-            }
-          ],
           "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/1116741"
         },
@@ -2015,14 +1709,6 @@
           "lowestItemPriceUsd": 35,
           "lowestShopName": "CPAPX",
           "inStockShopCount": 4,
-          "activePayingMerchants": [
-            {
-              "retailer": "MFI Medical",
-              "priceUsd": 49.98,
-              "deliveredUsd": 49.98,
-              "shippingNote": "Free US standard shipping"
-            }
-          ],
           "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/1116751"
         },
@@ -2039,14 +1725,6 @@
           "lowestItemPriceUsd": 36.48,
           "lowestShopName": "GreaterMedical.com",
           "inStockShopCount": 1,
-          "activePayingMerchants": [
-            {
-              "retailer": "GreaterMedical.com",
-              "priceUsd": 36.48,
-              "deliveredUsd": 42.63,
-              "shippingNote": "$6.15 US ground shipping"
-            }
-          ],
           "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/1122520"
         },
@@ -2063,14 +1741,6 @@
           "lowestItemPriceUsd": 3.25,
           "lowestShopName": "CPAPX",
           "inStockShopCount": 5,
-          "activePayingMerchants": [
-            {
-              "retailer": "GreaterMedical.com",
-              "priceUsd": 7.03,
-              "deliveredUsd": 14.87,
-              "shippingNote": "$7.84 US ground shipping"
-            }
-          ],
           "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/1122447"
         }
@@ -2129,14 +1799,6 @@
           "lowestItemPriceUsd": 27.99,
           "lowestShopName": "1800CPAP",
           "inStockShopCount": 7,
-          "activePayingMerchants": [
-            {
-              "retailer": "MFI Medical",
-              "priceUsd": 79.95,
-              "deliveredUsd": 79.95,
-              "shippingNote": "Free US standard shipping"
-            }
-          ],
           "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/63551"
         },
@@ -2153,14 +1815,6 @@
           "lowestItemPriceUsd": 34,
           "lowestShopName": "CPAPX",
           "inStockShopCount": 9,
-          "activePayingMerchants": [
-            {
-              "retailer": "MFI Medical",
-              "priceUsd": 35.59,
-              "deliveredUsd": 35.59,
-              "shippingNote": "Free US standard shipping"
-            }
-          ],
           "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/LG3HT"
         },
@@ -2177,14 +1831,6 @@
           "lowestItemPriceUsd": 22,
           "lowestShopName": "CPAPX",
           "inStockShopCount": 4,
-          "activePayingMerchants": [
-            {
-              "retailer": "MFI Medical",
-              "priceUsd": 29.2,
-              "deliveredUsd": 29.2,
-              "shippingNote": "Free US standard shipping"
-            }
-          ],
           "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/LG34510"
         },
@@ -2201,14 +1847,6 @@
           "lowestItemPriceUsd": 4.45,
           "lowestShopName": "Direct Home Medical",
           "inStockShopCount": 8,
-          "activePayingMerchants": [
-            {
-              "retailer": "MFI Medical",
-              "priceUsd": 10.21,
-              "deliveredUsd": 10.21,
-              "shippingNote": "Free US standard shipping"
-            }
-          ],
           "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/LG38008"
         }
@@ -2265,14 +1903,6 @@
           "lowestItemPriceUsd": 54,
           "lowestShopName": "CPAPX",
           "inStockShopCount": 4,
-          "activePayingMerchants": [
-            {
-              "retailer": "MFI Medical",
-              "priceUsd": 91.24,
-              "deliveredUsd": 91.24,
-              "shippingNote": "Free US standard shipping"
-            }
-          ],
           "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/400EVF115"
         },
@@ -2289,14 +1919,6 @@
           "lowestItemPriceUsd": 65,
           "lowestShopName": "Direct Home Medical",
           "inStockShopCount": 2,
-          "activePayingMerchants": [
-            {
-              "retailer": "MFI Medical",
-              "priceUsd": 74,
-              "deliveredUsd": 74,
-              "shippingNote": "Free US standard shipping"
-            }
-          ],
           "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/900SPS120"
         },
@@ -2313,14 +1935,6 @@
           "lowestItemPriceUsd": 39,
           "lowestShopName": "CPAPSupplies.com",
           "inStockShopCount": 3,
-          "activePayingMerchants": [
-            {
-              "retailer": "MFI Medical",
-              "priceUsd": 42.99,
-              "deliveredUsd": 42.99,
-              "shippingNote": "Free US standard shipping"
-            }
-          ],
           "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/900SPS100"
         },
@@ -2337,7 +1951,6 @@
           "lowestItemPriceUsd": 3.95,
           "lowestShopName": "CPAPX",
           "inStockShopCount": 8,
-          "activePayingMerchants": [],
           "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/900SPS111"
         }
