@@ -3,7 +3,7 @@
   "url": "https://cpapcompare.com/cpap-battery-calculator",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "country": "US",
-  "lastVerified": "2026-12-30",
+  "lastVerified": "2026-12-31",
   "faaRules": {
     "regulation": "FAA 49 CFR 175.10(a)(18) & US DOT 14 CFR Part 382",
     "medicalDeviceBagRule": "Under US DOT 14 CFR Part 382, a CPAP machine is a medical assistive device and does not count against your airline carry-on or personal item limit on US flights.",
@@ -317,7 +317,7 @@
       "weightLbs": 4.9,
       "chemistry": "Li-ion",
       "faaTier": "not_allowed_on_flights",
-      "faaRuleSummary": "NOT allowed on commercial flights (288 Wh exceeds 160 Wh FAA limit) · Camping, RV & storm backup only",
+      "faaRuleSummary": "NOT allowed on commercial flights (288 Wh exceeds 160 Wh FAA limit) \u00b7 Camping, RV & storm backup only",
       "supportsDirectDc": true,
       "hasAcOutlet": true,
       "hasUpsMode": true,
@@ -339,6 +339,59 @@
       "amazonQuery": "Zopec Explore 8000 CPAP battery backup",
       "sourceUrl": "https://www.zopec.com/products/zopec-explore-8000",
       "compareUrl": "https://cpapcompare.com/parts/ZOPEC-8000"
+    },
+    {
+      "id": "bluetti-elite-30-v2",
+      "catalogMpn": null,
+      "name": "BLUETTI Elite 30 V2 Portable Power Station (288 Wh LiFePO4, 10ms UPS)",
+      "shortName": "BLUETTI Elite 30 V2 (288 Wh LiFePO4, UPS)",
+      "manufacturer": "BLUETTI",
+      "capacityWh": 288,
+      "weightLbs": 9.5,
+      "chemistry": "LiFePO4",
+      "faaTier": "not_allowed_on_flights",
+      "faaRuleSummary": "NOT allowed on commercial flights (288 Wh exceeds 160 Wh FAA limit) \u00b7 Camping, RV & home storm UPS backup",
+      "supportsDirectDc": true,
+      "hasAcOutlet": true,
+      "hasUpsMode": true,
+      "compatibleMachines": [
+        "AirSense 11",
+        "AirSense 10",
+        "AirMini",
+        "DreamStation",
+        "Luna G3",
+        "Transcend Micro"
+      ],
+      "defaultCableNote": "Long-life LiFePO4 (3,000+ cycles) with 600W pure sine wave AC, <=10ms UPS switchover, 12V/10A DC car outlet, and 2x 12V/5A DC5521 ports.",
+      "compareUrl": "https://cpapcompare.com/cpap-battery-calculator",
+      "promoCodeNote": "Code AFF5OFF (5% off on BLUETTI US)",
+      "sourceUrl": "https://www.bluettipower.com/products/bluetti-elite-30-v2"
+    },
+    {
+      "id": "bluetti-x30",
+      "catalogMpn": null,
+      "name": "BLUETTI X30 Dedicated Direct-DC CPAP Power Bank (297 Wh)",
+      "shortName": "BLUETTI X30 Direct-DC CPAP Bank (297 Wh)",
+      "manufacturer": "BLUETTI",
+      "capacityWh": 297,
+      "weightLbs": 4.0,
+      "chemistry": "Li-ion",
+      "faaTier": "not_allowed_on_flights",
+      "faaRuleSummary": "NOT allowed on commercial flights (297 Wh exceeds 160 Wh FAA limit) \u00b7 Multi-night camping & home backup only",
+      "supportsDirectDc": true,
+      "hasAcOutlet": false,
+      "hasUpsMode": false,
+      "compatibleMachines": [
+        "AirSense 11",
+        "AirSense 10",
+        "AirMini",
+        "DreamStation",
+        "Luna G3"
+      ],
+      "defaultCableNote": "Dedicated CPAP-only direct DC power bank (12V/5A, 15V/4A, 24V/4A) with 5 color-coded CPAP cables and 2 adapters included.",
+      "compareUrl": "https://cpapcompare.com/cpap-battery-calculator",
+      "promoCodeNote": "Code AFFX30 ($30 off when in stock on BLUETTI US)",
+      "sourceUrl": "https://www.bluettipower.com/products/bluetti-x30-297wh-cpap-power-bank"
     }
   ]
 }
