@@ -274,6 +274,19 @@
       "canonicalUrl": "https://cpapcompare.com/cpap-prescription#lofta-hsat"
     },
     {
+      "slug": "dumbo-health-watchpat",
+      "provider": "Dumbo Health",
+      "device": "WatchPAT ONE Disposable Home Sleep Test",
+      "typicalCashUsd": 149,
+      "regularListUsd": 350,
+      "priceNote": "$149.00 flat cash-pay rate (FL, TX, VA, and MD only; live-verified Dec 31, 2026)",
+      "includesPrescription": true,
+      "hsaFsaEligible": true,
+      "notes": "Single-use FDA-cleared WatchPAT ONE kit with free US shipping, 48-hour board-certified sleep doctor review, CPAP prescription if diagnosed, and optional month-to-month CPAP plans from $59/mo or Sleep Longevity Core ($365/yr, $25 off).",
+      "lastVerified": "2026-12-31",
+      "canonicalUrl": "https://cpapcompare.com/cpap-prescription#dumbo-health-watchpat"
+    },
+    {
       "slug": "sleep-doctor-watchpat",
       "provider": "Sleep Doctor",
       "device": "WatchPAT ONE At-Home Sleep Apnea Test",
