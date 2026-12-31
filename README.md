@@ -43,7 +43,7 @@ Endpoint: `https://cpapcompare.com/api/mcp`
 ### Available MCP Tools (16, all `readOnlyHint: true`, keyless)
 
 1. `match_cpap_supplies_and_prices` - Keyless live US CPAP compatibility & cash-price matcher across ResMed AirSense 11, AirMini, AirSense 10, DreamStation, Luna G3, F&P SleepStyle, and 17 popular masks (machines, complete masks, cushions, headgear, heated/standard hoses, water chambers, filters, and AirMini HumidX). Returns exact OEM MPNs, cross-generation trap warnings, live delivered US cash-pay prices across authorized retailers, annual cost preview, and direct CPAPcompare.com part and calculator links.
-4. `calculate_annual_cpap_replacement_cost` - Interactive 12-month Jan 1 DME-vs-cash annual replacement cost calculator for ResMed AirSense 11, AirMini (HumidX F20 vs. standard HumidX), AirSense 10, DreamStation, Luna G3, F&P SleepStyle, and 17 masks. Compares Medicare/DME max schedules (deductible + coinsurance) against practical cash-pay wear and HSA/FSA net savings.
+4. `calculate_annual_cpap_replacement_cost` - Interactive 12-month Jan 1 DME-vs-cash annual replacement cost calculator for ResMed AirSense 11, AirMini (HumidX F20 vs. standard HumidX), AirSense 10, DreamStation, Luna G3, F&P SleepStyle, and 17 masks. Compares the same parts at Medicare's 2027 supplier prices (city or rural, after deductible and coinsurance) and at live cash prices, with HSA/FSA net cost.
 5. `compare_cpap_replacement_kit` - Compare a six-filter US AirSense 11 or 10 replacement kit against identical loose OEM parts (`39102`/`39100`/`39301` or `37298`/`37299`/`36851`), subtract spares already on hand, optimize mixed filter packs (`1`-pack + `2`-pack), and compute single-store delivered totals with free-shipping thresholds and ResMed eShop state exclusions.
 4. `identify_cpap_part` - Identify the exact US OEM CPAP replacement part number (MPN) from physical visual clues (hose position, face contact style, silicone vs. memory foam, ribbed ResMed vs. smooth DreamWear frame, molded size letter, or machine screen/dial). Returns explicit confidence (`high`, `needs_check`, or `uncertain`), physical verification checks, look-alike warnings, and live in-stock US offers.
 5. `calculate_cpap_battery_runtime` - Physics-based battery runtime hours & FAA 49 CFR 175.10 compliance by machine, pressure (6-20 cmH2O), humidifier/heated-tube settings, DC vs. AC inverter efficiency, OEM DC converter MPN, and live non-RX US battery prices.
@@ -69,6 +69,7 @@ Endpoint: `https://cpapcompare.com/api/mcp`
 | `data/us-cpap-offers-2026-12-30.json` | [`/offers.json`](https://cpapcompare.com/offers.json) | Live US cash-pay delivered prices across 118 OEM MPNs (515 live offers) |
 | `data/return-policies.json` / `.csv` | [`/return-policies.json`](https://cpapcompare.com/return-policies.json) | Unopened return windows, restocking fees, and 30-day mask guarantees |
 | `data/rx-rules.json` / `.csv` | [`/rx-rules.json`](https://cpapcompare.com/rx-rules.json) | FDA prescription vs. non-RX rules by part category |
+| `data/medicare-cpap-fees-2027.csv` | [`/hcpcs-codes`](https://cpapcompare.com/hcpcs-codes) | What Medicare pays suppliers for 14 CPAP codes in 2027, city and rural |
 | `data/hcpcs-codes.json` / `.csv` | [`/openapi.json`](https://cpapcompare.com/openapi.json) | Medicare HCPCS reimbursement codes mapped to OEM MPNs |
 
 ## CPAP Backup Power & Home Outage UPS Benchmarks (Updated 2026-12-31)
@@ -98,13 +99,13 @@ Data files are released under **CC BY 4.0** with attribution to [CPAPcompare.com
 - **Glama Remote MCP Connector:** [`com.cpapcompare/us-cpap-prices`](https://glama.ai/mcp/connectors/com.cpapcompare/us-cpap-prices)
 - **Interactive 12-Month Calculator:** https://cpapcompare.com/cash-pay-vs-insurance
 
-| CPAP Machine + Mask Setup ($2,500 Deductible, Practical 12-Mo Cadence) | 12-Mo DME Out-of-Pocket | 12-Mo Cash-Pay OEM | Annual Cash Savings | Net After 22% HSA/FSA | Prescription Needed? |
-|---|---:|---:|---:|---:|---|
-| ResMed AirSense 11 + AirFit F20 (Silicone) | $1,477.00 | $393.96 | **$1,083.04** | $307.29 | No (0 of 6 SKUs) |
-| ResMed AirSense 11 + AirFit N30i (Nasal) | $1,029.00 | $296.00 | **$733.00** | $230.88 | No (0 of 5 SKUs) |
-| ResMed AirSense 11 + AirTouch F20 (Foam) | $1,477.00 | $650.00 | **$827.00** | $507.00 | No (0 of 6 SKUs) |
-| ResMed AirMini + AirFit F20 (with HumidX F20) | Travel cash baseline | $406.96 | Travel CPAP | $317.43 | No (0 of 6 SKUs) |
-| ResMed AirMini + AirFit N20 (with HumidX) | Travel cash baseline | $315.94 | Travel CPAP | $246.43 | No (0 of 6 SKUs) |
+**Correction, December 31, 2026:** earlier versions compared cash with our own estimate of what suppliers bill, and counted more parts on the insurance side. Both were wrong and overstated what cash saves. The tables now use Medicare's official January 2027 prices (`data/medicare-cpap-fees-2027.csv`) for the same number of parts. At Medicare's city prices insurance is often slightly cheaper than cash; at its rural prices cash is usually cheaper. Private insurers agree their own prices.
+
+| CPAP Machine + Mask (same parts, 12 months, $2,500 deductible left) | Cash online | Medicare 2027 price, cities | Medicare 2027 price, rural areas |
+|---|---:|---:|---:|
+| AirSense 11 + AirFit F20 | $393.96 | $350.15 | $543.83 |
+| AirSense 11 + AirFit N30i | $296.00 | $249.49 | $388.90 |
+| AirSense 11 + AirTouch F20 | $650.00 | $525.43 | $817.07 |
 
 ## 2027 Cash-Pay Home Sleep Apnea Tests, $35 Online CPAP RX & No-RX US Supplies (Updated 2026-12-31, MCP v2.1.0)
 
@@ -118,6 +119,6 @@ Data files are released under **CC BY 4.0** with attribution to [CPAPcompare.com
 |---|---:|---:|---|
 | Home Sleep Apnea Test (NightOwl / Wesper / WatchPAT ONE, incl. Dumbo Health $149 FL/TX/VA/MD) | $99 - $189 (includes MD read + RX) | $1,228 - $3,845 for a sleep lab night at the middle hospital, by insurer ([by hospital](https://cpapcompare.com/sleep-study-cost), `data/sleep-lab-prices.csv`) | https://cpapcompare.com/cpap-prescription |
 | Online CPAP Prescription Renewal (Existing Users) | $35 flat (24-48h telehealth) or $0 HIPAA clinic copy | Specialist office visit + copay | https://cpapcompare.com/cpap-prescription |
-| Universal 6-Foot Unheated CPAP Tubing (No RX, Free US Ship) | $18.25 (Drive Medical via CSA Medical Supply) | $40 - $85 DME billed | https://cpapcompare.com/no-prescription-cpap-supplies |
+| Universal 6-Foot Unheated CPAP Tubing (No RX, Free US Ship) | $18.25 (Drive Medical via CSA Medical Supply) | $15 - $34 at Medicare's 2027 price (A7037) | https://cpapcompare.com/no-prescription-cpap-supplies |
 - **Nasal CPAP mouth-leak comfort (third-party, non-OEM):** `match_cpap_supplies_and_prices` also surfaces USA-made medical-grade silicone vented mouth tape (`oi tape`, $38.88 / 30 nights, clearly separated from OEM parts) for nasal and nasal-pillow mask users.
 | Home Storm-Outage CPAP UPS Backup (LiFePO4, 10-20ms switchover) | 256-288 Wh (ALLPOWERS VOLIX P300 / BLUETTI Elite 30 V2) | Unbacked wall outlet | https://cpapcompare.com/cpap-battery-calculator |

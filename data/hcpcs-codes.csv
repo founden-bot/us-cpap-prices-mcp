@@ -1,14 +1,14 @@
-hcpcs_code,cms_description,cms_max_frequency,fda_rx_required,mapped_mpn_count,lowest_cash_pay_usd,lowest_cash_pay_mpn,lowest_cash_pay_shop,source_url
-E0601,Continuous positive airway pressure (CPAP) device,1 per 5 years (RUL),True,5,649.99,506001,Direct Home Medical,https://cpapcompare.com/hcpcs-codes#e0601
-A7030,Full face mask used with PAP device,1 per 3 months,True,8,99.99,1133381,The CPAP Shop,https://cpapcompare.com/hcpcs-codes#a7030
-A7031,Full face mask replacement cushion,1 per 1 month,False,11,43.95,1133431,1800CPAP,https://cpapcompare.com/hcpcs-codes#a7031
-A7034,Nasal mask or nasal pillow system,1 per 3 months,True,10,74,63501,CPAPSupplies.com,https://cpapcompare.com/hcpcs-codes#a7034
-A7032,Nasal mask replacement cushion,2 per 1 month,False,7,30,1116741,CPAPX,https://cpapcompare.com/hcpcs-codes#a7032
-A7033,Nasal pillow replacement insert,2 pairs per 1 month,False,5,22,62931,The CPAP Shop,https://cpapcompare.com/hcpcs-codes#a7033
-A7035,CPAP mask replacement headgear,1 per 6 months,False,5,28,62935,CPAPX,https://cpapcompare.com/hcpcs-codes#a7035
-A4604,Heated CPAP tubing,1 per 3 months,False,4,34,LG3HT,CPAPX,https://cpapcompare.com/hcpcs-codes#a4604
-A7037,Non-heated CPAP tubing & AirMini setup tubing,1 per 3 months,False,3,37,38822,CPAPSupplies.com,https://cpapcompare.com/hcpcs-codes#a7037
-A7046,Humidifier replacement water chamber,1 per 6 months,False,4,22,LG34510,CPAPX,https://cpapcompare.com/hcpcs-codes#a7046
-A7038,Disposable CPAP air intake filters,2 per 1 month,False,6,7.95,38815,1800CPAP,https://cpapcompare.com/hcpcs-codes#a7038
-A7039,Non-disposable foam CPAP air filter,1 per 6 months,False,1,6,LG38008,Lofta,https://cpapcompare.com/hcpcs-codes#a7039
-A7045,"Exhalation port, elbow, frame, or connector",Clinical wear,False,4,19,38843,CPAPX,https://cpapcompare.com/hcpcs-codes#a7045
+hcpcs_code,cms_description,cms_max_frequency,fda_rx_required,mapped_mpn_count,lowest_cash_pay_usd,lowest_cash_pay_mpn,lowest_cash_pay_shop,medicare_city_2027_usd,medicare_rural_2027_usd,source_url
+E0601,Continuous positive airway pressure (CPAP) device,1 per 5 years (RUL),True,5,649.99,506001,Direct Home Medical,52.68,99.73,https://cpapcompare.com/hcpcs-codes#e0601
+A7030,Full face mask used with PAP device,1 per 3 months,True,8,99.99,1133381,The CPAP Shop,114.69,182.91,https://cpapcompare.com/hcpcs-codes#a7030
+A7031,Full face mask replacement cushion,1 per 1 month,False,11,43.95,1133431,1800CPAP,43.82,68.31,https://cpapcompare.com/hcpcs-codes#a7031
+A7034,Nasal mask or nasal pillow system,1 per 3 months,True,10,74,63501,CPAPSupplies.com,72.45,114.19,https://cpapcompare.com/hcpcs-codes#a7034
+A7032,Nasal mask replacement cushion,2 per 1 month,False,7,30,1116741,CPAPX,24.6,39.15,https://cpapcompare.com/hcpcs-codes#a7032
+A7033,Nasal pillow replacement insert,2 pairs per 1 month,False,5,22,62931,The CPAP Shop,20.1,29.06,https://cpapcompare.com/hcpcs-codes#a7033
+A7035,CPAP mask replacement headgear,1 per 6 months,False,5,28,62935,CPAPX,23.78,38.29,https://cpapcompare.com/hcpcs-codes#a7035
+A4604,Heated CPAP tubing,1 per 3 months,False,4,34,LG3HT,CPAPX,51.55,70.74,https://cpapcompare.com/hcpcs-codes#a4604
+A7037,Non-heated CPAP tubing & AirMini setup tubing,1 per 3 months,False,3,37,38822,CPAPSupplies.com,15.42,34.43,https://cpapcompare.com/hcpcs-codes#a7037
+A7046,Humidifier replacement water chamber,1 per 6 months,False,4,22,LG34510,CPAPX,17.49,21.86,https://cpapcompare.com/hcpcs-codes#a7046
+A7038,Disposable CPAP air intake filters,2 per 1 month,False,6,7.95,38815,1800CPAP,2.69,4.91,https://cpapcompare.com/hcpcs-codes#a7038
+A7039,Non-disposable foam CPAP air filter,1 per 6 months,False,1,6,LG38008,Lofta,7.85,14.02,https://cpapcompare.com/hcpcs-codes#a7039
+A7045,"Exhalation port, elbow, frame, or connector",Clinical wear,False,4,19,38843,CPAPX,15.13,20.94,https://cpapcompare.com/hcpcs-codes#a7045

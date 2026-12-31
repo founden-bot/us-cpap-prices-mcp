@@ -20,7 +20,9 @@
       "lowest_cash_pay_usd": 649.99,
       "lowest_cash_pay_mpn": "506001",
       "lowest_cash_pay_shop": "Direct Home Medical",
-      "source_url": "https://cpapcompare.com/hcpcs-codes#e0601"
+      "source_url": "https://cpapcompare.com/hcpcs-codes#e0601",
+      "medicare_city_2027_usd": 52.68,
+      "medicare_rural_2027_usd": 99.73
     },
     {
       "hcpcs_code": "A7030",
@@ -41,7 +43,9 @@
       "lowest_cash_pay_usd": 99.99,
       "lowest_cash_pay_mpn": "1133381",
       "lowest_cash_pay_shop": "The CPAP Shop",
-      "source_url": "https://cpapcompare.com/hcpcs-codes#a7030"
+      "source_url": "https://cpapcompare.com/hcpcs-codes#a7030",
+      "medicare_city_2027_usd": 114.69,
+      "medicare_rural_2027_usd": 182.91
     },
     {
       "hcpcs_code": "A7031",
@@ -65,7 +69,9 @@
       "lowest_cash_pay_usd": 43.95,
       "lowest_cash_pay_mpn": "1133431",
       "lowest_cash_pay_shop": "1800CPAP",
-      "source_url": "https://cpapcompare.com/hcpcs-codes#a7031"
+      "source_url": "https://cpapcompare.com/hcpcs-codes#a7031",
+      "medicare_city_2027_usd": 43.82,
+      "medicare_rural_2027_usd": 68.31
     },
     {
       "hcpcs_code": "A7034",
@@ -88,7 +94,9 @@
       "lowest_cash_pay_usd": 74,
       "lowest_cash_pay_mpn": "63501",
       "lowest_cash_pay_shop": "CPAPSupplies.com",
-      "source_url": "https://cpapcompare.com/hcpcs-codes#a7034"
+      "source_url": "https://cpapcompare.com/hcpcs-codes#a7034",
+      "medicare_city_2027_usd": 72.45,
+      "medicare_rural_2027_usd": 114.19
     },
     {
       "hcpcs_code": "A7032",
@@ -108,7 +116,9 @@
       "lowest_cash_pay_usd": 30,
       "lowest_cash_pay_mpn": "1116741",
       "lowest_cash_pay_shop": "CPAPX",
-      "source_url": "https://cpapcompare.com/hcpcs-codes#a7032"
+      "source_url": "https://cpapcompare.com/hcpcs-codes#a7032",
+      "medicare_city_2027_usd": 24.6,
+      "medicare_rural_2027_usd": 39.15
     },
     {
       "hcpcs_code": "A7033",
@@ -126,7 +136,9 @@
       "lowest_cash_pay_usd": 22,
       "lowest_cash_pay_mpn": "62931",
       "lowest_cash_pay_shop": "The CPAP Shop",
-      "source_url": "https://cpapcompare.com/hcpcs-codes#a7033"
+      "source_url": "https://cpapcompare.com/hcpcs-codes#a7033",
+      "medicare_city_2027_usd": 20.1,
+      "medicare_rural_2027_usd": 29.06
     },
     {
       "hcpcs_code": "A7035",
@@ -144,7 +156,9 @@
       "lowest_cash_pay_usd": 28,
       "lowest_cash_pay_mpn": "62935",
       "lowest_cash_pay_shop": "CPAPX",
-      "source_url": "https://cpapcompare.com/hcpcs-codes#a7035"
+      "source_url": "https://cpapcompare.com/hcpcs-codes#a7035",
+      "medicare_city_2027_usd": 23.78,
+      "medicare_rural_2027_usd": 38.29
     },
     {
       "hcpcs_code": "A4604",
@@ -161,7 +175,9 @@
       "lowest_cash_pay_usd": 34,
       "lowest_cash_pay_mpn": "LG3HT",
       "lowest_cash_pay_shop": "CPAPX",
-      "source_url": "https://cpapcompare.com/hcpcs-codes#a4604"
+      "source_url": "https://cpapcompare.com/hcpcs-codes#a4604",
+      "medicare_city_2027_usd": 51.55,
+      "medicare_rural_2027_usd": 70.74
     },
     {
       "hcpcs_code": "A7037",
@@ -177,7 +193,9 @@
       "lowest_cash_pay_usd": 37,
       "lowest_cash_pay_mpn": "38822",
       "lowest_cash_pay_shop": "CPAPSupplies.com",
-      "source_url": "https://cpapcompare.com/hcpcs-codes#a7037"
+      "source_url": "https://cpapcompare.com/hcpcs-codes#a7037",
+      "medicare_city_2027_usd": 15.42,
+      "medicare_rural_2027_usd": 34.43
     },
     {
       "hcpcs_code": "A7046",
@@ -194,7 +212,9 @@
       "lowest_cash_pay_usd": 22,
       "lowest_cash_pay_mpn": "LG34510",
       "lowest_cash_pay_shop": "CPAPX",
-      "source_url": "https://cpapcompare.com/hcpcs-codes#a7046"
+      "source_url": "https://cpapcompare.com/hcpcs-codes#a7046",
+      "medicare_city_2027_usd": 17.49,
+      "medicare_rural_2027_usd": 21.86
     },
     {
       "hcpcs_code": "A7038",
@@ -213,7 +233,9 @@
       "lowest_cash_pay_usd": 7.95,
       "lowest_cash_pay_mpn": "38815",
       "lowest_cash_pay_shop": "1800CPAP",
-      "source_url": "https://cpapcompare.com/hcpcs-codes#a7038"
+      "source_url": "https://cpapcompare.com/hcpcs-codes#a7038",
+      "medicare_city_2027_usd": 2.69,
+      "medicare_rural_2027_usd": 4.91
     },
     {
       "hcpcs_code": "A7039",
@@ -227,7 +249,9 @@
       "lowest_cash_pay_usd": 6,
       "lowest_cash_pay_mpn": "LG38008",
       "lowest_cash_pay_shop": "Lofta",
-      "source_url": "https://cpapcompare.com/hcpcs-codes#a7039"
+      "source_url": "https://cpapcompare.com/hcpcs-codes#a7039",
+      "medicare_city_2027_usd": 7.85,
+      "medicare_rural_2027_usd": 14.02
     },
     {
       "hcpcs_code": "A7045",
@@ -244,7 +268,9 @@
       "lowest_cash_pay_usd": 19,
       "lowest_cash_pay_mpn": "38843",
       "lowest_cash_pay_shop": "CPAPX",
-      "source_url": "https://cpapcompare.com/hcpcs-codes#a7045"
+      "source_url": "https://cpapcompare.com/hcpcs-codes#a7045",
+      "medicare_city_2027_usd": 15.13,
+      "medicare_rural_2027_usd": 20.94
     }
   ]
 }

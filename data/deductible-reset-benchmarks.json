@@ -1,6 +1,6 @@
 {
   "title": "CPAPcompare.com January 1 Deductible Reset: Annual & Single-Invoice US DME vs. Cash-Pay Benchmark",
-  "checkedAt": "2026-12-31T12:01:09.663+00:00",
+  "checkedAt": "2026-12-31T18:01:16.657+00:00",
   "currency": "USD",
   "calculatorUrl": "https://cpapcompare.com/cash-pay-vs-insurance",
   "mcpEndpoint": "https://cpapcompare.com/api/mcp",
@@ -145,9 +145,147 @@
       "manufacturer": "Fisher & Paykel"
     }
   ],
+  "medicareFees2027": {
+    "source": "Centers for Medicare & Medicaid Services, DMEPOS fee schedule, January 2027",
+    "sourceFile": "https://www.cms.gov/files/zip/dme27.zip",
+    "readOn": "2026-12-31",
+    "note": "Medicare's own 2027 prices. Private insurers agree their own, so your supplier's quote is the figure to trust.",
+    "machineWithHumidifierTotalUsd": {
+      "city": 730.15,
+      "rural": 1335.41
+    },
+    "fees": [
+      {
+        "code": "E0601",
+        "item": "CPAP machine, per month of rental",
+        "cityUsd": 52.68,
+        "cityLowUsd": 51.79,
+        "cityHighUsd": 54.49,
+        "ruralUsd": 99.73,
+        "basis": "monthly-rental"
+      },
+      {
+        "code": "E0562",
+        "item": "Heated humidifier",
+        "cityUsd": 177.01,
+        "cityLowUsd": 174.08,
+        "cityHighUsd": 182.65,
+        "ruralUsd": 288.24,
+        "basis": "purchase"
+      },
+      {
+        "code": "A7030",
+        "item": "Full face mask, complete",
+        "cityUsd": 114.69,
+        "cityLowUsd": 113.35,
+        "cityHighUsd": 122.28,
+        "ruralUsd": 182.91,
+        "basis": "purchase"
+      },
+      {
+        "code": "A7031",
+        "item": "Full face mask cushion",
+        "cityUsd": 43.82,
+        "cityLowUsd": 43.16,
+        "cityHighUsd": 45.09,
+        "ruralUsd": 68.31,
+        "basis": "purchase"
+      },
+      {
+        "code": "A7034",
+        "item": "Nasal or nasal pillow mask, complete",
+        "cityUsd": 72.45,
+        "cityLowUsd": 70.24,
+        "cityHighUsd": 74.49,
+        "ruralUsd": 114.19,
+        "basis": "purchase"
+      },
+      {
+        "code": "A7032",
+        "item": "Nasal mask cushion",
+        "cityUsd": 24.6,
+        "cityLowUsd": 23.9,
+        "cityHighUsd": 25.63,
+        "ruralUsd": 39.15,
+        "basis": "purchase"
+      },
+      {
+        "code": "A7033",
+        "item": "Nasal pillows, one pair",
+        "cityUsd": 20.1,
+        "cityLowUsd": 19.94,
+        "cityHighUsd": 20.76,
+        "ruralUsd": 29.06,
+        "basis": "purchase"
+      },
+      {
+        "code": "A7035",
+        "item": "Headgear",
+        "cityUsd": 23.78,
+        "cityLowUsd": 23.35,
+        "cityHighUsd": 25.28,
+        "ruralUsd": 38.29,
+        "basis": "purchase"
+      },
+      {
+        "code": "A4604",
+        "item": "Heated tubing",
+        "cityUsd": 51.55,
+        "cityLowUsd": 51.03,
+        "cityHighUsd": 54.39,
+        "ruralUsd": 70.74,
+        "basis": "purchase"
+      },
+      {
+        "code": "A7037",
+        "item": "Standard tubing",
+        "cityUsd": 15.42,
+        "cityLowUsd": 14.69,
+        "cityHighUsd": 16.19,
+        "ruralUsd": 34.43,
+        "basis": "purchase"
+      },
+      {
+        "code": "A7046",
+        "item": "Water chamber",
+        "cityUsd": 17.49,
+        "cityLowUsd": 16.38,
+        "cityHighUsd": 17.8,
+        "ruralUsd": 21.86,
+        "basis": "purchase"
+      },
+      {
+        "code": "A7038",
+        "item": "Disposable filter, each",
+        "cityUsd": 2.69,
+        "cityLowUsd": 2.64,
+        "cityHighUsd": 2.94,
+        "ruralUsd": 4.91,
+        "basis": "purchase"
+      },
+      {
+        "code": "A7039",
+        "item": "Reusable filter, each",
+        "cityUsd": 7.85,
+        "cityLowUsd": 7.64,
+        "cityHighUsd": 8.14,
+        "ruralUsd": 14.02,
+        "basis": "purchase"
+      },
+      {
+        "code": "A7045",
+        "item": "Elbow or exhalation port",
+        "cityUsd": 15.13,
+        "cityLowUsd": 14.6,
+        "cityHighUsd": 17.27,
+        "ruralUsd": 20.94,
+        "basis": "purchase"
+      }
+    ]
+  },
   "annualBenchmarks": [
     {
-      "label": "ResMed AirSense 11 + AirFit F20 (12-mo practical vs. DME)",
+      "label": "ResMed AirSense 11 + AirFit F20 (12 months, cash vs. Medicare 2027 supplier prices)",
       "machine": {
         "id": "airsense-11",
         "label": "ResMed AirSense 11 AutoSet",
@@ -182,6 +320,12 @@
       "coinsurancePct": 20,
       "hsaTaxRate": 0.22,
       "compatibilityWarning": null,
+      "supplierPrices": {
+        "area": "city",
+        "source": "Centers for Medicare & Medicaid Services, DMEPOS fee schedule, January 2027",
+        "readOn": "2026-12-31",
+        "note": "Medicare's own 2027 prices. Private insurers agree their own, so your supplier's quote is the figure to trust."
+      },
       "lines": [
         {
           "slot": "cushion",
@@ -199,8 +343,8 @@
           "practicalQty": 4,
           "cashUnitUsd": 49.99,
           "cashAnnualUsd": 199.96,
-          "dmeUnitAllowableUsd": 64,
-          "dmeAnnualBilledUsd": 768,
+          "dmeUnitAllowableUsd": 43.82,
+          "dmeAnnualBilledUsd": 175.28,
           "lowestShopName": "1800CPAP",
           "inStockShopCount": 7,
           "amazonNoRxEligible": true,
@@ -222,8 +366,8 @@
           "practicalQty": 1,
           "cashUnitUsd": 46,
           "cashAnnualUsd": 46,
-          "dmeUnitAllowableUsd": 58,
-          "dmeAnnualBilledUsd": 232,
+          "dmeUnitAllowableUsd": 51.55,
+          "dmeAnnualBilledUsd": 51.55,
           "lowestShopName": "1800CPAP",
           "inStockShopCount": 6,
           "amazonNoRxEligible": true,
@@ -245,8 +389,8 @@
           "practicalQty": 2,
           "cashUnitUsd": 29,
           "cashAnnualUsd": 58,
-          "dmeUnitAllowableUsd": 36,
-          "dmeAnnualBilledUsd": 72,
+          "dmeUnitAllowableUsd": 17.49,
+          "dmeAnnualBilledUsd": 34.98,
           "lowestShopName": "1800CPAP",
           "inStockShopCount": 8,
           "amazonNoRxEligible": true,
@@ -268,8 +412,8 @@
           "practicalQty": 2,
           "cashUnitUsd": 28,
           "cashAnnualUsd": 56,
-          "dmeUnitAllowableUsd": 72,
-          "dmeAnnualBilledUsd": 144,
+          "dmeUnitAllowableUsd": 32.28,
+          "dmeAnnualBilledUsd": 64.56,
           "lowestShopName": "CPAPX",
           "inStockShopCount": 3,
           "amazonNoRxEligible": true,
@@ -291,8 +435,8 @@
           "practicalQty": 1,
           "cashUnitUsd": 34,
           "cashAnnualUsd": 34,
-          "dmeUnitAllowableUsd": 38,
-          "dmeAnnualBilledUsd": 76,
+          "dmeUnitAllowableUsd": 23.78,
+          "dmeAnnualBilledUsd": 23.78,
           "lowestShopName": "Lofta",
           "inStockShopCount": 4,
           "amazonNoRxEligible": true,
@@ -314,8 +458,8 @@
           "practicalQty": 0,
           "cashUnitUsd": 124,
           "cashAnnualUsd": 0,
-          "dmeUnitAllowableUsd": 185,
-          "dmeAnnualBilledUsd": 185,
+          "dmeUnitAllowableUsd": 114.69,
+          "dmeAnnualBilledUsd": 0,
           "lowestShopName": "CPAPSupplies.com",
           "inStockShopCount": 6,
           "amazonNoRxEligible": false,
@@ -325,11 +469,11 @@
       "annualCashSubtotalUsd": 393.96,
       "annualCashNetAfterHsaUsd": 307.29,
       "annualHsaTaxSavingsUsd": 86.67,
-      "annualDmeBilledUsd": 1477,
-      "annualDmeOutOfPocketUsd": 1477,
-      "annualDmeNetAfterHsaUsd": 1152.06,
-      "annualCashSavingsVsDmeUsd": 1083.04,
-      "annualCashSavingsAfterHsaUsd": 844.77,
+      "annualDmeBilledUsd": 350.15,
+      "annualDmeOutOfPocketUsd": 350.15,
+      "annualDmeNetAfterHsaUsd": 273.12,
+      "annualCashSavingsVsDmeUsd": -43.81,
+      "annualCashSavingsAfterHsaUsd": -34.17,
       "allSelectedNoRx": true,
       "canonicalCalculatorUrl": "https://cpapcompare.com/cash-pay-vs-insurance?mode=annual&machine=airsense-11&mask=airfit-f20&cadence=practical&deductible=2500",
       "canonicalScheduleUrl": "https://cpapcompare.com/replacement-schedule",
@@ -347,7 +491,7 @@
       }
     },
     {
-      "label": "ResMed AirSense 11 + AirFit N30i (12-mo practical vs. DME)",
+      "label": "ResMed AirSense 11 + AirFit N30i (12 months, cash vs. Medicare 2027 supplier prices)",
       "machine": {
         "id": "airsense-11",
         "label": "ResMed AirSense 11 AutoSet",
@@ -382,6 +526,12 @@
       "coinsurancePct": 20,
       "hsaTaxRate": 0.22,
       "compatibilityWarning": null,
+      "supplierPrices": {
+        "area": "city",
+        "source": "Centers for Medicare & Medicaid Services, DMEPOS fee schedule, January 2027",
+        "readOn": "2026-12-31",
+        "note": "Medicare's own 2027 prices. Private insurers agree their own, so your supplier's quote is the figure to trust."
+      },
       "lines": [
         {
           "slot": "cushion",
@@ -399,8 +549,8 @@
           "practicalQty": 4,
           "cashUnitUsd": 34,
           "cashAnnualUsd": 136,
-          "dmeUnitAllowableUsd": 38,
-          "dmeAnnualBilledUsd": 456,
+          "dmeUnitAllowableUsd": 24.6,
+          "dmeAnnualBilledUsd": 98.4,
           "lowestShopName": "CPAPX",
           "inStockShopCount": 4,
           "amazonNoRxEligible": true,
@@ -422,8 +572,8 @@
           "practicalQty": 1,
           "cashUnitUsd": 46,
           "cashAnnualUsd": 46,
-          "dmeUnitAllowableUsd": 58,
-          "dmeAnnualBilledUsd": 232,
+          "dmeUnitAllowableUsd": 51.55,
+          "dmeAnnualBilledUsd": 51.55,
           "lowestShopName": "1800CPAP",
           "inStockShopCount": 6,
           "amazonNoRxEligible": true,
@@ -445,8 +595,8 @@
           "practicalQty": 2,
           "cashUnitUsd": 29,
           "cashAnnualUsd": 58,
-          "dmeUnitAllowableUsd": 36,
-          "dmeAnnualBilledUsd": 72,
+          "dmeUnitAllowableUsd": 17.49,
+          "dmeAnnualBilledUsd": 34.98,
           "lowestShopName": "1800CPAP",
           "inStockShopCount": 8,
           "amazonNoRxEligible": true,
@@ -468,8 +618,8 @@
           "practicalQty": 2,
           "cashUnitUsd": 28,
           "cashAnnualUsd": 56,
-          "dmeUnitAllowableUsd": 72,
-          "dmeAnnualBilledUsd": 144,
+          "dmeUnitAllowableUsd": 32.28,
+          "dmeAnnualBilledUsd": 64.56,
           "lowestShopName": "CPAPX",
           "inStockShopCount": 3,
           "amazonNoRxEligible": true,
@@ -491,8 +641,8 @@
           "practicalQty": 0,
           "cashUnitUsd": 84,
           "cashAnnualUsd": 0,
-          "dmeUnitAllowableUsd": 125,
-          "dmeAnnualBilledUsd": 125,
+          "dmeUnitAllowableUsd": 72.45,
+          "dmeAnnualBilledUsd": 0,
           "lowestShopName": "CPAPSupplies.com",
           "inStockShopCount": 5,
           "amazonNoRxEligible": false,
@@ -502,11 +652,11 @@
       "annualCashSubtotalUsd": 296,
       "annualCashNetAfterHsaUsd": 230.88,
       "annualHsaTaxSavingsUsd": 65.12,
-      "annualDmeBilledUsd": 1029,
-      "annualDmeOutOfPocketUsd": 1029,
-      "annualDmeNetAfterHsaUsd": 802.62,
-      "annualCashSavingsVsDmeUsd": 733,
-      "annualCashSavingsAfterHsaUsd": 571.74,
+      "annualDmeBilledUsd": 249.49,
+      "annualDmeOutOfPocketUsd": 249.49,
+      "annualDmeNetAfterHsaUsd": 194.6,
+      "annualCashSavingsVsDmeUsd": -46.51,
+      "annualCashSavingsAfterHsaUsd": -36.28,
       "allSelectedNoRx": true,
       "canonicalCalculatorUrl": "https://cpapcompare.com/cash-pay-vs-insurance?mode=annual&machine=airsense-11&mask=airfit-n30i&cadence=practical&deductible=2500",
       "canonicalScheduleUrl": "https://cpapcompare.com/replacement-schedule",
@@ -524,7 +674,7 @@
       }
     },
     {
-      "label": "ResMed AirSense 11 + AirTouch F20 Foam (12-mo practical vs. DME)",
+      "label": "ResMed AirSense 11 + AirTouch F20 Foam (12 months, cash vs. Medicare 2027 supplier prices)",
       "machine": {
         "id": "airsense-11",
         "label": "ResMed AirSense 11 AutoSet",
@@ -560,6 +710,12 @@
       "coinsurancePct": 20,
       "hsaTaxRate": 0.22,
       "compatibilityWarning": null,
+      "supplierPrices": {
+        "area": "city",
+        "source": "Centers for Medicare & Medicaid Services, DMEPOS fee schedule, January 2027",
+        "readOn": "2026-12-31",
+        "note": "Medicare's own 2027 prices. Private insurers agree their own, so your supplier's quote is the figure to trust."
+      },
       "lines": [
         {
           "slot": "cushion",
@@ -577,8 +733,8 @@
           "practicalQty": 8,
           "cashUnitUsd": 57,
           "cashAnnualUsd": 456,
-          "dmeUnitAllowableUsd": 64,
-          "dmeAnnualBilledUsd": 768,
+          "dmeUnitAllowableUsd": 43.82,
+          "dmeAnnualBilledUsd": 350.56,
           "lowestShopName": "1800CPAP",
           "inStockShopCount": 8,
           "amazonNoRxEligible": true,
@@ -600,8 +756,8 @@
           "practicalQty": 1,
           "cashUnitUsd": 46,
           "cashAnnualUsd": 46,
-          "dmeUnitAllowableUsd": 58,
-          "dmeAnnualBilledUsd": 232,
+          "dmeUnitAllowableUsd": 51.55,
+          "dmeAnnualBilledUsd": 51.55,
           "lowestShopName": "1800CPAP",
           "inStockShopCount": 6,
           "amazonNoRxEligible": true,
@@ -623,8 +779,8 @@
           "practicalQty": 2,
           "cashUnitUsd": 29,
           "cashAnnualUsd": 58,
-          "dmeUnitAllowableUsd": 36,
-          "dmeAnnualBilledUsd": 72,
+          "dmeUnitAllowableUsd": 17.49,
+          "dmeAnnualBilledUsd": 34.98,
           "lowestShopName": "1800CPAP",
           "inStockShopCount": 8,
           "amazonNoRxEligible": true,
@@ -646,8 +802,8 @@
           "practicalQty": 2,
           "cashUnitUsd": 28,
           "cashAnnualUsd": 56,
-          "dmeUnitAllowableUsd": 72,
-          "dmeAnnualBilledUsd": 144,
+          "dmeUnitAllowableUsd": 32.28,
+          "dmeAnnualBilledUsd": 64.56,
           "lowestShopName": "CPAPX",
           "inStockShopCount": 3,
           "amazonNoRxEligible": true,
@@ -669,8 +825,8 @@
           "practicalQty": 1,
           "cashUnitUsd": 34,
           "cashAnnualUsd": 34,
-          "dmeUnitAllowableUsd": 38,
-          "dmeAnnualBilledUsd": 76,
+          "dmeUnitAllowableUsd": 23.78,
+          "dmeAnnualBilledUsd": 23.78,
           "lowestShopName": "Lofta",
           "inStockShopCount": 4,
           "amazonNoRxEligible": true,
@@ -692,8 +848,8 @@
           "practicalQty": 0,
           "cashUnitUsd": 159,
           "cashAnnualUsd": 0,
-          "dmeUnitAllowableUsd": 185,
-          "dmeAnnualBilledUsd": 185,
+          "dmeUnitAllowableUsd": 114.69,
+          "dmeAnnualBilledUsd": 0,
           "lowestShopName": "CPAPX",
           "inStockShopCount": 4,
           "amazonNoRxEligible": false,
@@ -703,11 +859,11 @@
       "annualCashSubtotalUsd": 650,
       "annualCashNetAfterHsaUsd": 507,
       "annualHsaTaxSavingsUsd": 143,
-      "annualDmeBilledUsd": 1477,
-      "annualDmeOutOfPocketUsd": 1477,
-      "annualDmeNetAfterHsaUsd": 1152.06,
-      "annualCashSavingsVsDmeUsd": 827,
-      "annualCashSavingsAfterHsaUsd": 645.06,
+      "annualDmeBilledUsd": 525.43,
+      "annualDmeOutOfPocketUsd": 525.43,
+      "annualDmeNetAfterHsaUsd": 409.84,
+      "annualCashSavingsVsDmeUsd": -124.57,
+      "annualCashSavingsAfterHsaUsd": -97.16,
       "allSelectedNoRx": true,
       "canonicalCalculatorUrl": "https://cpapcompare.com/cash-pay-vs-insurance?mode=annual&machine=airsense-11&mask=airtouch-f20&cadence=practical&deductible=2500",
       "canonicalScheduleUrl": "https://cpapcompare.com/replacement-schedule",
@@ -769,6 +925,12 @@
       "coinsurancePct": 20,
       "hsaTaxRate": 0.22,
       "compatibilityWarning": "AirMini + F20 compatibility check: AirFit F20 and AirTouch F20 require HumidX F20 discs (38013 / 38012) and the F20 AirMini connector (38011 / 38843). Standard HumidX discs (38810 / 38809) do NOT fit F20 masks.",
+      "supplierPrices": {
+        "area": "city",
+        "source": "Centers for Medicare & Medicaid Services, DMEPOS fee schedule, January 2027",
+        "readOn": "2026-12-31",
+        "note": "Medicare's own 2027 prices. Private insurers agree their own, so your supplier's quote is the figure to trust."
+      },
       "lines": [
         {
           "slot": "cushion",
@@ -978,6 +1140,12 @@
       "coinsurancePct": 20,
       "hsaTaxRate": 0.22,
       "compatibilityWarning": "AirMini + nasal/pillow compatibility check: AirFit N20 and P10 use standard HumidX / HumidX Plus discs (38810 / 38813 / 38809) with their AirMini setup pack. HumidX F20 discs do NOT fit N20 or P10 masks.",
+      "supplierPrices": {
+        "area": "city",
+        "source": "Centers for Medicare & Medicaid Services, DMEPOS fee schedule, January 2027",
+        "readOn": "2026-12-31",
+        "note": "Medicare's own 2027 prices. Private insurers agree their own, so your supplier's quote is the figure to trust."
+      },
       "lines": [
         {
           "slot": "cushion",
@@ -1175,7 +1343,18 @@
         "cushionHcpcs": "A7031",
         "maskHcpcs": "A7030"
       },
-      "dmeBillUsd": 240,
+      "dmeBillUsd": 127.65,
+      "dmeBillBasis": "medicare-2027",
+      "medicareTotalUsd": {
+        "city": 127.65,
+        "rural": 197.97
+      },
+      "supplierPrices": {
+        "area": "city",
+        "source": "Centers for Medicare & Medicaid Services, DMEPOS fee schedule, January 2027",
+        "readOn": "2026-12-31",
+        "note": "Medicare's own 2027 prices. Private insurers agree their own, so your supplier's quote is the figure to trust."
+      },
       "hsaTaxRate": 0.22,
       "lines": [
         {
@@ -1230,10 +1409,10 @@
       "marketItemFloorTotalUsd": 123.99,
       "bestSingleShopDeliveredUsd": 128,
       "bestSingleShopName": "Direct Home Medical",
-      "savingsVsDmeUsd": 112,
+      "savingsVsDmeUsd": -0.35,
       "netCashAfterHsaUsd": 99.84,
       "allSelectedNoRx": true,
-      "canonicalCalculatorUrl": "https://cpapcompare.com/cash-pay-vs-insurance?machine=airsense-11&mask=airfit-f20&bill=240"
+      "canonicalCalculatorUrl": "https://cpapcompare.com/cash-pay-vs-insurance?machine=airsense-11&mask=airfit-f20&mode=supplies"
     },
     {
       "label": "AirSense 11 + AirFit N30i (cushion + heated hose + filters)",
@@ -1266,7 +1445,18 @@
         "cushionHcpcs": "A7032",
         "maskHcpcs": "A7034"
       },
-      "dmeBillUsd": 220,
+      "dmeBillUsd": 108.43,
+      "dmeBillBasis": "medicare-2027",
+      "medicareTotalUsd": {
+        "city": 108.43,
+        "rural": 168.81
+      },
+      "supplierPrices": {
+        "area": "city",
+        "source": "Centers for Medicare & Medicaid Services, DMEPOS fee schedule, January 2027",
+        "readOn": "2026-12-31",
+        "note": "Medicare's own 2027 prices. Private insurers agree their own, so your supplier's quote is the figure to trust."
+      },
       "hsaTaxRate": 0.22,
       "lines": [
         {
@@ -1321,10 +1511,10 @@
       "marketItemFloorTotalUsd": 108,
       "bestSingleShopDeliveredUsd": 108,
       "bestSingleShopName": "CPAPX",
-      "savingsVsDmeUsd": 112,
+      "savingsVsDmeUsd": 0.43,
       "netCashAfterHsaUsd": 84.24,
       "allSelectedNoRx": true,
-      "canonicalCalculatorUrl": "https://cpapcompare.com/cash-pay-vs-insurance?machine=airsense-11&mask=airfit-n30i&bill=220"
+      "canonicalCalculatorUrl": "https://cpapcompare.com/cash-pay-vs-insurance?machine=airsense-11&mask=airfit-n30i&mode=supplies"
     },
     {
       "label": "AirSense 11 + AirFit N20 (cushion + headgear + heated hose + tub + filters)",
@@ -1357,7 +1547,18 @@
         "cushionHcpcs": "A7032",
         "maskHcpcs": "A7034"
       },
-      "dmeBillUsd": 340,
+      "dmeBillUsd": 149.7,
+      "dmeBillBasis": "medicare-2027",
+      "medicareTotalUsd": {
+        "city": 149.7,
+        "rural": 228.96
+      },
+      "supplierPrices": {
+        "area": "city",
+        "source": "Centers for Medicare & Medicaid Services, DMEPOS fee schedule, January 2027",
+        "readOn": "2026-12-31",
+        "note": "Medicare's own 2027 prices. Private insurers agree their own, so your supplier's quote is the figure to trust."
+      },
       "hsaTaxRate": 0.22,
       "lines": [
         {
@@ -1444,10 +1645,10 @@
       "marketItemFloorTotalUsd": 164.99,
       "bestSingleShopDeliveredUsd": 171,
       "bestSingleShopName": "Direct Home Medical",
-      "savingsVsDmeUsd": 169,
+      "savingsVsDmeUsd": -21.3,
       "netCashAfterHsaUsd": 133.38,
       "allSelectedNoRx": true,
-      "canonicalCalculatorUrl": "https://cpapcompare.com/cash-pay-vs-insurance?machine=airsense-11&mask=airfit-n20&bill=340"
+      "canonicalCalculatorUrl": "https://cpapcompare.com/cash-pay-vs-insurance?machine=airsense-11&mask=airfit-n20&mode=supplies"
     },
     {
       "label": "AirSense 11 + AirFit P10 (pillow + heated hose + filters)",
@@ -1480,7 +1681,18 @@
         "cushionHcpcs": "A7033",
         "maskHcpcs": "A7034"
       },
-      "dmeBillUsd": 210,
+      "dmeBillUsd": 103.93,
+      "dmeBillBasis": "medicare-2027",
+      "medicareTotalUsd": {
+        "city": 103.93,
+        "rural": 158.72
+      },
+      "supplierPrices": {
+        "area": "city",
+        "source": "Centers for Medicare & Medicaid Services, DMEPOS fee schedule, January 2027",
+        "readOn": "2026-12-31",
+        "note": "Medicare's own 2027 prices. Private insurers agree their own, so your supplier's quote is the figure to trust."
+      },
       "hsaTaxRate": 0.22,
       "lines": [
         {
@@ -1535,10 +1747,10 @@
       "marketItemFloorTotalUsd": 96,
       "bestSingleShopDeliveredUsd": 100,
       "bestSingleShopName": "ResMed eShop (US)",
-      "savingsVsDmeUsd": 110,
+      "savingsVsDmeUsd": 3.93,
       "netCashAfterHsaUsd": 78,
       "allSelectedNoRx": true,
-      "canonicalCalculatorUrl": "https://cpapcompare.com/cash-pay-vs-insurance?machine=airsense-11&mask=airfit-p10&bill=210"
+      "canonicalCalculatorUrl": "https://cpapcompare.com/cash-pay-vs-insurance?machine=airsense-11&mask=airfit-p10&mode=supplies"
     },
     {
       "label": "AirSense 10 + AirFit F20 (cushion + heated hose + tub + filters)",
@@ -1570,7 +1782,18 @@
         "cushionHcpcs": "A7031",
         "maskHcpcs": "A7030"
       },
-      "dmeBillUsd": 290,
+      "dmeBillUsd": 145.14,
+      "dmeBillBasis": "medicare-2027",
+      "medicareTotalUsd": {
+        "city": 145.14,
+        "rural": 219.83
+      },
+      "supplierPrices": {
+        "area": "city",
+        "source": "Centers for Medicare & Medicaid Services, DMEPOS fee schedule, January 2027",
+        "readOn": "2026-12-31",
+        "note": "Medicare's own 2027 prices. Private insurers agree their own, so your supplier's quote is the figure to trust."
+      },
       "hsaTaxRate": 0.22,
       "lines": [
         {
@@ -1641,10 +1864,10 @@
       "marketItemFloorTotalUsd": 151.98,
       "bestSingleShopDeliveredUsd": 157,
       "bestSingleShopName": "Direct Home Medical",
-      "savingsVsDmeUsd": 133,
+      "savingsVsDmeUsd": -11.86,
       "netCashAfterHsaUsd": 122.46,
       "allSelectedNoRx": true,
-      "canonicalCalculatorUrl": "https://cpapcompare.com/cash-pay-vs-insurance?machine=airsense-10&mask=airfit-f20&bill=290"
+      "canonicalCalculatorUrl": "https://cpapcompare.com/cash-pay-vs-insurance?machine=airsense-10&mask=airfit-f20&mode=supplies"
     },
     {
       "label": "DreamStation + DreamWear Nasal (cushion + headgear + tub + filters)",
@@ -1677,7 +1900,18 @@
         "cushionHcpcs": "A7032",
         "maskHcpcs": "A7034"
       },
-      "dmeBillUsd": 260,
+      "dmeBillUsd": 68.56,
+      "dmeBillBasis": "medicare-2027",
+      "medicareTotalUsd": {
+        "city": 68.56,
+        "rural": 104.21
+      },
+      "supplierPrices": {
+        "area": "city",
+        "source": "Centers for Medicare & Medicaid Services, DMEPOS fee schedule, January 2027",
+        "readOn": "2026-12-31",
+        "note": "Medicare's own 2027 prices. Private insurers agree their own, so your supplier's quote is the figure to trust."
+      },
       "hsaTaxRate": 0.22,
       "lines": [
         {
@@ -1748,10 +1982,10 @@
       "marketItemFloorTotalUsd": 104.73,
       "bestSingleShopDeliveredUsd": null,
       "bestSingleShopName": null,
-      "savingsVsDmeUsd": 155.27,
+      "savingsVsDmeUsd": -36.17,
       "netCashAfterHsaUsd": 81.69,
       "allSelectedNoRx": true,
-      "canonicalCalculatorUrl": "https://cpapcompare.com/cash-pay-vs-insurance?machine=dreamstation&mask=dreamwear-nasal&bill=260"
+      "canonicalCalculatorUrl": "https://cpapcompare.com/cash-pay-vs-insurance?machine=dreamstation&mask=dreamwear-nasal&mode=supplies"
     },
     {
       "label": "Luna G3 / G3 X + AirFit N20 (cushion + heated hose + tub + filters)",
@@ -1783,7 +2017,18 @@
         "cushionHcpcs": "A7032",
         "maskHcpcs": "A7034"
       },
-      "dmeBillUsd": 250,
+      "dmeBillUsd": 101.49,
+      "dmeBillBasis": "medicare-2027",
+      "medicareTotalUsd": {
+        "city": 101.49,
+        "rural": 145.77
+      },
+      "supplierPrices": {
+        "area": "city",
+        "source": "Centers for Medicare & Medicaid Services, DMEPOS fee schedule, January 2027",
+        "readOn": "2026-12-31",
+        "note": "Medicare's own 2027 prices. Private insurers agree their own, so your supplier's quote is the figure to trust."
+      },
       "hsaTaxRate": 0.22,
       "lines": [
         {
@@ -1854,10 +2099,10 @@
       "marketItemFloorTotalUsd": 88.44,
       "bestSingleShopDeliveredUsd": 109,
       "bestSingleShopName": "Lofta",
-      "savingsVsDmeUsd": 141,
+      "savingsVsDmeUsd": -7.51,
       "netCashAfterHsaUsd": 85.02,
       "allSelectedNoRx": true,
-      "canonicalCalculatorUrl": "https://cpapcompare.com/cash-pay-vs-insurance?machine=luna-g3&mask=airfit-n20&bill=250"
+      "canonicalCalculatorUrl": "https://cpapcompare.com/cash-pay-vs-insurance?machine=luna-g3&mask=airfit-n20&mode=supplies"
     },
     {
       "label": "F&P SleepStyle + F&P Evora Full (seal + heated hose + tub + filter)",
@@ -1887,7 +2132,18 @@
         "cushionHcpcs": "A7031",
         "maskHcpcs": "A7030"
       },
-      "dmeBillUsd": 310,
+      "dmeBillUsd": 115.55,
+      "dmeBillBasis": "medicare-2027",
+      "medicareTotalUsd": {
+        "city": 115.55,
+        "rural": 165.82
+      },
+      "supplierPrices": {
+        "area": "city",
+        "source": "Centers for Medicare & Medicaid Services, DMEPOS fee schedule, January 2027",
+        "readOn": "2026-12-31",
+        "note": "Medicare's own 2027 prices. Private insurers agree their own, so your supplier's quote is the figure to trust."
+      },
       "hsaTaxRate": 0.22,
       "lines": [
         {
@@ -1958,10 +2214,10 @@
       "marketItemFloorTotalUsd": 161.95,
       "bestSingleShopDeliveredUsd": 161.95,
       "bestSingleShopName": "Direct Home Medical",
-      "savingsVsDmeUsd": 148.05,
+      "savingsVsDmeUsd": -46.4,
       "netCashAfterHsaUsd": 126.32,
       "allSelectedNoRx": true,
-      "canonicalCalculatorUrl": "https://cpapcompare.com/cash-pay-vs-insurance?machine=sleepstyle&mask=fp-evora-full&bill=310"
+      "canonicalCalculatorUrl": "https://cpapcompare.com/cash-pay-vs-insurance?machine=sleepstyle&mask=fp-evora-full&mode=supplies"
     }
   ]
 }
