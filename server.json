@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.cpapcompare/us-cpap-prices",
+  "title": "CPAPcompare.com: live US cash-pay CPAP machine, mask & supply prices",
+  "description": "Free, keyless read-only US cash-pay CPAP price & compatibility lookup across ResMed AirSense 11, AirMini, AirSense 10, DreamStation, Luna G3, and 17 popular masks, cushions, hoses, filters, and AirMini HumidX, plus Jan 1 annual DME-vs-cash replacement cost calculator.",
+  "version": "2.0.0",
+  "websiteUrl": "https://cpapcompare.com",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://cpapcompare.com/api/mcp"
+    }
+  ]
+}
