@@ -6,6 +6,8 @@ All prices, pack sizes, visual mask/machine marking guides, CPAP watt-draw curve
 
 ## Live Tools on CPAPcompare.com
 
+- **AirSense 11 & 10 Replacement Kit vs. Individual Parts**: [https://cpapcompare.com/kit-vs-parts](https://cpapcompare.com/kit-vs-parts) - Identify which items in a 6-filter or 12-filter AirSense supply kit duplicate spares you already own and compare delivered US ground prices for only the missing OEM parts ([checklist](kit-vs-parts-checklist.md)).
+- **Buy Once vs. Auto-Ship Comparison**: [https://cpapcompare.com/buy-once](https://cpapcompare.com/buy-once) - Compare one-time purchase totals against recurring refill prices for the exact same part, size, and pack.
 - **CPAP Part Identifier (Photo or Visual Clues, No Part Number Needed)**: [https://cpapcompare.com/identify-part](https://cpapcompare.com/identify-part) - Identify the exact replacement OEM cushion, headgear, water tub, filter, heated hose, or AirMini part from what you can see on equipment in hand (upload 1-2 photos read in memory only, or use instant step-by-step visual clues), with honest uncertainty checks and live in-stock US offers.
 - **CPAP Battery Runtime & FAA Flight Calculator**: [https://cpapcompare.com/cpap-battery-calculator](https://cpapcompare.com/cpap-battery-calculator) - Physics-verified runtime calculator across AirSense 11, AirSense 10, AirMini, DreamStation, Luna G3, and Transcend Micro with humidifier on/off, direct DC vs. AC inverter efficiency loss, official OEM DC converter MPNs (`39231`, `37297`, `38839`, `1099011`), and FAA 49 CFR 175.10 100 Wh / 160 Wh flight rules.
 - **Away From Home / Travel Emergency Finder**: [https://cpapcompare.com/travel-emergency](https://cpapcompare.com/travel-emergency) - Match missing CPAP power bricks, hoses, cushions, water chambers, or AirMini packs against exact OEM MPNs, state exclusions, carrier holidays, and live overnight shipping cutoffs.
@@ -28,18 +30,20 @@ Endpoint: `https://cpapcompare.com/api/mcp`
 }
 ```
 
-### Available MCP Tools (10)
+### Available MCP Tools (12)
 
-1. `identify_cpap_part` - Identify the exact US OEM CPAP replacement part number (MPN) from physical visual clues (hose position, face contact style, silicone vs. memory foam, ribbed ResMed vs. smooth DreamWear frame, molded size letter, or machine screen/dial). Returns explicit confidence (`high`, `needs_check`, or `uncertain`), physical verification checks, look-alike warnings, and live in-stock US offers.
-2. `calculate_cpap_battery_runtime` - Physics-based battery runtime hours & FAA 49 CFR 175.10 compliance by machine, pressure (6-20 cmH2O), humidifier/heated-tube settings, DC vs. AC inverter efficiency, OEM DC converter MPN, and live non-RX US battery prices.
-3. `find_urgent_cpap_part` - Travel emergency lookup: maps `(machine, missingPart, maskId, state, neededByDate)` to exact OEM MPNs, safe fallbacks, carrier holidays, state exclusions (ResMed eShop excludes AL, FL, KY, MT, ND, OH, TN), cheapest qualifying expedited shipping tier, and 7-day Amazon Hub Locker availability.
-4. `compare_repeat_supply_quantity` - Exact unit-count comparison across pack sizes (1-, 2-, 6-, 12-, 50-packs) with shipping thresholds and return fees.
-5. `compare_cpap_machines` - Live delivered US cash-pay prices across CPAP & travel CPAP machines.
-6. `compare_cpap_masks` - Live delivered US cash-pay prices across complete CPAP masks and fit guarantees.
-7. `lookup_resmed_mpn` - Exact OEM MPN lookup with box contents, RX status, and live dealer totals.
-8. `compare_cpap_basket` - Multi-item basket delivered totals with shipping counted once per shop.
-9. `lookup_hcpcs_code` - Official Medicare CMS HCPCS codes (E0601, A7030, A7034, A4604, etc.) and cash vs. DME rules.
-10. `check_cpap_rx` - FDA 21 CFR 868.5905 prescription vs. zero-RX OTC rules, $35 online renewals, and HSAT benchmarks.
+1. `compare_cpap_replacement_kit` - Compare a six-filter US AirSense 11 or 10 replacement kit against identical loose OEM parts (`39102`/`39100`/`39301` or `37298`/`37299`/`36851`), subtract spares already on hand, optimize mixed filter packs (`1`-pack + `2`-pack), and compute single-store delivered totals with free-shipping thresholds and ResMed eShop state exclusions.
+2. `identify_cpap_part` - Identify the exact US OEM CPAP replacement part number (MPN) from physical visual clues (hose position, face contact style, silicone vs. memory foam, ribbed ResMed vs. smooth DreamWear frame, molded size letter, or machine screen/dial). Returns explicit confidence (`high`, `needs_check`, or `uncertain`), physical verification checks, look-alike warnings, and live in-stock US offers.
+3. `calculate_cpap_battery_runtime` - Physics-based battery runtime hours & FAA 49 CFR 175.10 compliance by machine, pressure (6-20 cmH2O), humidifier/heated-tube settings, DC vs. AC inverter efficiency, OEM DC converter MPN, and live non-RX US battery prices.
+4. `find_urgent_cpap_part` - Travel emergency lookup: maps `(machine, missingPart, maskId, state, neededByDate)` to exact OEM MPNs, safe fallbacks, carrier holidays, state exclusions (ResMed eShop excludes AL, FL, KY, MT, ND, OH, TN), cheapest qualifying expedited shipping tier, and 7-day Amazon Hub Locker availability.
+5. `compare_repeat_supply_quantity` - Exact unit-count comparison across pack sizes (1-, 2-, 6-, 12-, 50-packs) with shipping thresholds and return fees.
+6. `compare_cpap_machines` - Live delivered US cash-pay prices across CPAP & travel CPAP machines.
+7. `compare_cpap_masks` - Live delivered US cash-pay prices across complete CPAP masks and fit guarantees.
+8. `lookup_resmed_mpn` - Exact OEM MPN lookup with box contents, RX status, and live dealer totals.
+9. `compare_cpap_basket` - Multi-item basket delivered totals with shipping counted once per shop.
+10. `lookup_hcpcs_code` - Official Medicare CMS HCPCS codes (E0601, A7030, A7034, A4604, etc.) and cash vs. DME rules.
+11. `check_cpap_rx` - FDA 21 CFR 868.5905 prescription vs. zero-RX OTC rules, $35 online renewals, and HSAT benchmarks.
+12. `compare_cpap_purchase_options` - Compare single-purchase vs. automatic refill pricing for the exact same CPAP supply part, size, and pack.
 
 ## Open JSON & CSV Data Files
 
