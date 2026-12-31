@@ -8,8 +8,8 @@
     "cashPayFloorUsd": 99,
     "cashPayCeilingUsd": 189,
     "inLabUnmetDeductibleRangeUsd": [
-      1500,
-      3500
+      1228,
+      3845
     ],
     "hsaFsaEligible": true,
     "portablePrescriptionIncluded": true
@@ -109,14 +109,142 @@
     "slug": "in-lab-hospital-psg",
     "provider": "Hospital / In-Lab Sleep Clinic (Unmet Deductible)",
     "device": "Attended Type I In-Lab Polysomnography (PSG)",
-    "typicalCashUsd": 1500,
-    "regularListUsd": 3500,
-    "priceNote": "$1,000 to $3,500+ typical US billed allowed amount against an unmet deductible",
+    "typicalCashUsd": 1228,
+    "regularListUsd": 3845,
+    "priceNote": "$1,228 to $3,845 at the middle hospital, depending on the insurer. $980 to $7,599 across 14 hospitals (CPT 95810, New Hampshire state price tool).",
     "includesPrescription": true,
     "hsaFsaEligible": true,
     "notes": "Clinically required for suspected central sleep apnea, heart failure/COPD, narcolepsy, parasomnias, or DOT/FAA chain-of-custody exams.",
-    "lastVerified": "2026-12-30",
+    "lastVerified": "2026-12-31",
     "canonicalUrl": "https://cpapcompare.com/home-sleep-apnea-test#in-lab-hospital-psg"
+  },
+  "inLabPrices": {
+    "cptCode": "95810",
+    "source": "NH HealthCost, New Hampshire Insurance Department",
+    "sourceUrl": "https://nhhealthcost.nh.gov/costs/medical/result/sleep-monitoring",
+    "readOn": "2026-12-31",
+    "basis": "State estimates from paid claims of April 2024 to June 2025, raised 5% for inflation. Not bills.",
+    "canonicalUrl": "https://cpapcompare.com/sleep-study-cost",
+    "byPayer": {
+      "uninsured": {
+        "hospitals": 14,
+        "lowUsd": 1446,
+        "middleUsd": 2966,
+        "highUsd": 4765
+      },
+      "anthemIndividual": {
+        "hospitals": 8,
+        "lowUsd": 1043,
+        "middleUsd": 1228,
+        "highUsd": 1942
+      },
+      "cignaEmployer": {
+        "hospitals": 11,
+        "lowUsd": 980,
+        "middleUsd": 3845,
+        "highUsd": 7599
+      }
+    },
+    "hospitals": [
+      {
+        "hospital": "Dartmouth Health Clinics",
+        "town": "Lebanon, NH",
+        "uninsuredUsd": 1446,
+        "anthemIndividualUsd": null,
+        "cignaEmployerUsd": null
+      },
+      {
+        "hospital": "Androscoggin Valley Hospital",
+        "town": "Berlin, NH",
+        "uninsuredUsd": 2084,
+        "anthemIndividualUsd": 1942,
+        "cignaEmployerUsd": 2689
+      },
+      {
+        "hospital": "Exeter Hospital",
+        "town": "Exeter, NH",
+        "uninsuredUsd": 2256,
+        "anthemIndividualUsd": null,
+        "cignaEmployerUsd": 4120
+      },
+      {
+        "hospital": "St. Joseph Hospital",
+        "town": "Nashua, NH",
+        "uninsuredUsd": 2616,
+        "anthemIndividualUsd": 1103,
+        "cignaEmployerUsd": null
+      },
+      {
+        "hospital": "Concord Hospital",
+        "town": "Concord, NH",
+        "uninsuredUsd": 2701,
+        "anthemIndividualUsd": null,
+        "cignaEmployerUsd": 5026
+      },
+      {
+        "hospital": "Elliot Hospital",
+        "town": "Manchester, NH",
+        "uninsuredUsd": 2708,
+        "anthemIndividualUsd": null,
+        "cignaEmployerUsd": 3521
+      },
+      {
+        "hospital": "Catholic Medical Center",
+        "town": "Manchester, NH",
+        "uninsuredUsd": 2867,
+        "anthemIndividualUsd": 1291,
+        "cignaEmployerUsd": 4360
+      },
+      {
+        "hospital": "York Hospital",
+        "town": "York, ME",
+        "uninsuredUsd": 3065,
+        "anthemIndividualUsd": 1043,
+        "cignaEmployerUsd": 2753
+      },
+      {
+        "hospital": "Southern New Hampshire Health",
+        "town": "Nashua, NH",
+        "uninsuredUsd": 3268,
+        "anthemIndividualUsd": 1164,
+        "cignaEmployerUsd": 7599
+      },
+      {
+        "hospital": "Merrimack Health Lawrence Hospital",
+        "town": "Lawrence, MA",
+        "uninsuredUsd": 3486,
+        "anthemIndividualUsd": null,
+        "cignaEmployerUsd": null
+      },
+      {
+        "hospital": "Lowell General Hospital",
+        "town": "Lowell, MA",
+        "uninsuredUsd": 3586,
+        "anthemIndividualUsd": null,
+        "cignaEmployerUsd": 3431
+      },
+      {
+        "hospital": "Dartmouth Health Medical Center",
+        "town": "Lebanon, NH",
+        "uninsuredUsd": 4362,
+        "anthemIndividualUsd": 1835,
+        "cignaEmployerUsd": 3845
+      },
+      {
+        "hospital": "Anna Jaques Hospital",
+        "town": "Newburyport, MA",
+        "uninsuredUsd": 4376,
+        "anthemIndividualUsd": 1568,
+        "cignaEmployerUsd": 980
+      },
+      {
+        "hospital": "Wentworth-Douglass Hospital",
+        "town": "Dover, NH",
+        "uninsuredUsd": 4765,
+        "anthemIndividualUsd": 1116,
+        "cignaEmployerUsd": 4519
+      }
+    ]
   },
   "existingDiagnosisRenewals": [
     {

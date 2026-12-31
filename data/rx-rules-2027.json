@@ -303,13 +303,13 @@
       "slug": "in-lab-hospital-psg",
       "provider": "Hospital / In-Lab Sleep Clinic (Unmet Deductible)",
       "device": "Attended Type I In-Lab Polysomnography (PSG)",
-      "typicalCashUsd": 1500,
-      "regularListUsd": 3500,
-      "priceNote": "$1,000 to $3,500+ typical US billed allowed amount against an unmet deductible",
+      "typicalCashUsd": 1228,
+      "regularListUsd": 3845,
+      "priceNote": "$1,228 to $3,845 at the middle hospital, depending on the insurer. $980 to $7,599 across 14 hospitals (CPT 95810, New Hampshire state price tool).",
       "includesPrescription": true,
       "hsaFsaEligible": true,
       "notes": "Clinically required for suspected central sleep apnea, heart failure/COPD, narcolepsy, parasomnias, or DOT/FAA chain-of-custody exams.",
-      "lastVerified": "2026-12-30",
+      "lastVerified": "2026-12-31",
       "canonicalUrl": "https://cpapcompare.com/cpap-prescription#in-lab-hospital-psg"
     }
   ],
