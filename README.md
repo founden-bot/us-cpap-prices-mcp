@@ -68,6 +68,21 @@ Endpoint: `https://cpapcompare.com/api/mcp`
 | `data/rx-rules.json` / `.csv` | [`/rx-rules.json`](https://cpapcompare.com/rx-rules.json) | FDA prescription vs. non-RX rules by part category |
 | `data/hcpcs-codes.json` / `.csv` | [`/openapi.json`](https://cpapcompare.com/openapi.json) | Medicare HCPCS reimbursement codes mapped to OEM MPNs |
 
+## CPAP Backup Power & Home Outage UPS Benchmarks (Updated 2026-12-31)
+
+Live watt-draw and FAA carry-on dataset at [`https://cpapcompare.com/battery-specs.json`](https://cpapcompare.com/battery-specs.json) and interactive runtime calculator at [`https://cpapcompare.com/cpap-battery-calculator`](https://cpapcompare.com/cpap-battery-calculator) (also available keyless via MCP tool `calculate_cpap_battery_runtime`):
+
+| Backup Battery / Power Station | Capacity | Connection / UPS | FAA Carry-On Status | Typical Role |
+|---|---|---|---|---|
+| **Medistrom Pilot-Flex** | 98 Wh (Li-ion) | Direct 12V/24V DC + UPS | Allowed without approval (<=100 Wh) | Flights & overnight travel (1.3 lbs) |
+| **Zopec Explore Mini** | 98 Wh (Li-ion) | Pure sine AC + Online UPS | Allowed without approval (<=100 Wh) | Universal wall-plug flight backup (1.8 lbs) |
+| **Transcend PowerAway P8 (505001)** | ~90 Wh (Li-ion) | Direct 19V DC | Allowed without approval (<=100 Wh) | Transcend Micro travel (~17.5h @ 9 cmH2O) |
+| **Zopec Explore 4000** | 130 Wh (Li-ion) | Pure sine AC + Online UPS | Airline approval required (101-160 Wh) | Multi-night travel & UPS backup |
+| **EASYLONGER ES400 Air** | 148 Wh (Li-ion) | Direct 12V/24V DC + UPS | Airline approval required (101-160 Wh) | ResMed AirSense 11/10/AirMini direct DC |
+| **BLUETTI Elite 30 V2** | 288 Wh (LiFePO4) | <=10ms UPS AC + 12V/10A DC | Ground / home only (>160 Wh) | Home storm outage UPS & RV camping (3,000+ cycles; code `AFF5OFF`) |
+| **BLUETTI X30 CPAP Bank** | 297 Wh (Li-ion) | Direct 12V/15V/24V DC (5 cables) | Ground / home only (>160 Wh) | Silent (<=20 dB) multi-night direct-DC CPAP backup (code `AFFX30`) |
+| **Zopec Explore 8000** | 288 Wh (Li-ion) | Pure sine AC + 12V DC + Online UPS | Ground / home only (>160 Wh) | Multi-night camping & home outage UPS |
+
 ## License
 
 Data files are released under **CC BY 4.0** with attribution to [CPAPcompare.com](https://cpapcompare.com).
