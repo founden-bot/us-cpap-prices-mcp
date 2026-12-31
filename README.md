@@ -71,3 +71,18 @@ Endpoint: `https://cpapcompare.com/api/mcp`
 ## License
 
 Data files are released under **CC BY 4.0** with attribution to [CPAPcompare.com](https://cpapcompare.com).
+
+## 2027 January 1 Deductible-Reset Annual Benchmark (v2.0.0, Checked 2026-12-31)
+
+- **Download CC-BY-4.0 Dataset Bundle (v2.0.0):** [GitHub Release v2.0.0](https://github.com/founden-bot/us-cpap-prices-mcp/releases/tag/v2.0.0) (`cpapcompare-us-cpap-deductible-reset-2027-v2.0.0.zip`: JSON + 12-month & single-invoice CSVs)
+- **Official MCP Registry (v2.0.0 active):** [`com.cpapcompare/us-cpap-prices@2.0.0`](https://registry.modelcontextprotocol.io/v0.1/servers?search=cpapcompare)
+- **Glama Remote MCP Connector:** [`com.cpapcompare/us-cpap-prices`](https://glama.ai/mcp/connectors/com.cpapcompare/us-cpap-prices)
+- **Interactive 12-Month Calculator:** https://cpapcompare.com/cash-pay-vs-insurance
+
+| CPAP Machine + Mask Setup ($2,500 Deductible, Practical 12-Mo Cadence) | 12-Mo DME Out-of-Pocket | 12-Mo Cash-Pay OEM | Annual Cash Savings | Net After 22% HSA/FSA | Prescription Needed? |
+|---|---:|---:|---:|---:|---|
+| ResMed AirSense 11 + AirFit F20 (Silicone) | $1,477.00 | $393.96 | **$1,083.04** | $307.29 | No (0 of 6 SKUs) |
+| ResMed AirSense 11 + AirFit N30i (Nasal) | $1,029.00 | $296.00 | **$733.00** | $230.88 | No (0 of 5 SKUs) |
+| ResMed AirSense 11 + AirTouch F20 (Foam) | $1,477.00 | $650.00 | **$827.00** | $507.00 | No (0 of 6 SKUs) |
+| ResMed AirMini + AirFit F20 (with HumidX F20) | Travel cash baseline | $406.96 | Travel CPAP | $317.43 | No (0 of 6 SKUs) |
+| ResMed AirMini + AirFit N20 (with HumidX) | Travel cash baseline | $315.94 | Travel CPAP | $246.43 | No (0 of 6 SKUs) |
