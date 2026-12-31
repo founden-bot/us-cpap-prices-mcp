@@ -1,0 +1,8 @@
+slug,provider,device,typical_cash_usd,regular_list_usd,includes_prescription,hsa_fsa_eligible,states_covered,last_verified,canonical_url
+sleeplay-nightowl-wesper,Sleeplay,NightOwl or Wesper Home Sleep Test,99,189,True,True,US nationwide (verify specific state exclusions at checkout),2026-12-30,https://cpapcompare.com/home-sleep-apnea-test#sleeplay-nightowl-wesper
+cpap-com-hsat,CPAP.com,Wesper Home Sleep Apnea Test,99,199,True,True,US nationwide (verify specific state exclusions at checkout),2026-12-30,https://cpapcompare.com/home-sleep-apnea-test#cpap-com-hsat
+sleeplay-watchpat,Sleeplay,WatchPAT ONE Disposable Home Sleep Test,139,189,True,True,US nationwide (verify specific state exclusions at checkout),2026-12-30,https://cpapcompare.com/home-sleep-apnea-test#sleeplay-watchpat
+lofta-hsat,Lofta,Lofta At-Home Sleep Apnea Test,141.75,189,True,True,US nationwide (verify specific state exclusions at checkout),2026-12-30,https://cpapcompare.com/home-sleep-apnea-test#lofta-hsat
+dumbo-health-watchpat,Dumbo Health,WatchPAT ONE Disposable Home Sleep Test,149,350,True,True,"FL,TX,VA,MD",2026-12-31,https://cpapcompare.com/home-sleep-apnea-test#dumbo-health-watchpat
+sleep-doctor-watchpat,Sleep Doctor,WatchPAT ONE At-Home Sleep Apnea Test,189,189,True,True,US nationwide (verify specific state exclusions at checkout),2026-12-30,https://cpapcompare.com/home-sleep-apnea-test#sleep-doctor-watchpat
+in-lab-hospital-psg,Hospital / In-Lab Sleep Clinic (Unmet Deductible),Attended Type I In-Lab Polysomnography (PSG),1500,3500,True,True,US nationwide,2026-12-30,https://cpapcompare.com/home-sleep-apnea-test#in-lab-hospital-psg
