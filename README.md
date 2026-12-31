@@ -14,7 +14,7 @@ All prices, pack sizes, visual mask/machine marking guides, CPAP watt-draw curve
 - **Pack-Normalized Repeat Supplies Calculator**: [https://cpapcompare.com/repeat-supplies](https://cpapcompare.com/repeat-supplies) - Exact total-quantity price comparison across 1-, 2-, 6-, 12-, and 50-packs.
 - **US CPAP Return Policies & Fit Guarantees**: [https://cpapcompare.com/return-policies](https://cpapcompare.com/return-policies)
 - **US CPAP Prescription Rules & $35 Online Renewals**: [https://cpapcompare.com/cpap-prescription](https://cpapcompare.com/cpap-prescription)
-- **Jan 1 Deductible Reset: DME Supply Bill & Machine Rental vs. Cash-Pay Calculator**: [https://cpapcompare.com/cash-pay-vs-insurance](https://cpapcompare.com/cash-pay-vs-insurance) - Compare $200+ January DME resupply invoices (cushions, headgear, heated hoses, water tubs, filters) and 10-13 month machine rentals across 6 CPAP machines and 17 mask families against live US cash-pay prices and HSA/FSA tax savings.
+- **Jan 1 Deductible Reset: Annual Replacement Cost, DME Supply Bill & Machine Rental Calculator**: [https://cpapcompare.com/cash-pay-vs-insurance](https://cpapcompare.com/cash-pay-vs-insurance) - Interactive 12-month DME-vs-cash annual replacement cost calculator for ResMed AirSense 11, ResMed AirMini (with HumidX F20 vs. standard HumidX compatibility), AirSense 10, DreamStation, Luna G3, F&P SleepStyle, and 17 popular masks, plus single January DME invoice checks and 10-13 month machine rental comparisons with HSA/FSA pre-tax savings.
 
 ## Remote MCP Server (Zero Auth, JSON-RPC 2.0)
 
@@ -30,21 +30,30 @@ Endpoint: `https://cpapcompare.com/api/mcp`
 }
 ```
 
-### Available MCP Tools (13)
+### MCP Discovery Files
 
-1. `compare_cpap_replacement_kit` - Compare a six-filter US AirSense 11 or 10 replacement kit against identical loose OEM parts (`39102`/`39100`/`39301` or `37298`/`37299`/`36851`), subtract spares already on hand, optimize mixed filter packs (`1`-pack + `2`-pack), and compute single-store delivered totals with free-shipping thresholds and ResMed eShop state exclusions.
-2. `identify_cpap_part` - Identify the exact US OEM CPAP replacement part number (MPN) from physical visual clues (hose position, face contact style, silicone vs. memory foam, ribbed ResMed vs. smooth DreamWear frame, molded size letter, or machine screen/dial). Returns explicit confidence (`high`, `needs_check`, or `uncertain`), physical verification checks, look-alike warnings, and live in-stock US offers.
-3. `calculate_cpap_battery_runtime` - Physics-based battery runtime hours & FAA 49 CFR 175.10 compliance by machine, pressure (6-20 cmH2O), humidifier/heated-tube settings, DC vs. AC inverter efficiency, OEM DC converter MPN, and live non-RX US battery prices.
-4. `find_urgent_cpap_part` - Travel emergency lookup: maps `(machine, missingPart, maskId, state, neededByDate)` to exact OEM MPNs, safe fallbacks, carrier holidays, state exclusions (ResMed eShop excludes AL, FL, KY, MT, ND, OH, TN), cheapest qualifying expedited shipping tier, and 7-day Amazon Hub Locker availability.
-5. `compare_repeat_supply_quantity` - Exact unit-count comparison across pack sizes (1-, 2-, 6-, 12-, 50-packs) with shipping thresholds and return fees.
-6. `compare_cpap_machines` - Live delivered US cash-pay prices across CPAP & travel CPAP machines.
-7. `compare_cpap_masks` - Live delivered US cash-pay prices across complete CPAP masks and fit guarantees.
-8. `lookup_resmed_mpn` - Exact OEM MPN lookup with box contents, RX status, and live dealer totals.
-9. `compare_cpap_basket` - Multi-item basket delivered totals with shipping counted once per shop.
-10. `lookup_hcpcs_code` - Official Medicare CMS HCPCS codes (E0601, A7030, A7034, A4604, etc.) and cash vs. DME rules.
-11. `check_cpap_rx` - FDA 21 CFR 868.5905 prescription vs. zero-RX OTC rules, $35 online renewals, and HSAT benchmarks.
-12. `compare_dme_deductible_reset` - Compare a US CPAP owner's January 1 deductible-reset DME resupply invoice (masks, cushions, headgear, heated hoses, water chambers, filters) against live verified US cash-pay OEM prices for their exact CPAP machine and mask, returning OEM MPNs, HCPCS codes, FDA no-RX rules, dollar savings, and HSA/FSA net cost.
-13. `compare_cpap_purchase_options` - Compare single-purchase vs. automatic refill pricing for the exact same CPAP supply part, size, and pack.
+- **MCP Server Card (2025-12-11 schema)**: `https://cpapcompare.com/.well-known/mcp/server-card.json`
+- **MCP Discovery Manifest**: `https://cpapcompare.com/.well-known/mcp.json`
+- **Personal Agent Protocol (Poppy 1.0)**: `https://cpapcompare.com/.well-known/poppy.json`
+- **A2A Agent Card**: `https://cpapcompare.com/.well-known/agent-card.json`
+
+### Available MCP Tools (15, all `readOnlyHint: true`, keyless)
+
+1. `match_cpap_supplies_and_prices` - Keyless live US CPAP compatibility & cash-price matcher across ResMed AirSense 11, AirMini, AirSense 10, DreamStation, Luna G3, F&P SleepStyle, and 17 popular masks (machines, complete masks, cushions, headgear, heated/standard hoses, water chambers, filters, and AirMini HumidX). Returns exact OEM MPNs, cross-generation trap warnings, live US prices, active paying US retailer stock (MFI Medical, GreaterMedical.com, Amazon no-RX, Lively HSA), annual cost preview, and 10+ tracked CPAPcompare.com pages.
+4. `calculate_annual_cpap_replacement_cost` - Interactive 12-month Jan 1 DME-vs-cash annual replacement cost calculator for ResMed AirSense 11, AirMini (HumidX F20 vs. standard HumidX), AirSense 10, DreamStation, Luna G3, F&P SleepStyle, and 17 masks. Compares Medicare/DME max schedules (deductible + coinsurance) against practical cash-pay wear and HSA/FSA net savings.
+5. `compare_cpap_replacement_kit` - Compare a six-filter US AirSense 11 or 10 replacement kit against identical loose OEM parts (`39102`/`39100`/`39301` or `37298`/`37299`/`36851`), subtract spares already on hand, optimize mixed filter packs (`1`-pack + `2`-pack), and compute single-store delivered totals with free-shipping thresholds and ResMed eShop state exclusions.
+4. `identify_cpap_part` - Identify the exact US OEM CPAP replacement part number (MPN) from physical visual clues (hose position, face contact style, silicone vs. memory foam, ribbed ResMed vs. smooth DreamWear frame, molded size letter, or machine screen/dial). Returns explicit confidence (`high`, `needs_check`, or `uncertain`), physical verification checks, look-alike warnings, and live in-stock US offers.
+5. `calculate_cpap_battery_runtime` - Physics-based battery runtime hours & FAA 49 CFR 175.10 compliance by machine, pressure (6-20 cmH2O), humidifier/heated-tube settings, DC vs. AC inverter efficiency, OEM DC converter MPN, and live non-RX US battery prices.
+6. `find_urgent_cpap_part` - Travel emergency lookup: maps `(machine, missingPart, maskId, state, neededByDate)` to exact OEM MPNs, safe fallbacks, carrier holidays, state exclusions (ResMed eShop excludes AL, FL, KY, MT, ND, OH, TN), cheapest qualifying expedited shipping tier, and 7-day Amazon Hub Locker availability.
+7. `compare_repeat_supply_quantity` - Exact unit-count comparison across pack sizes (1-, 2-, 6-, 12-, 50-packs) with shipping thresholds and return fees.
+8. `compare_cpap_machines` - Live delivered US cash-pay prices across CPAP & travel CPAP machines.
+9. `compare_cpap_masks` - Live delivered US cash-pay prices across complete CPAP masks and fit guarantees.
+10. `lookup_resmed_mpn` - Exact OEM MPN lookup with box contents, RX status, and live dealer totals.
+11. `compare_cpap_basket` - Multi-item basket delivered totals with shipping counted once per shop.
+12. `lookup_hcpcs_code` - Official Medicare CMS HCPCS codes (E0601, A7030, A7034, A4604, etc.) and cash vs. DME rules.
+13. `check_cpap_rx` - FDA 21 CFR 868.5905 prescription vs. zero-RX OTC rules, $35 online renewals, and HSAT benchmarks.
+14. `compare_dme_deductible_reset` - Compare a US CPAP owner's January 1 deductible-reset DME resupply invoice (masks, cushions, headgear, heated hoses, water chambers, filters) against live verified US cash-pay OEM prices for their exact CPAP machine and mask, returning OEM MPNs, HCPCS codes, FDA no-RX rules, dollar savings, and HSA/FSA net cost.
+15. `compare_cpap_purchase_options` - Compare single-purchase vs. automatic refill pricing for the exact same CPAP supply part, size, and pack.
 
 ## Open JSON & CSV Data Files
 
