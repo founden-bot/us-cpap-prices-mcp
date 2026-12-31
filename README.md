@@ -6,6 +6,7 @@ All prices, pack sizes, visual mask/machine marking guides, CPAP watt-draw curve
 
 ## Live Tools on CPAPcompare.com
 
+- **Zepbound vs. CPAP Yearly Cash Cost Comparison (2027)**: [https://cpapcompare.com/zepbound-vs-cpap](https://cpapcompare.com/zepbound-vs-cpap) - Compare live US out-of-pocket cash cost of a CPAP machine, mask, and annual supplies (~$1,397 Year 1 / ~$394 after) against Eli Lilly's Zepbound KwikPen self-pay schedule ($5,637 Year 1 / $5,837 after; 3-year $2,185 vs. $17,311), plus FDA SURMOUNT-OSA 52-week trial results and HSA/FSA rules.
 - **AirSense 11 & 10 Replacement Kit vs. Individual Parts**: [https://cpapcompare.com/kit-vs-parts](https://cpapcompare.com/kit-vs-parts) - Identify which items in a 6-filter or 12-filter AirSense supply kit duplicate spares you already own and compare delivered US ground prices for only the missing OEM parts ([checklist](kit-vs-parts-checklist.md)).
 - **Buy Once vs. Auto-Ship Comparison**: [https://cpapcompare.com/buy-once](https://cpapcompare.com/buy-once) - Compare one-time purchase totals against recurring refill prices for the exact same part, size, and pack.
 - **CPAP Part Identifier (Photo or Visual Clues, No Part Number Needed)**: [https://cpapcompare.com/identify-part](https://cpapcompare.com/identify-part) - Identify the exact replacement OEM cushion, headgear, water tub, filter, heated hose, or AirMini part from what you can see on equipment in hand (upload 1-2 photos read in memory only, or use instant step-by-step visual clues), with honest uncertainty checks and live in-stock US offers.
