@@ -119,4 +119,5 @@ Data files are released under **CC BY 4.0** with attribution to [CPAPcompare.com
 | Home Sleep Apnea Test (NightOwl / Wesper / WatchPAT ONE, incl. Dumbo Health $149 FL/TX/VA/MD) | $99 - $189 (includes MD read + RX) | $1,000 - $3,500+ in-lab PSG (unmet deductible) | https://cpapcompare.com/cpap-prescription |
 | Online CPAP Prescription Renewal (Existing Users) | $35 flat (24-48h telehealth) or $0 HIPAA clinic copy | Specialist office visit + copay | https://cpapcompare.com/cpap-prescription |
 | Universal 6-Foot Unheated CPAP Tubing (No RX, Free US Ship) | $18.25 (Drive Medical via CSA Medical Supply) | $40 - $85 DME billed | https://cpapcompare.com/no-prescription-cpap-supplies |
+- **Nasal CPAP mouth-leak comfort (third-party, non-OEM):** `match_cpap_supplies_and_prices` also surfaces USA-made medical-grade silicone vented mouth tape (`oi tape`, $38.88 / 30 nights, clearly separated from OEM parts) for nasal and nasal-pillow mask users.
 | Home Storm-Outage CPAP UPS Backup (LiFePO4, 10-20ms switchover) | 256-288 Wh (ALLPOWERS VOLIX P300 / BLUETTI Elite 30 V2) | Unbacked wall outlet | https://cpapcompare.com/cpap-battery-calculator |
