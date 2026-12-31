@@ -317,7 +317,7 @@
       "weightLbs": 4.9,
       "chemistry": "Li-ion",
       "faaTier": "not_allowed_on_flights",
-      "faaRuleSummary": "NOT allowed on commercial flights (288 Wh exceeds 160 Wh FAA limit) \u00b7 Camping, RV & storm backup only",
+      "faaRuleSummary": "NOT allowed on commercial flights (288 Wh exceeds 160 Wh FAA limit) · Camping, RV & storm backup only",
       "supportsDirectDc": true,
       "hasAcOutlet": true,
       "hasUpsMode": true,
@@ -350,7 +350,7 @@
       "weightLbs": 9.5,
       "chemistry": "LiFePO4",
       "faaTier": "not_allowed_on_flights",
-      "faaRuleSummary": "NOT allowed on commercial flights (288 Wh exceeds 160 Wh FAA limit) \u00b7 Camping, RV & home storm UPS backup",
+      "faaRuleSummary": "NOT allowed on commercial flights (288 Wh exceeds 160 Wh FAA limit) · Camping, RV & home storm UPS backup",
       "supportsDirectDc": true,
       "hasAcOutlet": true,
       "hasUpsMode": true,
@@ -362,10 +362,20 @@
         "Luna G3",
         "Transcend Micro"
       ],
+      "cableRequirementByMachine": {
+        "AirSense 11": "Plug your AC wall cord in for automatic <=10ms home outage UPS, or connect ResMed DC converter 39231 to the 12V/10A car outlet to cut camping battery draw by ~20%.",
+        "AirSense 10": "Plug your AC wall cord in for <=10ms UPS backup, or connect ResMed DC converter 37297 to the 12V/10A car outlet for multi-night direct-DC camping.",
+        "AirMini": "Plug your AC wall cord in or pair ResMed AirMini DC converter 38839 with the 12V/10A DC outlet for multi-night off-grid efficiency.",
+        "DreamStation": "Pair Philips 12V DC cord 1099011 with the 12V/10A car outlet for direct DC efficiency, or use the pure sine wave AC outlet with <=10ms UPS."
+      },
       "defaultCableNote": "Long-life LiFePO4 (3,000+ cycles) with 600W pure sine wave AC, <=10ms UPS switchover, 12V/10A DC car outlet, and 2x 12V/5A DC5521 ports.",
-      "compareUrl": "https://cpapcompare.com/cpap-battery-calculator",
-      "promoCodeNote": "Code AFF5OFF (5% off on BLUETTI US)",
-      "sourceUrl": "https://www.bluettipower.com/products/bluetti-elite-30-v2"
+      "amazonQuery": "BLUETTI Elite 30 V2 288Wh portable power station CPAP",
+      "partnerDirectUrl": "https://www.bluettipower.com/products/bluetti-elite-30-v2",
+      "partnerLabel": "BLUETTI",
+      "partnerDomain": "bluettipower.com",
+      "partnerPromoNote": "Use code AFF5OFF for 5% off on BLUETTI US",
+      "sourceUrl": "https://www.bluettipower.com/products/bluetti-elite-30-v2",
+      "compareUrl": "https://cpapcompare.com/cpap-battery-calculator"
     },
     {
       "id": "bluetti-x30",
@@ -374,10 +384,10 @@
       "shortName": "BLUETTI X30 Direct-DC CPAP Bank (297 Wh)",
       "manufacturer": "BLUETTI",
       "capacityWh": 297,
-      "weightLbs": 4.0,
+      "weightLbs": 4,
       "chemistry": "Li-ion",
       "faaTier": "not_allowed_on_flights",
-      "faaRuleSummary": "NOT allowed on commercial flights (297 Wh exceeds 160 Wh FAA limit) \u00b7 Multi-night camping & home backup only",
+      "faaRuleSummary": "NOT allowed on commercial flights (297 Wh exceeds 160 Wh FAA limit) · Multi-night camping & home backup only",
       "supportsDirectDc": true,
       "hasAcOutlet": false,
       "hasUpsMode": false,
@@ -388,10 +398,58 @@
         "DreamStation",
         "Luna G3"
       ],
-      "defaultCableNote": "Dedicated CPAP-only direct DC power bank (12V/5A, 15V/4A, 24V/4A) with 5 color-coded CPAP cables and 2 adapters included.",
-      "compareUrl": "https://cpapcompare.com/cpap-battery-calculator",
-      "promoCodeNote": "Code AFFX30 ($30 off when in stock on BLUETTI US)",
-      "sourceUrl": "https://www.bluettipower.com/products/bluetti-x30-297wh-cpap-power-bank"
+      "cableRequirementByMachine": {
+        "AirSense 11": "Ships with direct 24V DC5525-S11 cable for ResMed AirSense 11 (zero AC inverter waste, <=20 dB silent operation).",
+        "AirSense 10": "Ships with direct 24V DC cable for ResMed AirSense 10 / AirCurve 10 (no separate ResMed DC converter required).",
+        "AirMini": "Ships with direct 24V AirMini DC adapter cable in the box (zero AC inverter loss).",
+        "DreamStation": "Ships with direct 12V DC cable for Philips Respironics DreamStation (12V/5A port).",
+        "Luna G3": "Check included 24V barrel tip fit before travel; uses dedicated 12V/15V/24V direct DC outputs."
+      },
+      "defaultCableNote": "Dedicated CPAP-only direct DC power bank (12V/5A, 15V/4A, 24V/4A) with 5 color-coded CPAP cables and 2 adapters included; verify current US stock on BLUETTI.",
+      "amazonQuery": "BLUETTI X30 297Wh CPAP power bank",
+      "partnerDirectUrl": "https://www.bluettipower.com/products/bluetti-x30-297wh-cpap-power-bank",
+      "partnerLabel": "BLUETTI",
+      "partnerDomain": "bluettipower.com",
+      "partnerPromoNote": "Code AFFX30 ($30 off when in stock on BLUETTI US)",
+      "sourceUrl": "https://www.bluettipower.com/products/bluetti-x30-297wh-cpap-power-bank",
+      "compareUrl": "https://cpapcompare.com/cpap-battery-calculator"
+    },
+    {
+      "id": "allpowers-volix-p300",
+      "catalogMpn": null,
+      "name": "ALLPOWERS VOLIX P300 Portable Power Station (256 Wh LiFePO4, UPS)",
+      "shortName": "ALLPOWERS VOLIX P300 (256 Wh LiFePO4, UPS)",
+      "manufacturer": "ALLPOWERS",
+      "capacityWh": 256,
+      "weightLbs": 7.9,
+      "chemistry": "LiFePO4",
+      "faaTier": "not_allowed_on_flights",
+      "faaRuleSummary": "NOT allowed on commercial flights (256 Wh exceeds 160 Wh FAA limit) · Camping, RV & home outage UPS backup",
+      "supportsDirectDc": false,
+      "hasAcOutlet": true,
+      "hasUpsMode": true,
+      "compatibleMachines": [
+        "AirSense 11",
+        "AirSense 10",
+        "AirMini",
+        "DreamStation",
+        "Luna G3",
+        "Transcend Micro"
+      ],
+      "cableRequirementByMachine": {
+        "AirSense 11": "Plug your standard AirSense 11 AC power supply into the 300W pure sine wave AC outlet (<=20ms home UPS switchover; turn humidifier off to maximize camping nights).",
+        "AirSense 10": "Plug your AirSense 10 AC power brick into the 300W pure sine wave AC outlet (<=20ms UPS backup; 30 dB quiet fan).",
+        "AirMini": "Plug your AirMini 20W AC power supply into the pure sine wave AC outlet for multi-night off-grid or outage backup.",
+        "DreamStation": "Plug your DreamStation AC power supply into the 300W pure sine wave AC outlet (<=20ms UPS)."
+      },
+      "defaultCableNote": "Compact 7.9 lb LiFePO4 station (4,000+ cycles) with 300W pure sine wave AC (600W peak), <=20ms UPS switchover, 30 dB operation, and 100W USB-C PD.",
+      "amazonQuery": "ALLPOWERS VOLIX P300 256Wh LiFePO4 portable power station",
+      "partnerDirectUrl": "https://iallpowers.com/products/allpowers-volix-p300-portable-power-station",
+      "partnerLabel": "ALLPOWERS",
+      "partnerDomain": "iallpowers.com",
+      "partnerPromoNote": "In stock on ALLPOWERS US",
+      "sourceUrl": "https://iallpowers.com/products/allpowers-volix-p300-portable-power-station",
+      "compareUrl": "https://cpapcompare.com/cpap-battery-calculator"
     }
   ]
 }
