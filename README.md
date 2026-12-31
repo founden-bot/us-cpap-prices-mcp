@@ -14,7 +14,7 @@ All prices, pack sizes, visual mask/machine marking guides, CPAP watt-draw curve
 - **Pack-Normalized Repeat Supplies Calculator**: [https://cpapcompare.com/repeat-supplies](https://cpapcompare.com/repeat-supplies) - Exact total-quantity price comparison across 1-, 2-, 6-, 12-, and 50-packs.
 - **US CPAP Return Policies & Fit Guarantees**: [https://cpapcompare.com/return-policies](https://cpapcompare.com/return-policies)
 - **US CPAP Prescription Rules & $35 Online Renewals**: [https://cpapcompare.com/cpap-prescription](https://cpapcompare.com/cpap-prescription)
-- **Cash-Pay vs. DME Insurance Calculator**: [https://cpapcompare.com/cash-pay-vs-insurance](https://cpapcompare.com/cash-pay-vs-insurance)
+- **Jan 1 Deductible Reset: DME Supply Bill & Machine Rental vs. Cash-Pay Calculator**: [https://cpapcompare.com/cash-pay-vs-insurance](https://cpapcompare.com/cash-pay-vs-insurance) - Compare $200+ January DME resupply invoices (cushions, headgear, heated hoses, water tubs, filters) and 10-13 month machine rentals across 6 CPAP machines and 17 mask families against live US cash-pay prices and HSA/FSA tax savings.
 
 ## Remote MCP Server (Zero Auth, JSON-RPC 2.0)
 
@@ -30,7 +30,7 @@ Endpoint: `https://cpapcompare.com/api/mcp`
 }
 ```
 
-### Available MCP Tools (12)
+### Available MCP Tools (13)
 
 1. `compare_cpap_replacement_kit` - Compare a six-filter US AirSense 11 or 10 replacement kit against identical loose OEM parts (`39102`/`39100`/`39301` or `37298`/`37299`/`36851`), subtract spares already on hand, optimize mixed filter packs (`1`-pack + `2`-pack), and compute single-store delivered totals with free-shipping thresholds and ResMed eShop state exclusions.
 2. `identify_cpap_part` - Identify the exact US OEM CPAP replacement part number (MPN) from physical visual clues (hose position, face contact style, silicone vs. memory foam, ribbed ResMed vs. smooth DreamWear frame, molded size letter, or machine screen/dial). Returns explicit confidence (`high`, `needs_check`, or `uncertain`), physical verification checks, look-alike warnings, and live in-stock US offers.
@@ -43,12 +43,14 @@ Endpoint: `https://cpapcompare.com/api/mcp`
 9. `compare_cpap_basket` - Multi-item basket delivered totals with shipping counted once per shop.
 10. `lookup_hcpcs_code` - Official Medicare CMS HCPCS codes (E0601, A7030, A7034, A4604, etc.) and cash vs. DME rules.
 11. `check_cpap_rx` - FDA 21 CFR 868.5905 prescription vs. zero-RX OTC rules, $35 online renewals, and HSAT benchmarks.
-12. `compare_cpap_purchase_options` - Compare single-purchase vs. automatic refill pricing for the exact same CPAP supply part, size, and pack.
+12. `compare_dme_deductible_reset` - Compare a US CPAP owner's January 1 deductible-reset DME resupply invoice (masks, cushions, headgear, heated hoses, water chambers, filters) against live verified US cash-pay OEM prices for their exact CPAP machine and mask, returning OEM MPNs, HCPCS codes, FDA no-RX rules, dollar savings, and HSA/FSA net cost.
+13. `compare_cpap_purchase_options` - Compare single-purchase vs. automatic refill pricing for the exact same CPAP supply part, size, and pack.
 
 ## Open JSON & CSV Data Files
 
 | File | Live Endpoint | Description |
 |---|---|---|
+| `data/deductible-reset-benchmarks.json` | [`/deductible-reset.json`](https://cpapcompare.com/deductible-reset.json) | Live January 1 DME supply bill vs. US cash-pay benchmarks across 6 CPAP machines and 17 masks (supports `?machine=&mask=&bill=&tax=`) |
 | `data/part-identification.json` | [`/part-identification.json`](https://cpapcompare.com/part-identification.json) | Visual & physical CPAP part identification reference: molded size-letter locations across 17 mask families, REF sticker locations on 7 machines, color-coded pillow codes, and 6 look-alike traps |
 | `data/battery-specs.json` / `.csv` | [`/battery-specs.json`](https://cpapcompare.com/battery-specs.json) | Verified CPAP machine watt curves, official DC converter MPNs, 7 CPAP batteries, and FAA 100/160 Wh rules |
 | `data/shipping-cutoffs.json` / `.csv` | [`/shipping-cutoffs.json`](https://cpapcompare.com/shipping-cutoffs.json) | Verified US retailer expedited cutoffs, fees, Saturday delivery, and state/RX exclusions |
