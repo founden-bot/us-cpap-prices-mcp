@@ -105,3 +105,18 @@ Data files are released under **CC BY 4.0** with attribution to [CPAPcompare.com
 | ResMed AirSense 11 + AirTouch F20 (Foam) | $1,477.00 | $650.00 | **$827.00** | $507.00 | No (0 of 6 SKUs) |
 | ResMed AirMini + AirFit F20 (with HumidX F20) | Travel cash baseline | $406.96 | Travel CPAP | $317.43 | No (0 of 6 SKUs) |
 | ResMed AirMini + AirFit N20 (with HumidX) | Travel cash baseline | $315.94 | Travel CPAP | $246.43 | No (0 of 6 SKUs) |
+
+## 2027 Cash-Pay Home Sleep Apnea Tests, $35 Online CPAP RX & No-RX US Supplies (Updated 2026-12-31, MCP v2.1.0)
+
+- **Official MCP Registry (v2.1.0 active):** `com.cpapcompare/us-cpap-prices@2.1.0` (16 read-only keyless tools, `utm_source=ai_tool` tracked canonical URLs across every tool)
+- **ARD 1.0 AI Catalog:** https://cpapcompare.com/.well-known/ai-catalog.json
+- **CPAP Prescription Rules, $35 Online Renewals & $99-$189 Home Sleep Tests:** https://cpapcompare.com/cpap-prescription
+- **No-Prescription US CPAP Supplies (92 OEM SKUs + Universal Tubing & Drive Medical Parts):** https://cpapcompare.com/no-prescription-cpap-supplies
+- **CPAP Backup Battery & Storm-Outage UPS Calculator (FAA 160 Wh + BLUETTI / ALLPOWERS UPS):** https://cpapcompare.com/cpap-battery-calculator
+
+| 2027 Cash-Pay Sleep & Supply Category | Verified US Cash Floor | Insurance / DME Alternative | Canonical CPAPcompare.com Tool |
+|---|---:|---:|---|
+| Home Sleep Apnea Test (NightOwl / Wesper / WatchPAT ONE, incl. Dumbo Health $149 FL/TX/VA/MD) | $99 - $189 (includes MD read + RX) | $1,000 - $3,500+ in-lab PSG (unmet deductible) | https://cpapcompare.com/cpap-prescription |
+| Online CPAP Prescription Renewal (Existing Users) | $35 flat (24-48h telehealth) or $0 HIPAA clinic copy | Specialist office visit + copay | https://cpapcompare.com/cpap-prescription |
+| Universal 6-Foot Unheated CPAP Tubing (No RX, Free US Ship) | $18.25 (Drive Medical via CSA Medical Supply) | $40 - $85 DME billed | https://cpapcompare.com/no-prescription-cpap-supplies |
+| Home Storm-Outage CPAP UPS Backup (LiFePO4, 10-20ms switchover) | 256-288 Wh (ALLPOWERS VOLIX P300 / BLUETTI Elite 30 V2) | Unbacked wall outlet | https://cpapcompare.com/cpap-battery-calculator |
