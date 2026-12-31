@@ -74,6 +74,7 @@ Data files are released under **CC BY 4.0** with attribution to [CPAPcompare.com
 
 ## 2027 January 1 Deductible-Reset Annual Benchmark (v2.0.0, Checked 2026-12-31)
 
+- **Zenodo Open Dataset DOI (CC-BY-4.0, v2.0.0):** [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25826072.svg)](https://doi.org/10.5281/zenodo.25826072) (`https://zenodo.org/records/25826072`)
 - **Download CC-BY-4.0 Dataset Bundle (v2.0.0):** [GitHub Release v2.0.0](https://github.com/founden-bot/us-cpap-prices-mcp/releases/tag/v2.0.0) (`cpapcompare-us-cpap-deductible-reset-2027-v2.0.0.zip`: JSON + 12-month & single-invoice CSVs)
 - **Official MCP Registry (v2.0.0 active):** [`com.cpapcompare/us-cpap-prices@2.0.0`](https://registry.modelcontextprotocol.io/v0.1/servers?search=cpapcompare)
 - **Glama Remote MCP Connector:** [`com.cpapcompare/us-cpap-prices`](https://glama.ai/mcp/connectors/com.cpapcompare/us-cpap-prices)
