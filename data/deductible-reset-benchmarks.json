@@ -1,10 +1,14 @@
 {
-  "title": "CPAPcompare.com January 1 Deductible Reset: US DME Supply Bill vs. Cash-Pay Benchmark",
-  "checkedAt": "2026-12-31T05:35:39.911Z",
+  "title": "CPAPcompare.com January 1 Deductible Reset: Annual & Single-Invoice US DME vs. Cash-Pay Benchmark",
+  "checkedAt": "2026-12-31T06:01:10.452+00:00",
   "currency": "USD",
   "calculatorUrl": "https://cpapcompare.com/cash-pay-vs-insurance",
   "mcpEndpoint": "https://cpapcompare.com/api/mcp",
-  "mcpTool": "compare_dme_deductible_reset",
+  "mcpTools": [
+    "match_cpap_supplies_and_prices",
+    "calculate_annual_cpap_replacement_cost",
+    "compare_dme_deductible_reset"
+  ],
   "supportedMachines": [
     {
       "id": "airsense-11",
@@ -141,6 +145,1222 @@
       "manufacturer": "Fisher & Paykel"
     }
   ],
+  "annualBenchmarks": [
+    {
+      "label": "ResMed AirSense 11 + AirFit F20 (12-mo practical vs. DME)",
+      "machine": {
+        "id": "airsense-11",
+        "label": "ResMed AirSense 11 AutoSet",
+        "shortLabel": "AirSense 11",
+        "manufacturer": "ResMed",
+        "machineMpn": "39000",
+        "heatedTubeMpn": "39102",
+        "stdTubeMpn": "36810",
+        "waterChamberMpn": "39100",
+        "filterMpns": [
+          "39302",
+          "39306",
+          "39301"
+        ],
+        "note": "Uses AirSense 11 proprietary ClimateLineAir 11 (39102), HumidAir 11 tub (39100), and Air11 filters (39302 / 39306)."
+      },
+      "mask": {
+        "id": "airfit-f20",
+        "label": "ResMed AirFit F20 (Full Face Silicone)",
+        "shortLabel": "AirFit F20",
+        "manufacturer": "ResMed",
+        "style": "Full Face",
+        "airMiniCompatibility": "f20",
+        "cushionMpn": "63468",
+        "headgearMpn": "63471",
+        "completeMaskMpn": "63401",
+        "cushionHcpcs": "A7031",
+        "maskHcpcs": "A7030"
+      },
+      "cadence": "practical",
+      "remainingDeductibleUsd": 2500,
+      "coinsurancePct": 20,
+      "hsaTaxRate": 0.22,
+      "compatibilityWarning": null,
+      "lines": [
+        {
+          "slot": "cushion",
+          "slotLabel": "Replacement mask cushion / pillows",
+          "mpn": "63468",
+          "shortName": "AirFit F20 Cushion (Medium)",
+          "manufacturer": "ResMed",
+          "unitLabel": "cushion only",
+          "hcpcsCode": "A7031",
+          "cmsFrequency": "1 per 1 month",
+          "rxRequired": false,
+          "dmeCovered": true,
+          "annualQty": 4,
+          "medicareMaxQty": 12,
+          "practicalQty": 4,
+          "cashUnitUsd": 49.99,
+          "cashAnnualUsd": 199.96,
+          "dmeUnitAllowableUsd": 64,
+          "dmeAnnualBilledUsd": 768,
+          "lowestShopName": "1800CPAP",
+          "inStockShopCount": 7,
+          "activePayingMerchants": [
+            {
+              "sellerName": "MFI Medical",
+              "sellerSlug": "mfi-medical",
+              "itemPriceUsd": 63.99,
+              "deliveredUsd": 63.99,
+              "shippingNote": "Free US standard shipping"
+            }
+          ],
+          "amazonNoRxEligible": true,
+          "canonicalPartUrl": "https://cpapcompare.com/parts/63468"
+        },
+        {
+          "slot": "heated-tube",
+          "slotLabel": "Heated / proprietary CPAP tubing",
+          "mpn": "39102",
+          "shortName": "ClimateLineAir 11 Heated Tube",
+          "manufacturer": "ResMed",
+          "unitLabel": "heated tube",
+          "hcpcsCode": "A4604",
+          "cmsFrequency": "1 per 3 months",
+          "rxRequired": false,
+          "dmeCovered": true,
+          "annualQty": 1,
+          "medicareMaxQty": 4,
+          "practicalQty": 1,
+          "cashUnitUsd": 46,
+          "cashAnnualUsd": 46,
+          "dmeUnitAllowableUsd": 58,
+          "dmeAnnualBilledUsd": 232,
+          "lowestShopName": "1800CPAP",
+          "inStockShopCount": 6,
+          "activePayingMerchants": [],
+          "amazonNoRxEligible": true,
+          "canonicalPartUrl": "https://cpapcompare.com/parts/39102"
+        },
+        {
+          "slot": "water-chamber",
+          "slotLabel": "Humidifier water chamber",
+          "mpn": "39100",
+          "shortName": "HumidAir 11 Water Tub",
+          "manufacturer": "ResMed",
+          "unitLabel": "water tub",
+          "hcpcsCode": "A7046",
+          "cmsFrequency": "1 per 6 months",
+          "rxRequired": false,
+          "dmeCovered": true,
+          "annualQty": 2,
+          "medicareMaxQty": 2,
+          "practicalQty": 2,
+          "cashUnitUsd": 29,
+          "cashAnnualUsd": 58,
+          "dmeUnitAllowableUsd": 36,
+          "dmeAnnualBilledUsd": 72,
+          "lowestShopName": "1800CPAP",
+          "inStockShopCount": 8,
+          "activePayingMerchants": [
+            {
+              "sellerName": "MFI Medical",
+              "sellerSlug": "mfi-medical",
+              "itemPriceUsd": 44.99,
+              "deliveredUsd": 44.99,
+              "shippingNote": "Free US standard shipping"
+            }
+          ],
+          "amazonNoRxEligible": true,
+          "canonicalPartUrl": "https://cpapcompare.com/parts/39100"
+        },
+        {
+          "slot": "filters",
+          "slotLabel": "Replacement air intake filters",
+          "mpn": "39302",
+          "shortName": "AirSense 11 Filters (12-Pack)",
+          "manufacturer": "ResMed",
+          "unitLabel": "12-pack",
+          "hcpcsCode": "A7038",
+          "cmsFrequency": "2 per 1 month",
+          "rxRequired": false,
+          "dmeCovered": true,
+          "annualQty": 2,
+          "medicareMaxQty": 2,
+          "practicalQty": 2,
+          "cashUnitUsd": 28,
+          "cashAnnualUsd": 56,
+          "dmeUnitAllowableUsd": 72,
+          "dmeAnnualBilledUsd": 144,
+          "lowestShopName": "CPAPX",
+          "inStockShopCount": 3,
+          "activePayingMerchants": [
+            {
+              "sellerName": "MFI Medical",
+              "sellerSlug": "mfi-medical",
+              "itemPriceUsd": 40,
+              "deliveredUsd": 40,
+              "shippingNote": "Free US standard shipping"
+            }
+          ],
+          "amazonNoRxEligible": true,
+          "canonicalPartUrl": "https://cpapcompare.com/parts/39302"
+        },
+        {
+          "slot": "headgear",
+          "slotLabel": "Replacement headgear straps",
+          "mpn": "63471",
+          "shortName": "F20 Headgear (Standard)",
+          "manufacturer": "ResMed",
+          "unitLabel": "headgear",
+          "hcpcsCode": "A7035",
+          "cmsFrequency": "1 per 6 months",
+          "rxRequired": false,
+          "dmeCovered": true,
+          "annualQty": 1,
+          "medicareMaxQty": 2,
+          "practicalQty": 1,
+          "cashUnitUsd": 34,
+          "cashAnnualUsd": 34,
+          "dmeUnitAllowableUsd": 38,
+          "dmeAnnualBilledUsd": 76,
+          "lowestShopName": "Lofta",
+          "inStockShopCount": 4,
+          "activePayingMerchants": [
+            {
+              "sellerName": "MFI Medical",
+              "sellerSlug": "mfi-medical",
+              "itemPriceUsd": 41.99,
+              "deliveredUsd": 41.99,
+              "shippingNote": "Free US standard shipping"
+            }
+          ],
+          "amazonNoRxEligible": true,
+          "canonicalPartUrl": "https://cpapcompare.com/parts/63471"
+        },
+        {
+          "slot": "complete-mask",
+          "slotLabel": "Complete new mask box (RX)",
+          "mpn": "63401",
+          "shortName": "AirFit F20 Complete Mask (M)",
+          "manufacturer": "ResMed",
+          "unitLabel": "complete mask",
+          "hcpcsCode": "A7030",
+          "cmsFrequency": "1 per 3 months",
+          "rxRequired": true,
+          "dmeCovered": true,
+          "annualQty": 0,
+          "medicareMaxQty": 1,
+          "practicalQty": 0,
+          "cashUnitUsd": 124,
+          "cashAnnualUsd": 0,
+          "dmeUnitAllowableUsd": 185,
+          "dmeAnnualBilledUsd": 185,
+          "lowestShopName": "CPAPSupplies.com",
+          "inStockShopCount": 6,
+          "activePayingMerchants": [
+            {
+              "sellerName": "MFI Medical",
+              "sellerSlug": "mfi-medical",
+              "itemPriceUsd": 331.1,
+              "deliveredUsd": 331.1,
+              "shippingNote": "Free US standard shipping"
+            }
+          ],
+          "amazonNoRxEligible": false,
+          "canonicalPartUrl": "https://cpapcompare.com/parts/63401"
+        }
+      ],
+      "annualCashSubtotalUsd": 393.96,
+      "annualCashNetAfterHsaUsd": 307.29,
+      "annualHsaTaxSavingsUsd": 86.67,
+      "annualDmeBilledUsd": 1477,
+      "annualDmeOutOfPocketUsd": 1477,
+      "annualDmeNetAfterHsaUsd": 1152.06,
+      "annualCashSavingsVsDmeUsd": 1083.04,
+      "annualCashSavingsAfterHsaUsd": 844.77,
+      "allSelectedNoRx": true,
+      "payingMerchantSkuCount": 6,
+      "canonicalCalculatorUrl": "https://cpapcompare.com/cash-pay-vs-insurance?mode=annual&machine=airsense-11&mask=airfit-f20&cadence=practical&deductible=2500",
+      "canonicalScheduleUrl": "https://cpapcompare.com/replacement-schedule",
+      "trackedHubUrls": {
+        "annualCalculator": "https://cpapcompare.com/cash-pay-vs-insurance?mode=annual&machine=airsense-11&mask=airfit-f20&cadence=practical&deductible=2500",
+        "replacementSchedule": "https://cpapcompare.com/replacement-schedule",
+        "machinesHub": "https://cpapcompare.com/machines",
+        "masksHub": "https://cpapcompare.com/masks",
+        "noRxSupplies": "https://cpapcompare.com/no-prescription-cpap-supplies",
+        "hcpcsCodes": "https://cpapcompare.com/hcpcs-codes",
+        "hsaFsaGuide": "https://cpapcompare.com/hsa-fsa-cpap",
+        "kitVsParts": "https://cpapcompare.com/kit-vs-parts",
+        "repeatSupplies": "https://cpapcompare.com/repeat-supplies",
+        "returnPolicies": "https://cpapcompare.com/return-policies"
+      }
+    },
+    {
+      "label": "ResMed AirSense 11 + AirFit N30i (12-mo practical vs. DME)",
+      "machine": {
+        "id": "airsense-11",
+        "label": "ResMed AirSense 11 AutoSet",
+        "shortLabel": "AirSense 11",
+        "manufacturer": "ResMed",
+        "machineMpn": "39000",
+        "heatedTubeMpn": "39102",
+        "stdTubeMpn": "36810",
+        "waterChamberMpn": "39100",
+        "filterMpns": [
+          "39302",
+          "39306",
+          "39301"
+        ],
+        "note": "Uses AirSense 11 proprietary ClimateLineAir 11 (39102), HumidAir 11 tub (39100), and Air11 filters (39302 / 39306)."
+      },
+      "mask": {
+        "id": "airfit-n30i",
+        "label": "ResMed AirFit N30i (Top-of-Head Nasal)",
+        "shortLabel": "AirFit N30i",
+        "manufacturer": "ResMed",
+        "style": "Nasal",
+        "airMiniCompatibility": "adapter-only",
+        "cushionMpn": "63811",
+        "headgearMpn": null,
+        "completeMaskMpn": "63800",
+        "cushionHcpcs": "A7032",
+        "maskHcpcs": "A7034"
+      },
+      "cadence": "practical",
+      "remainingDeductibleUsd": 2500,
+      "coinsurancePct": 20,
+      "hsaTaxRate": 0.22,
+      "compatibilityWarning": null,
+      "lines": [
+        {
+          "slot": "cushion",
+          "slotLabel": "Replacement mask cushion / pillows",
+          "mpn": "63811",
+          "shortName": "AirFit N30i Cushion (Medium)",
+          "manufacturer": "ResMed",
+          "unitLabel": "cushion",
+          "hcpcsCode": "A7032",
+          "cmsFrequency": "2 per 1 month",
+          "rxRequired": false,
+          "dmeCovered": true,
+          "annualQty": 4,
+          "medicareMaxQty": 12,
+          "practicalQty": 4,
+          "cashUnitUsd": 34,
+          "cashAnnualUsd": 136,
+          "dmeUnitAllowableUsd": 38,
+          "dmeAnnualBilledUsd": 456,
+          "lowestShopName": "CPAPX",
+          "inStockShopCount": 4,
+          "activePayingMerchants": [
+            {
+              "sellerName": "MFI Medical",
+              "sellerSlug": "mfi-medical",
+              "itemPriceUsd": 58.16,
+              "deliveredUsd": 58.16,
+              "shippingNote": "Free US standard shipping"
+            }
+          ],
+          "amazonNoRxEligible": true,
+          "canonicalPartUrl": "https://cpapcompare.com/parts/63811"
+        },
+        {
+          "slot": "heated-tube",
+          "slotLabel": "Heated / proprietary CPAP tubing",
+          "mpn": "39102",
+          "shortName": "ClimateLineAir 11 Heated Tube",
+          "manufacturer": "ResMed",
+          "unitLabel": "heated tube",
+          "hcpcsCode": "A4604",
+          "cmsFrequency": "1 per 3 months",
+          "rxRequired": false,
+          "dmeCovered": true,
+          "annualQty": 1,
+          "medicareMaxQty": 4,
+          "practicalQty": 1,
+          "cashUnitUsd": 46,
+          "cashAnnualUsd": 46,
+          "dmeUnitAllowableUsd": 58,
+          "dmeAnnualBilledUsd": 232,
+          "lowestShopName": "1800CPAP",
+          "inStockShopCount": 6,
+          "activePayingMerchants": [],
+          "amazonNoRxEligible": true,
+          "canonicalPartUrl": "https://cpapcompare.com/parts/39102"
+        },
+        {
+          "slot": "water-chamber",
+          "slotLabel": "Humidifier water chamber",
+          "mpn": "39100",
+          "shortName": "HumidAir 11 Water Tub",
+          "manufacturer": "ResMed",
+          "unitLabel": "water tub",
+          "hcpcsCode": "A7046",
+          "cmsFrequency": "1 per 6 months",
+          "rxRequired": false,
+          "dmeCovered": true,
+          "annualQty": 2,
+          "medicareMaxQty": 2,
+          "practicalQty": 2,
+          "cashUnitUsd": 29,
+          "cashAnnualUsd": 58,
+          "dmeUnitAllowableUsd": 36,
+          "dmeAnnualBilledUsd": 72,
+          "lowestShopName": "1800CPAP",
+          "inStockShopCount": 8,
+          "activePayingMerchants": [
+            {
+              "sellerName": "MFI Medical",
+              "sellerSlug": "mfi-medical",
+              "itemPriceUsd": 44.99,
+              "deliveredUsd": 44.99,
+              "shippingNote": "Free US standard shipping"
+            }
+          ],
+          "amazonNoRxEligible": true,
+          "canonicalPartUrl": "https://cpapcompare.com/parts/39100"
+        },
+        {
+          "slot": "filters",
+          "slotLabel": "Replacement air intake filters",
+          "mpn": "39302",
+          "shortName": "AirSense 11 Filters (12-Pack)",
+          "manufacturer": "ResMed",
+          "unitLabel": "12-pack",
+          "hcpcsCode": "A7038",
+          "cmsFrequency": "2 per 1 month",
+          "rxRequired": false,
+          "dmeCovered": true,
+          "annualQty": 2,
+          "medicareMaxQty": 2,
+          "practicalQty": 2,
+          "cashUnitUsd": 28,
+          "cashAnnualUsd": 56,
+          "dmeUnitAllowableUsd": 72,
+          "dmeAnnualBilledUsd": 144,
+          "lowestShopName": "CPAPX",
+          "inStockShopCount": 3,
+          "activePayingMerchants": [
+            {
+              "sellerName": "MFI Medical",
+              "sellerSlug": "mfi-medical",
+              "itemPriceUsd": 40,
+              "deliveredUsd": 40,
+              "shippingNote": "Free US standard shipping"
+            }
+          ],
+          "amazonNoRxEligible": true,
+          "canonicalPartUrl": "https://cpapcompare.com/parts/39302"
+        },
+        {
+          "slot": "complete-mask",
+          "slotLabel": "Complete new mask box (RX)",
+          "mpn": "63800",
+          "shortName": "AirFit N30i Starter Pack",
+          "manufacturer": "ResMed",
+          "unitLabel": "complete mask starter pack",
+          "hcpcsCode": "A7034",
+          "cmsFrequency": "1 per 3 months",
+          "rxRequired": true,
+          "dmeCovered": true,
+          "annualQty": 0,
+          "medicareMaxQty": 1,
+          "practicalQty": 0,
+          "cashUnitUsd": 84,
+          "cashAnnualUsd": 0,
+          "dmeUnitAllowableUsd": 125,
+          "dmeAnnualBilledUsd": 125,
+          "lowestShopName": "CPAPSupplies.com",
+          "inStockShopCount": 5,
+          "activePayingMerchants": [
+            {
+              "sellerName": "MFI Medical",
+              "sellerSlug": "mfi-medical",
+              "itemPriceUsd": 115,
+              "deliveredUsd": 115,
+              "shippingNote": "Free US standard shipping"
+            }
+          ],
+          "amazonNoRxEligible": false,
+          "canonicalPartUrl": "https://cpapcompare.com/parts/63800"
+        }
+      ],
+      "annualCashSubtotalUsd": 296,
+      "annualCashNetAfterHsaUsd": 230.88,
+      "annualHsaTaxSavingsUsd": 65.12,
+      "annualDmeBilledUsd": 1029,
+      "annualDmeOutOfPocketUsd": 1029,
+      "annualDmeNetAfterHsaUsd": 802.62,
+      "annualCashSavingsVsDmeUsd": 733,
+      "annualCashSavingsAfterHsaUsd": 571.74,
+      "allSelectedNoRx": true,
+      "payingMerchantSkuCount": 5,
+      "canonicalCalculatorUrl": "https://cpapcompare.com/cash-pay-vs-insurance?mode=annual&machine=airsense-11&mask=airfit-n30i&cadence=practical&deductible=2500",
+      "canonicalScheduleUrl": "https://cpapcompare.com/replacement-schedule",
+      "trackedHubUrls": {
+        "annualCalculator": "https://cpapcompare.com/cash-pay-vs-insurance?mode=annual&machine=airsense-11&mask=airfit-n30i&cadence=practical&deductible=2500",
+        "replacementSchedule": "https://cpapcompare.com/replacement-schedule",
+        "machinesHub": "https://cpapcompare.com/machines",
+        "masksHub": "https://cpapcompare.com/masks",
+        "noRxSupplies": "https://cpapcompare.com/no-prescription-cpap-supplies",
+        "hcpcsCodes": "https://cpapcompare.com/hcpcs-codes",
+        "hsaFsaGuide": "https://cpapcompare.com/hsa-fsa-cpap",
+        "kitVsParts": "https://cpapcompare.com/kit-vs-parts",
+        "repeatSupplies": "https://cpapcompare.com/repeat-supplies",
+        "returnPolicies": "https://cpapcompare.com/return-policies"
+      }
+    },
+    {
+      "label": "ResMed AirSense 11 + AirTouch F20 Foam (12-mo practical vs. DME)",
+      "machine": {
+        "id": "airsense-11",
+        "label": "ResMed AirSense 11 AutoSet",
+        "shortLabel": "AirSense 11",
+        "manufacturer": "ResMed",
+        "machineMpn": "39000",
+        "heatedTubeMpn": "39102",
+        "stdTubeMpn": "36810",
+        "waterChamberMpn": "39100",
+        "filterMpns": [
+          "39302",
+          "39306",
+          "39301"
+        ],
+        "note": "Uses AirSense 11 proprietary ClimateLineAir 11 (39102), HumidAir 11 tub (39100), and Air11 filters (39302 / 39306)."
+      },
+      "mask": {
+        "id": "airtouch-f20",
+        "label": "ResMed AirTouch F20 (Memory Foam Full Face)",
+        "shortLabel": "AirTouch F20",
+        "manufacturer": "ResMed",
+        "style": "Full Face",
+        "isFoam": true,
+        "airMiniCompatibility": "f20",
+        "cushionMpn": "63029",
+        "headgearMpn": "63471",
+        "completeMaskMpn": "63000",
+        "cushionHcpcs": "A7031",
+        "maskHcpcs": "A7030"
+      },
+      "cadence": "practical",
+      "remainingDeductibleUsd": 2500,
+      "coinsurancePct": 20,
+      "hsaTaxRate": 0.22,
+      "compatibilityWarning": null,
+      "lines": [
+        {
+          "slot": "cushion",
+          "slotLabel": "Replacement mask cushion / pillows",
+          "mpn": "63029",
+          "shortName": "AirTouch F20 Foam Cushion (M)",
+          "manufacturer": "ResMed",
+          "unitLabel": "foam cushion only",
+          "hcpcsCode": "A7031",
+          "cmsFrequency": "1 per 1 month",
+          "rxRequired": false,
+          "dmeCovered": true,
+          "annualQty": 8,
+          "medicareMaxQty": 12,
+          "practicalQty": 8,
+          "cashUnitUsd": 57,
+          "cashAnnualUsd": 456,
+          "dmeUnitAllowableUsd": 64,
+          "dmeAnnualBilledUsd": 768,
+          "lowestShopName": "1800CPAP",
+          "inStockShopCount": 8,
+          "activePayingMerchants": [
+            {
+              "sellerName": "MFI Medical",
+              "sellerSlug": "mfi-medical",
+              "itemPriceUsd": 68.99,
+              "deliveredUsd": 68.99,
+              "shippingNote": "Free US standard shipping"
+            }
+          ],
+          "amazonNoRxEligible": true,
+          "canonicalPartUrl": "https://cpapcompare.com/parts/63029"
+        },
+        {
+          "slot": "heated-tube",
+          "slotLabel": "Heated / proprietary CPAP tubing",
+          "mpn": "39102",
+          "shortName": "ClimateLineAir 11 Heated Tube",
+          "manufacturer": "ResMed",
+          "unitLabel": "heated tube",
+          "hcpcsCode": "A4604",
+          "cmsFrequency": "1 per 3 months",
+          "rxRequired": false,
+          "dmeCovered": true,
+          "annualQty": 1,
+          "medicareMaxQty": 4,
+          "practicalQty": 1,
+          "cashUnitUsd": 46,
+          "cashAnnualUsd": 46,
+          "dmeUnitAllowableUsd": 58,
+          "dmeAnnualBilledUsd": 232,
+          "lowestShopName": "1800CPAP",
+          "inStockShopCount": 6,
+          "activePayingMerchants": [],
+          "amazonNoRxEligible": true,
+          "canonicalPartUrl": "https://cpapcompare.com/parts/39102"
+        },
+        {
+          "slot": "water-chamber",
+          "slotLabel": "Humidifier water chamber",
+          "mpn": "39100",
+          "shortName": "HumidAir 11 Water Tub",
+          "manufacturer": "ResMed",
+          "unitLabel": "water tub",
+          "hcpcsCode": "A7046",
+          "cmsFrequency": "1 per 6 months",
+          "rxRequired": false,
+          "dmeCovered": true,
+          "annualQty": 2,
+          "medicareMaxQty": 2,
+          "practicalQty": 2,
+          "cashUnitUsd": 29,
+          "cashAnnualUsd": 58,
+          "dmeUnitAllowableUsd": 36,
+          "dmeAnnualBilledUsd": 72,
+          "lowestShopName": "1800CPAP",
+          "inStockShopCount": 8,
+          "activePayingMerchants": [
+            {
+              "sellerName": "MFI Medical",
+              "sellerSlug": "mfi-medical",
+              "itemPriceUsd": 44.99,
+              "deliveredUsd": 44.99,
+              "shippingNote": "Free US standard shipping"
+            }
+          ],
+          "amazonNoRxEligible": true,
+          "canonicalPartUrl": "https://cpapcompare.com/parts/39100"
+        },
+        {
+          "slot": "filters",
+          "slotLabel": "Replacement air intake filters",
+          "mpn": "39302",
+          "shortName": "AirSense 11 Filters (12-Pack)",
+          "manufacturer": "ResMed",
+          "unitLabel": "12-pack",
+          "hcpcsCode": "A7038",
+          "cmsFrequency": "2 per 1 month",
+          "rxRequired": false,
+          "dmeCovered": true,
+          "annualQty": 2,
+          "medicareMaxQty": 2,
+          "practicalQty": 2,
+          "cashUnitUsd": 28,
+          "cashAnnualUsd": 56,
+          "dmeUnitAllowableUsd": 72,
+          "dmeAnnualBilledUsd": 144,
+          "lowestShopName": "CPAPX",
+          "inStockShopCount": 3,
+          "activePayingMerchants": [
+            {
+              "sellerName": "MFI Medical",
+              "sellerSlug": "mfi-medical",
+              "itemPriceUsd": 40,
+              "deliveredUsd": 40,
+              "shippingNote": "Free US standard shipping"
+            }
+          ],
+          "amazonNoRxEligible": true,
+          "canonicalPartUrl": "https://cpapcompare.com/parts/39302"
+        },
+        {
+          "slot": "headgear",
+          "slotLabel": "Replacement headgear straps",
+          "mpn": "63471",
+          "shortName": "F20 Headgear (Standard)",
+          "manufacturer": "ResMed",
+          "unitLabel": "headgear",
+          "hcpcsCode": "A7035",
+          "cmsFrequency": "1 per 6 months",
+          "rxRequired": false,
+          "dmeCovered": true,
+          "annualQty": 1,
+          "medicareMaxQty": 2,
+          "practicalQty": 1,
+          "cashUnitUsd": 34,
+          "cashAnnualUsd": 34,
+          "dmeUnitAllowableUsd": 38,
+          "dmeAnnualBilledUsd": 76,
+          "lowestShopName": "Lofta",
+          "inStockShopCount": 4,
+          "activePayingMerchants": [
+            {
+              "sellerName": "MFI Medical",
+              "sellerSlug": "mfi-medical",
+              "itemPriceUsd": 41.99,
+              "deliveredUsd": 41.99,
+              "shippingNote": "Free US standard shipping"
+            }
+          ],
+          "amazonNoRxEligible": true,
+          "canonicalPartUrl": "https://cpapcompare.com/parts/63471"
+        },
+        {
+          "slot": "complete-mask",
+          "slotLabel": "Complete new mask box (RX)",
+          "mpn": "63000",
+          "shortName": "AirTouch F20 Complete Mask (S)",
+          "manufacturer": "ResMed",
+          "unitLabel": "complete mask",
+          "hcpcsCode": "A7030",
+          "cmsFrequency": "1 per 3 months",
+          "rxRequired": true,
+          "dmeCovered": true,
+          "annualQty": 0,
+          "medicareMaxQty": 1,
+          "practicalQty": 0,
+          "cashUnitUsd": 159,
+          "cashAnnualUsd": 0,
+          "dmeUnitAllowableUsd": 185,
+          "dmeAnnualBilledUsd": 185,
+          "lowestShopName": "CPAPX",
+          "inStockShopCount": 4,
+          "activePayingMerchants": [
+            {
+              "sellerName": "MFI Medical",
+              "sellerSlug": "mfi-medical",
+              "itemPriceUsd": 209.99,
+              "deliveredUsd": 209.99,
+              "shippingNote": "Free US standard shipping"
+            }
+          ],
+          "amazonNoRxEligible": false,
+          "canonicalPartUrl": "https://cpapcompare.com/parts/63000"
+        }
+      ],
+      "annualCashSubtotalUsd": 650,
+      "annualCashNetAfterHsaUsd": 507,
+      "annualHsaTaxSavingsUsd": 143,
+      "annualDmeBilledUsd": 1477,
+      "annualDmeOutOfPocketUsd": 1477,
+      "annualDmeNetAfterHsaUsd": 1152.06,
+      "annualCashSavingsVsDmeUsd": 827,
+      "annualCashSavingsAfterHsaUsd": 645.06,
+      "allSelectedNoRx": true,
+      "payingMerchantSkuCount": 6,
+      "canonicalCalculatorUrl": "https://cpapcompare.com/cash-pay-vs-insurance?mode=annual&machine=airsense-11&mask=airtouch-f20&cadence=practical&deductible=2500",
+      "canonicalScheduleUrl": "https://cpapcompare.com/replacement-schedule",
+      "trackedHubUrls": {
+        "annualCalculator": "https://cpapcompare.com/cash-pay-vs-insurance?mode=annual&machine=airsense-11&mask=airtouch-f20&cadence=practical&deductible=2500",
+        "replacementSchedule": "https://cpapcompare.com/replacement-schedule",
+        "machinesHub": "https://cpapcompare.com/machines",
+        "masksHub": "https://cpapcompare.com/masks",
+        "noRxSupplies": "https://cpapcompare.com/no-prescription-cpap-supplies",
+        "hcpcsCodes": "https://cpapcompare.com/hcpcs-codes",
+        "hsaFsaGuide": "https://cpapcompare.com/hsa-fsa-cpap",
+        "kitVsParts": "https://cpapcompare.com/kit-vs-parts",
+        "repeatSupplies": "https://cpapcompare.com/repeat-supplies",
+        "returnPolicies": "https://cpapcompare.com/return-policies"
+      }
+    },
+    {
+      "label": "ResMed AirMini + AirFit F20 with HumidX F20 (12-mo cash-pay)",
+      "machine": {
+        "id": "airmini",
+        "label": "ResMed AirMini Travel CPAP",
+        "shortLabel": "AirMini Travel",
+        "manufacturer": "ResMed",
+        "machineMpn": "38113",
+        "heatedTubeMpn": null,
+        "stdTubeMpn": "38822",
+        "waterChamberMpn": null,
+        "filterMpns": [
+          "38816",
+          "38815"
+        ],
+        "humidxF20Mpns": [
+          "38013",
+          "38012"
+        ],
+        "humidxStdMpns": [
+          "38810",
+          "38813",
+          "38809"
+        ],
+        "isTravelMachine": true,
+        "note": "Waterless travel CPAP using proprietary AirMini tubing (38822), AirMini filters (38816 12-pack / 38815 2-pack), and mask-specific HumidX cartridges (HumidX F20 38013/38012 for F20 masks; standard HumidX 38810/38813 for N20/P10/N30)."
+      },
+      "mask": {
+        "id": "airfit-f20",
+        "label": "ResMed AirFit F20 (Full Face Silicone)",
+        "shortLabel": "AirFit F20",
+        "manufacturer": "ResMed",
+        "style": "Full Face",
+        "airMiniCompatibility": "f20",
+        "cushionMpn": "63468",
+        "headgearMpn": "63471",
+        "completeMaskMpn": "63401",
+        "cushionHcpcs": "A7031",
+        "maskHcpcs": "A7030"
+      },
+      "cadence": "practical",
+      "remainingDeductibleUsd": 2500,
+      "coinsurancePct": 20,
+      "hsaTaxRate": 0.22,
+      "compatibilityWarning": "AirMini + F20 compatibility check: AirFit F20 and AirTouch F20 require HumidX F20 discs (38013 / 38012) and the F20 AirMini connector (38011 / 38843). Standard HumidX discs (38810 / 38809) do NOT fit F20 masks.",
+      "lines": [
+        {
+          "slot": "cushion",
+          "slotLabel": "Replacement mask cushion / pillows",
+          "mpn": "63468",
+          "shortName": "AirFit F20 Cushion (Medium)",
+          "manufacturer": "ResMed",
+          "unitLabel": "cushion only",
+          "hcpcsCode": "A7031",
+          "cmsFrequency": "1 per 1 month",
+          "rxRequired": false,
+          "dmeCovered": false,
+          "annualQty": 4,
+          "medicareMaxQty": 12,
+          "practicalQty": 4,
+          "cashUnitUsd": 49.99,
+          "cashAnnualUsd": 199.96,
+          "dmeUnitAllowableUsd": 0,
+          "dmeAnnualBilledUsd": 0,
+          "lowestShopName": "1800CPAP",
+          "inStockShopCount": 7,
+          "activePayingMerchants": [
+            {
+              "sellerName": "MFI Medical",
+              "sellerSlug": "mfi-medical",
+              "itemPriceUsd": 63.99,
+              "deliveredUsd": 63.99,
+              "shippingNote": "Free US standard shipping"
+            }
+          ],
+          "amazonNoRxEligible": true,
+          "canonicalPartUrl": "https://cpapcompare.com/parts/63468"
+        },
+        {
+          "slot": "heated-tube",
+          "slotLabel": "Heated / proprietary CPAP tubing",
+          "mpn": "38822",
+          "shortName": "AirMini Tubing Only",
+          "manufacturer": "ResMed",
+          "unitLabel": "tube",
+          "hcpcsCode": "A7037",
+          "cmsFrequency": "1 per 3 months",
+          "rxRequired": false,
+          "dmeCovered": false,
+          "annualQty": 1,
+          "medicareMaxQty": 4,
+          "practicalQty": 1,
+          "cashUnitUsd": 37,
+          "cashAnnualUsd": 37,
+          "dmeUnitAllowableUsd": 0,
+          "dmeAnnualBilledUsd": 0,
+          "lowestShopName": "CPAPSupplies.com",
+          "inStockShopCount": 4,
+          "activePayingMerchants": [],
+          "amazonNoRxEligible": true,
+          "canonicalPartUrl": "https://cpapcompare.com/parts/38822"
+        },
+        {
+          "slot": "humidx",
+          "slotLabel": "AirMini HumidX waterless discs",
+          "mpn": "38013",
+          "shortName": "HumidX F20 (6-Pack)",
+          "manufacturer": "ResMed",
+          "unitLabel": "6-pack",
+          "hcpcsCode": null,
+          "cmsFrequency": "Not typically DME-covered (replace 30d after opening)",
+          "rxRequired": false,
+          "dmeCovered": false,
+          "annualQty": 1,
+          "medicareMaxQty": 2,
+          "practicalQty": 1,
+          "cashUnitUsd": 62.02,
+          "cashAnnualUsd": 62.02,
+          "dmeUnitAllowableUsd": 0,
+          "dmeAnnualBilledUsd": 0,
+          "lowestShopName": "MFI Medical",
+          "inStockShopCount": 7,
+          "activePayingMerchants": [
+            {
+              "sellerName": "MFI Medical",
+              "sellerSlug": "mfi-medical",
+              "itemPriceUsd": 62.02,
+              "deliveredUsd": 62.02,
+              "shippingNote": "Free US standard shipping"
+            }
+          ],
+          "amazonNoRxEligible": true,
+          "canonicalPartUrl": "https://cpapcompare.com/parts/38013"
+        },
+        {
+          "slot": "filters",
+          "slotLabel": "Replacement air intake filters",
+          "mpn": "38816",
+          "shortName": "AirMini Filters (12-Pack)",
+          "manufacturer": "ResMed",
+          "unitLabel": "12-pack",
+          "hcpcsCode": "A7038",
+          "cmsFrequency": "2 per 1 month",
+          "rxRequired": false,
+          "dmeCovered": false,
+          "annualQty": 2,
+          "medicareMaxQty": 2,
+          "practicalQty": 2,
+          "cashUnitUsd": 36.99,
+          "cashAnnualUsd": 73.98,
+          "dmeUnitAllowableUsd": 0,
+          "dmeAnnualBilledUsd": 0,
+          "lowestShopName": "1800CPAP",
+          "inStockShopCount": 4,
+          "activePayingMerchants": [
+            {
+              "sellerName": "MFI Medical",
+              "sellerSlug": "mfi-medical",
+              "itemPriceUsd": 16.4,
+              "deliveredUsd": 16.4,
+              "shippingNote": "Free US standard shipping"
+            }
+          ],
+          "amazonNoRxEligible": true,
+          "canonicalPartUrl": "https://cpapcompare.com/parts/38816"
+        },
+        {
+          "slot": "headgear",
+          "slotLabel": "Replacement headgear straps",
+          "mpn": "63471",
+          "shortName": "F20 Headgear (Standard)",
+          "manufacturer": "ResMed",
+          "unitLabel": "headgear",
+          "hcpcsCode": "A7035",
+          "cmsFrequency": "1 per 6 months",
+          "rxRequired": false,
+          "dmeCovered": false,
+          "annualQty": 1,
+          "medicareMaxQty": 2,
+          "practicalQty": 1,
+          "cashUnitUsd": 34,
+          "cashAnnualUsd": 34,
+          "dmeUnitAllowableUsd": 0,
+          "dmeAnnualBilledUsd": 0,
+          "lowestShopName": "Lofta",
+          "inStockShopCount": 4,
+          "activePayingMerchants": [
+            {
+              "sellerName": "MFI Medical",
+              "sellerSlug": "mfi-medical",
+              "itemPriceUsd": 41.99,
+              "deliveredUsd": 41.99,
+              "shippingNote": "Free US standard shipping"
+            }
+          ],
+          "amazonNoRxEligible": true,
+          "canonicalPartUrl": "https://cpapcompare.com/parts/63471"
+        },
+        {
+          "slot": "complete-mask",
+          "slotLabel": "Complete new mask box (RX)",
+          "mpn": "63401",
+          "shortName": "AirFit F20 Complete Mask (M)",
+          "manufacturer": "ResMed",
+          "unitLabel": "complete mask",
+          "hcpcsCode": "A7030",
+          "cmsFrequency": "1 per 3 months",
+          "rxRequired": true,
+          "dmeCovered": false,
+          "annualQty": 0,
+          "medicareMaxQty": 1,
+          "practicalQty": 0,
+          "cashUnitUsd": 124,
+          "cashAnnualUsd": 0,
+          "dmeUnitAllowableUsd": 0,
+          "dmeAnnualBilledUsd": 0,
+          "lowestShopName": "CPAPSupplies.com",
+          "inStockShopCount": 6,
+          "activePayingMerchants": [
+            {
+              "sellerName": "MFI Medical",
+              "sellerSlug": "mfi-medical",
+              "itemPriceUsd": 331.1,
+              "deliveredUsd": 331.1,
+              "shippingNote": "Free US standard shipping"
+            }
+          ],
+          "amazonNoRxEligible": false,
+          "canonicalPartUrl": "https://cpapcompare.com/parts/63401"
+        }
+      ],
+      "annualCashSubtotalUsd": 406.96,
+      "annualCashNetAfterHsaUsd": 317.43,
+      "annualHsaTaxSavingsUsd": 89.53,
+      "annualDmeBilledUsd": 0,
+      "annualDmeOutOfPocketUsd": 406.96,
+      "annualDmeNetAfterHsaUsd": 317.43,
+      "annualCashSavingsVsDmeUsd": 0,
+      "annualCashSavingsAfterHsaUsd": 0,
+      "allSelectedNoRx": true,
+      "payingMerchantSkuCount": 6,
+      "canonicalCalculatorUrl": "https://cpapcompare.com/cash-pay-vs-insurance?mode=annual&machine=airmini&mask=airfit-f20&cadence=practical&deductible=2500",
+      "canonicalScheduleUrl": "https://cpapcompare.com/replacement-schedule",
+      "trackedHubUrls": {
+        "annualCalculator": "https://cpapcompare.com/cash-pay-vs-insurance?mode=annual&machine=airmini&mask=airfit-f20&cadence=practical&deductible=2500",
+        "replacementSchedule": "https://cpapcompare.com/replacement-schedule",
+        "machinesHub": "https://cpapcompare.com/machines",
+        "masksHub": "https://cpapcompare.com/masks",
+        "noRxSupplies": "https://cpapcompare.com/no-prescription-cpap-supplies",
+        "hcpcsCodes": "https://cpapcompare.com/hcpcs-codes",
+        "hsaFsaGuide": "https://cpapcompare.com/hsa-fsa-cpap",
+        "kitVsParts": "https://cpapcompare.com/kit-vs-parts",
+        "repeatSupplies": "https://cpapcompare.com/repeat-supplies",
+        "returnPolicies": "https://cpapcompare.com/return-policies"
+      }
+    },
+    {
+      "label": "ResMed AirMini + AirFit N20 with HumidX (12-mo cash-pay)",
+      "machine": {
+        "id": "airmini",
+        "label": "ResMed AirMini Travel CPAP",
+        "shortLabel": "AirMini Travel",
+        "manufacturer": "ResMed",
+        "machineMpn": "38113",
+        "heatedTubeMpn": null,
+        "stdTubeMpn": "38822",
+        "waterChamberMpn": null,
+        "filterMpns": [
+          "38816",
+          "38815"
+        ],
+        "humidxF20Mpns": [
+          "38013",
+          "38012"
+        ],
+        "humidxStdMpns": [
+          "38810",
+          "38813",
+          "38809"
+        ],
+        "isTravelMachine": true,
+        "note": "Waterless travel CPAP using proprietary AirMini tubing (38822), AirMini filters (38816 12-pack / 38815 2-pack), and mask-specific HumidX cartridges (HumidX F20 38013/38012 for F20 masks; standard HumidX 38810/38813 for N20/P10/N30)."
+      },
+      "mask": {
+        "id": "airfit-n20",
+        "label": "ResMed AirFit N20 (Nasal)",
+        "shortLabel": "AirFit N20",
+        "manufacturer": "ResMed",
+        "style": "Nasal",
+        "airMiniCompatibility": "standard",
+        "cushionMpn": "63551",
+        "headgearMpn": "63561",
+        "completeMaskMpn": "63501",
+        "cushionHcpcs": "A7032",
+        "maskHcpcs": "A7034"
+      },
+      "cadence": "practical",
+      "remainingDeductibleUsd": 2500,
+      "coinsurancePct": 20,
+      "hsaTaxRate": 0.22,
+      "compatibilityWarning": "AirMini + nasal/pillow compatibility check: AirFit N20 and P10 use standard HumidX / HumidX Plus discs (38810 / 38813 / 38809) with their AirMini setup pack. HumidX F20 discs do NOT fit N20 or P10 masks.",
+      "lines": [
+        {
+          "slot": "cushion",
+          "slotLabel": "Replacement mask cushion / pillows",
+          "mpn": "63551",
+          "shortName": "AirFit N20 Cushion (Medium)",
+          "manufacturer": "ResMed",
+          "unitLabel": "cushion only",
+          "hcpcsCode": "A7032",
+          "cmsFrequency": "2 per 1 month",
+          "rxRequired": false,
+          "dmeCovered": false,
+          "annualQty": 4,
+          "medicareMaxQty": 12,
+          "practicalQty": 4,
+          "cashUnitUsd": 27.99,
+          "cashAnnualUsd": 111.96,
+          "dmeUnitAllowableUsd": 0,
+          "dmeAnnualBilledUsd": 0,
+          "lowestShopName": "1800CPAP",
+          "inStockShopCount": 7,
+          "activePayingMerchants": [
+            {
+              "sellerName": "MFI Medical",
+              "sellerSlug": "mfi-medical",
+              "itemPriceUsd": 79.95,
+              "deliveredUsd": 79.95,
+              "shippingNote": "Free US standard shipping"
+            }
+          ],
+          "amazonNoRxEligible": true,
+          "canonicalPartUrl": "https://cpapcompare.com/parts/63551"
+        },
+        {
+          "slot": "heated-tube",
+          "slotLabel": "Heated / proprietary CPAP tubing",
+          "mpn": "38822",
+          "shortName": "AirMini Tubing Only",
+          "manufacturer": "ResMed",
+          "unitLabel": "tube",
+          "hcpcsCode": "A7037",
+          "cmsFrequency": "1 per 3 months",
+          "rxRequired": false,
+          "dmeCovered": false,
+          "annualQty": 1,
+          "medicareMaxQty": 4,
+          "practicalQty": 1,
+          "cashUnitUsd": 37,
+          "cashAnnualUsd": 37,
+          "dmeUnitAllowableUsd": 0,
+          "dmeAnnualBilledUsd": 0,
+          "lowestShopName": "CPAPSupplies.com",
+          "inStockShopCount": 4,
+          "activePayingMerchants": [],
+          "amazonNoRxEligible": true,
+          "canonicalPartUrl": "https://cpapcompare.com/parts/38822"
+        },
+        {
+          "slot": "humidx",
+          "slotLabel": "AirMini HumidX waterless discs",
+          "mpn": "38810",
+          "shortName": "HumidX Standard (6-Pack)",
+          "manufacturer": "ResMed",
+          "unitLabel": "6-pack",
+          "hcpcsCode": null,
+          "cmsFrequency": "Not typically DME-covered (replace 30d after opening)",
+          "rxRequired": false,
+          "dmeCovered": false,
+          "annualQty": 1,
+          "medicareMaxQty": 2,
+          "practicalQty": 1,
+          "cashUnitUsd": 59,
+          "cashAnnualUsd": 59,
+          "dmeUnitAllowableUsd": 0,
+          "dmeAnnualBilledUsd": 0,
+          "lowestShopName": "1800CPAP",
+          "inStockShopCount": 7,
+          "activePayingMerchants": [],
+          "amazonNoRxEligible": true,
+          "canonicalPartUrl": "https://cpapcompare.com/parts/38810"
+        },
+        {
+          "slot": "filters",
+          "slotLabel": "Replacement air intake filters",
+          "mpn": "38816",
+          "shortName": "AirMini Filters (12-Pack)",
+          "manufacturer": "ResMed",
+          "unitLabel": "12-pack",
+          "hcpcsCode": "A7038",
+          "cmsFrequency": "2 per 1 month",
+          "rxRequired": false,
+          "dmeCovered": false,
+          "annualQty": 2,
+          "medicareMaxQty": 2,
+          "practicalQty": 2,
+          "cashUnitUsd": 36.99,
+          "cashAnnualUsd": 73.98,
+          "dmeUnitAllowableUsd": 0,
+          "dmeAnnualBilledUsd": 0,
+          "lowestShopName": "1800CPAP",
+          "inStockShopCount": 4,
+          "activePayingMerchants": [
+            {
+              "sellerName": "MFI Medical",
+              "sellerSlug": "mfi-medical",
+              "itemPriceUsd": 16.4,
+              "deliveredUsd": 16.4,
+              "shippingNote": "Free US standard shipping"
+            }
+          ],
+          "amazonNoRxEligible": true,
+          "canonicalPartUrl": "https://cpapcompare.com/parts/38816"
+        },
+        {
+          "slot": "headgear",
+          "slotLabel": "Replacement headgear straps",
+          "mpn": "63561",
+          "shortName": "N20 Headgear (Standard)",
+          "manufacturer": "ResMed",
+          "unitLabel": "headgear",
+          "hcpcsCode": "A7035",
+          "cmsFrequency": "1 per 6 months",
+          "rxRequired": false,
+          "dmeCovered": false,
+          "annualQty": 1,
+          "medicareMaxQty": 2,
+          "practicalQty": 1,
+          "cashUnitUsd": 34,
+          "cashAnnualUsd": 34,
+          "dmeUnitAllowableUsd": 0,
+          "dmeAnnualBilledUsd": 0,
+          "lowestShopName": "CPAPSupplies.com",
+          "inStockShopCount": 6,
+          "activePayingMerchants": [
+            {
+              "sellerName": "MFI Medical",
+              "sellerSlug": "mfi-medical",
+              "itemPriceUsd": 37.19,
+              "deliveredUsd": 37.19,
+              "shippingNote": "Free US standard shipping"
+            }
+          ],
+          "amazonNoRxEligible": true,
+          "canonicalPartUrl": "https://cpapcompare.com/parts/63561"
+        },
+        {
+          "slot": "complete-mask",
+          "slotLabel": "Complete new mask box (RX)",
+          "mpn": "63501",
+          "shortName": "AirFit N20 Complete Mask (M)",
+          "manufacturer": "ResMed",
+          "unitLabel": "complete mask",
+          "hcpcsCode": "A7034",
+          "cmsFrequency": "1 per 3 months",
+          "rxRequired": true,
+          "dmeCovered": false,
+          "annualQty": 0,
+          "medicareMaxQty": 1,
+          "practicalQty": 0,
+          "cashUnitUsd": 74,
+          "cashAnnualUsd": 0,
+          "dmeUnitAllowableUsd": 0,
+          "dmeAnnualBilledUsd": 0,
+          "lowestShopName": "CPAPSupplies.com",
+          "inStockShopCount": 6,
+          "activePayingMerchants": [
+            {
+              "sellerName": "MFI Medical",
+              "sellerSlug": "mfi-medical",
+              "itemPriceUsd": 213.76,
+              "deliveredUsd": 213.76,
+              "shippingNote": "Free US standard shipping"
+            }
+          ],
+          "amazonNoRxEligible": false,
+          "canonicalPartUrl": "https://cpapcompare.com/parts/63501"
+        }
+      ],
+      "annualCashSubtotalUsd": 315.94,
+      "annualCashNetAfterHsaUsd": 246.43,
+      "annualHsaTaxSavingsUsd": 69.51,
+      "annualDmeBilledUsd": 0,
+      "annualDmeOutOfPocketUsd": 315.94,
+      "annualDmeNetAfterHsaUsd": 246.43,
+      "annualCashSavingsVsDmeUsd": 0,
+      "annualCashSavingsAfterHsaUsd": 0,
+      "allSelectedNoRx": true,
+      "payingMerchantSkuCount": 6,
+      "canonicalCalculatorUrl": "https://cpapcompare.com/cash-pay-vs-insurance?mode=annual&machine=airmini&mask=airfit-n20&cadence=practical&deductible=2500",
+      "canonicalScheduleUrl": "https://cpapcompare.com/replacement-schedule",
+      "trackedHubUrls": {
+        "annualCalculator": "https://cpapcompare.com/cash-pay-vs-insurance?mode=annual&machine=airmini&mask=airfit-n20&cadence=practical&deductible=2500",
+        "replacementSchedule": "https://cpapcompare.com/replacement-schedule",
+        "machinesHub": "https://cpapcompare.com/machines",
+        "masksHub": "https://cpapcompare.com/masks",
+        "noRxSupplies": "https://cpapcompare.com/no-prescription-cpap-supplies",
+        "hcpcsCodes": "https://cpapcompare.com/hcpcs-codes",
+        "hsaFsaGuide": "https://cpapcompare.com/hsa-fsa-cpap",
+        "kitVsParts": "https://cpapcompare.com/kit-vs-parts",
+        "repeatSupplies": "https://cpapcompare.com/repeat-supplies",
+        "returnPolicies": "https://cpapcompare.com/return-policies"
+      }
+    }
+  ],
   "benchmarks": [
     {
       "label": "AirSense 11 + AirFit F20 (cushion + heated hose + filters)",
@@ -166,6 +1386,7 @@
         "shortLabel": "AirFit F20",
         "manufacturer": "ResMed",
         "style": "Full Face",
+        "airMiniCompatibility": "f20",
         "cushionMpn": "63468",
         "headgearMpn": "63471",
         "completeMaskMpn": "63401",
@@ -185,14 +1406,23 @@
           "hcpcsCode": "A7031",
           "cmsFrequency": "1 per 1 month",
           "rxRequired": false,
-          "lowestItemPriceUsd": 48.95,
+          "lowestItemPriceUsd": 49.99,
           "lowestShopName": "1800CPAP",
           "inStockShopCount": 7,
+          "activePayingMerchants": [
+            {
+              "retailer": "MFI Medical",
+              "priceUsd": 63.99,
+              "deliveredUsd": 63.99,
+              "shippingNote": "Free US standard shipping"
+            }
+          ],
+          "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/63468"
         },
         {
           "slot": "heated-tube",
-          "slotLabel": "Heated CPAP tubing / hose",
+          "slotLabel": "Heated / proprietary CPAP tubing",
           "mpn": "39102",
           "shortName": "ClimateLineAir 11 Heated Tube",
           "manufacturer": "ResMed",
@@ -203,6 +1433,8 @@
           "lowestItemPriceUsd": 46,
           "lowestShopName": "1800CPAP",
           "inStockShopCount": 6,
+          "activePayingMerchants": [],
+          "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/39102"
         },
         {
@@ -218,10 +1450,12 @@
           "lowestItemPriceUsd": 28,
           "lowestShopName": "CPAPX",
           "inStockShopCount": 3,
+          "activePayingMerchants": [],
+          "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/39302"
         }
       ],
-      "marketItemFloorTotalUsd": 122.95,
+      "marketItemFloorTotalUsd": 123.99,
       "bestSingleShopDeliveredUsd": 128,
       "bestSingleShopName": "Direct Home Medical",
       "savingsVsDmeUsd": 112,
@@ -253,6 +1487,7 @@
         "shortLabel": "AirFit N30i",
         "manufacturer": "ResMed",
         "style": "Nasal",
+        "airMiniCompatibility": "adapter-only",
         "cushionMpn": "63811",
         "headgearMpn": null,
         "completeMaskMpn": "63800",
@@ -275,11 +1510,20 @@
           "lowestItemPriceUsd": 34,
           "lowestShopName": "CPAPX",
           "inStockShopCount": 4,
+          "activePayingMerchants": [
+            {
+              "retailer": "MFI Medical",
+              "priceUsd": 58.16,
+              "deliveredUsd": 58.16,
+              "shippingNote": "Free US standard shipping"
+            }
+          ],
+          "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/63811"
         },
         {
           "slot": "heated-tube",
-          "slotLabel": "Heated CPAP tubing / hose",
+          "slotLabel": "Heated / proprietary CPAP tubing",
           "mpn": "39102",
           "shortName": "ClimateLineAir 11 Heated Tube",
           "manufacturer": "ResMed",
@@ -290,6 +1534,8 @@
           "lowestItemPriceUsd": 46,
           "lowestShopName": "1800CPAP",
           "inStockShopCount": 6,
+          "activePayingMerchants": [],
+          "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/39102"
         },
         {
@@ -305,6 +1551,8 @@
           "lowestItemPriceUsd": 28,
           "lowestShopName": "CPAPX",
           "inStockShopCount": 3,
+          "activePayingMerchants": [],
+          "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/39302"
         }
       ],
@@ -340,6 +1588,7 @@
         "shortLabel": "AirFit N20",
         "manufacturer": "ResMed",
         "style": "Nasal",
+        "airMiniCompatibility": "standard",
         "cushionMpn": "63551",
         "headgearMpn": "63561",
         "completeMaskMpn": "63501",
@@ -359,9 +1608,18 @@
           "hcpcsCode": "A7032",
           "cmsFrequency": "2 per 1 month",
           "rxRequired": false,
-          "lowestItemPriceUsd": 27.95,
+          "lowestItemPriceUsd": 27.99,
           "lowestShopName": "1800CPAP",
           "inStockShopCount": 7,
+          "activePayingMerchants": [
+            {
+              "retailer": "MFI Medical",
+              "priceUsd": 79.95,
+              "deliveredUsd": 79.95,
+              "shippingNote": "Free US standard shipping"
+            }
+          ],
+          "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/63551"
         },
         {
@@ -377,11 +1635,20 @@
           "lowestItemPriceUsd": 34,
           "lowestShopName": "CPAPSupplies.com",
           "inStockShopCount": 6,
+          "activePayingMerchants": [
+            {
+              "retailer": "MFI Medical",
+              "priceUsd": 37.19,
+              "deliveredUsd": 37.19,
+              "shippingNote": "Free US standard shipping"
+            }
+          ],
+          "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/63561"
         },
         {
           "slot": "heated-tube",
-          "slotLabel": "Heated CPAP tubing / hose",
+          "slotLabel": "Heated / proprietary CPAP tubing",
           "mpn": "39102",
           "shortName": "ClimateLineAir 11 Heated Tube",
           "manufacturer": "ResMed",
@@ -392,6 +1659,8 @@
           "lowestItemPriceUsd": 46,
           "lowestShopName": "1800CPAP",
           "inStockShopCount": 6,
+          "activePayingMerchants": [],
+          "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/39102"
         },
         {
@@ -407,6 +1676,15 @@
           "lowestItemPriceUsd": 29,
           "lowestShopName": "1800CPAP",
           "inStockShopCount": 8,
+          "activePayingMerchants": [
+            {
+              "retailer": "MFI Medical",
+              "priceUsd": 44.99,
+              "deliveredUsd": 44.99,
+              "shippingNote": "Free US standard shipping"
+            }
+          ],
+          "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/39100"
         },
         {
@@ -422,10 +1700,12 @@
           "lowestItemPriceUsd": 28,
           "lowestShopName": "CPAPX",
           "inStockShopCount": 3,
+          "activePayingMerchants": [],
+          "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/39302"
         }
       ],
-      "marketItemFloorTotalUsd": 164.95,
+      "marketItemFloorTotalUsd": 164.99,
       "bestSingleShopDeliveredUsd": 171,
       "bestSingleShopName": "Direct Home Medical",
       "savingsVsDmeUsd": 169,
@@ -457,6 +1737,7 @@
         "shortLabel": "AirFit P10",
         "manufacturer": "ResMed",
         "style": "Nasal Pillows",
+        "airMiniCompatibility": "standard",
         "cushionMpn": "62931",
         "headgearMpn": "62935",
         "completeMaskMpn": "62900",
@@ -479,11 +1760,20 @@
           "lowestItemPriceUsd": 22,
           "lowestShopName": "CPAPSupplies.com",
           "inStockShopCount": 5,
+          "activePayingMerchants": [
+            {
+              "retailer": "MFI Medical",
+              "priceUsd": 31.99,
+              "deliveredUsd": 31.99,
+              "shippingNote": "Free US standard shipping"
+            }
+          ],
+          "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/62931"
         },
         {
           "slot": "heated-tube",
-          "slotLabel": "Heated CPAP tubing / hose",
+          "slotLabel": "Heated / proprietary CPAP tubing",
           "mpn": "39102",
           "shortName": "ClimateLineAir 11 Heated Tube",
           "manufacturer": "ResMed",
@@ -494,6 +1784,8 @@
           "lowestItemPriceUsd": 46,
           "lowestShopName": "1800CPAP",
           "inStockShopCount": 6,
+          "activePayingMerchants": [],
+          "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/39102"
         },
         {
@@ -509,6 +1801,8 @@
           "lowestItemPriceUsd": 28,
           "lowestShopName": "CPAPX",
           "inStockShopCount": 3,
+          "activePayingMerchants": [],
+          "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/39302"
         }
       ],
@@ -543,6 +1837,7 @@
         "shortLabel": "AirFit F20",
         "manufacturer": "ResMed",
         "style": "Full Face",
+        "airMiniCompatibility": "f20",
         "cushionMpn": "63468",
         "headgearMpn": "63471",
         "completeMaskMpn": "63401",
@@ -562,14 +1857,23 @@
           "hcpcsCode": "A7031",
           "cmsFrequency": "1 per 1 month",
           "rxRequired": false,
-          "lowestItemPriceUsd": 48.95,
+          "lowestItemPriceUsd": 49.99,
           "lowestShopName": "1800CPAP",
           "inStockShopCount": 7,
+          "activePayingMerchants": [
+            {
+              "retailer": "MFI Medical",
+              "priceUsd": 63.99,
+              "deliveredUsd": 63.99,
+              "shippingNote": "Free US standard shipping"
+            }
+          ],
+          "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/63468"
         },
         {
           "slot": "heated-tube",
-          "slotLabel": "Heated CPAP tubing / hose",
+          "slotLabel": "Heated / proprietary CPAP tubing",
           "mpn": "37298",
           "shortName": "ClimateLineAir 10 Heated Tube",
           "manufacturer": "ResMed",
@@ -580,6 +1884,8 @@
           "lowestItemPriceUsd": 46,
           "lowestShopName": "1800CPAP",
           "inStockShopCount": 7,
+          "activePayingMerchants": [],
+          "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/37298"
         },
         {
@@ -595,6 +1901,15 @@
           "lowestItemPriceUsd": 27.99,
           "lowestShopName": "1800CPAP",
           "inStockShopCount": 8,
+          "activePayingMerchants": [
+            {
+              "retailer": "MFI Medical",
+              "priceUsd": 44.74,
+              "deliveredUsd": 44.74,
+              "shippingNote": "Free US standard shipping"
+            }
+          ],
+          "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/37299"
         },
         {
@@ -610,10 +1925,12 @@
           "lowestItemPriceUsd": 28,
           "lowestShopName": "CPAPSupplies.com",
           "inStockShopCount": 6,
+          "activePayingMerchants": [],
+          "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/36852"
         }
       ],
-      "marketItemFloorTotalUsd": 150.94,
+      "marketItemFloorTotalUsd": 151.98,
       "bestSingleShopDeliveredUsd": 157,
       "bestSingleShopName": "Direct Home Medical",
       "savingsVsDmeUsd": 133,
@@ -668,6 +1985,21 @@
           "lowestItemPriceUsd": 30,
           "lowestShopName": "CPAPX",
           "inStockShopCount": 5,
+          "activePayingMerchants": [
+            {
+              "retailer": "MFI Medical",
+              "priceUsd": 32.5,
+              "deliveredUsd": 32.5,
+              "shippingNote": "Free US standard shipping"
+            },
+            {
+              "retailer": "GreaterMedical.com",
+              "priceUsd": 45.54,
+              "deliveredUsd": 53.38,
+              "shippingNote": "$7.84 US ground shipping"
+            }
+          ],
+          "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/1116741"
         },
         {
@@ -683,6 +2015,15 @@
           "lowestItemPriceUsd": 35,
           "lowestShopName": "CPAPX",
           "inStockShopCount": 4,
+          "activePayingMerchants": [
+            {
+              "retailer": "MFI Medical",
+              "priceUsd": 49.98,
+              "deliveredUsd": 49.98,
+              "shippingNote": "Free US standard shipping"
+            }
+          ],
+          "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/1116751"
         },
         {
@@ -698,6 +2039,15 @@
           "lowestItemPriceUsd": 36.48,
           "lowestShopName": "GreaterMedical.com",
           "inStockShopCount": 1,
+          "activePayingMerchants": [
+            {
+              "retailer": "GreaterMedical.com",
+              "priceUsd": 36.48,
+              "deliveredUsd": 42.63,
+              "shippingNote": "$6.15 US ground shipping"
+            }
+          ],
+          "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/1122520"
         },
         {
@@ -713,6 +2063,15 @@
           "lowestItemPriceUsd": 3.25,
           "lowestShopName": "CPAPX",
           "inStockShopCount": 5,
+          "activePayingMerchants": [
+            {
+              "retailer": "GreaterMedical.com",
+              "priceUsd": 7.03,
+              "deliveredUsd": 14.87,
+              "shippingNote": "$7.84 US ground shipping"
+            }
+          ],
+          "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/1122447"
         }
       ],
@@ -747,6 +2106,7 @@
         "shortLabel": "AirFit N20",
         "manufacturer": "ResMed",
         "style": "Nasal",
+        "airMiniCompatibility": "standard",
         "cushionMpn": "63551",
         "headgearMpn": "63561",
         "completeMaskMpn": "63501",
@@ -766,14 +2126,23 @@
           "hcpcsCode": "A7032",
           "cmsFrequency": "2 per 1 month",
           "rxRequired": false,
-          "lowestItemPriceUsd": 27.95,
+          "lowestItemPriceUsd": 27.99,
           "lowestShopName": "1800CPAP",
           "inStockShopCount": 7,
+          "activePayingMerchants": [
+            {
+              "retailer": "MFI Medical",
+              "priceUsd": 79.95,
+              "deliveredUsd": 79.95,
+              "shippingNote": "Free US standard shipping"
+            }
+          ],
+          "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/63551"
         },
         {
           "slot": "heated-tube",
-          "slotLabel": "Heated CPAP tubing / hose",
+          "slotLabel": "Heated / proprietary CPAP tubing",
           "mpn": "LG3HT",
           "shortName": "Luna G3 Heated Tubing",
           "manufacturer": "React Health",
@@ -784,6 +2153,15 @@
           "lowestItemPriceUsd": 34,
           "lowestShopName": "CPAPX",
           "inStockShopCount": 9,
+          "activePayingMerchants": [
+            {
+              "retailer": "MFI Medical",
+              "priceUsd": 35.59,
+              "deliveredUsd": 35.59,
+              "shippingNote": "Free US standard shipping"
+            }
+          ],
+          "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/LG3HT"
         },
         {
@@ -799,6 +2177,15 @@
           "lowestItemPriceUsd": 22,
           "lowestShopName": "CPAPX",
           "inStockShopCount": 4,
+          "activePayingMerchants": [
+            {
+              "retailer": "MFI Medical",
+              "priceUsd": 29.2,
+              "deliveredUsd": 29.2,
+              "shippingNote": "Free US standard shipping"
+            }
+          ],
+          "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/LG34510"
         },
         {
@@ -814,10 +2201,19 @@
           "lowestItemPriceUsd": 4.45,
           "lowestShopName": "Direct Home Medical",
           "inStockShopCount": 8,
+          "activePayingMerchants": [
+            {
+              "retailer": "MFI Medical",
+              "priceUsd": 10.21,
+              "deliveredUsd": 10.21,
+              "shippingNote": "Free US standard shipping"
+            }
+          ],
+          "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/LG38008"
         }
       ],
-      "marketItemFloorTotalUsd": 88.4,
+      "marketItemFloorTotalUsd": 88.44,
       "bestSingleShopDeliveredUsd": 109,
       "bestSingleShopName": "Lofta",
       "savingsVsDmeUsd": 141,
@@ -869,11 +2265,20 @@
           "lowestItemPriceUsd": 54,
           "lowestShopName": "CPAPX",
           "inStockShopCount": 4,
+          "activePayingMerchants": [
+            {
+              "retailer": "MFI Medical",
+              "priceUsd": 91.24,
+              "deliveredUsd": 91.24,
+              "shippingNote": "Free US standard shipping"
+            }
+          ],
+          "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/400EVF115"
         },
         {
           "slot": "heated-tube",
-          "slotLabel": "Heated CPAP tubing / hose",
+          "slotLabel": "Heated / proprietary CPAP tubing",
           "mpn": "900SPS120",
           "shortName": "F&P SleepStyle Heated Tube",
           "manufacturer": "Fisher & Paykel",
@@ -884,6 +2289,15 @@
           "lowestItemPriceUsd": 65,
           "lowestShopName": "Direct Home Medical",
           "inStockShopCount": 2,
+          "activePayingMerchants": [
+            {
+              "retailer": "MFI Medical",
+              "priceUsd": 74,
+              "deliveredUsd": 74,
+              "shippingNote": "Free US standard shipping"
+            }
+          ],
+          "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/900SPS120"
         },
         {
@@ -899,6 +2313,15 @@
           "lowestItemPriceUsd": 39,
           "lowestShopName": "CPAPSupplies.com",
           "inStockShopCount": 3,
+          "activePayingMerchants": [
+            {
+              "retailer": "MFI Medical",
+              "priceUsd": 42.99,
+              "deliveredUsd": 42.99,
+              "shippingNote": "Free US standard shipping"
+            }
+          ],
+          "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/900SPS100"
         },
         {
@@ -914,6 +2337,8 @@
           "lowestItemPriceUsd": 3.95,
           "lowestShopName": "CPAPX",
           "inStockShopCount": 8,
+          "activePayingMerchants": [],
+          "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/900SPS111"
         }
       ],
