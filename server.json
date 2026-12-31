@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.cpapcompare/us-cpap-prices",
-  "title": "CPAPcompare.com US CPAP Prices, DME Reset & Zepbound MCP",
-  "description": "Keyless 16-tool MCP: US CPAP prices (118 MPNs), Jan 1 DME reset, Zepbound vs CPAP & FAA batteries.",
-  "version": "2.1.0",
+  "title": "CPAPcompare.com US CPAP Prices, HSAT, DME Reset & Zepbound MCP",
+  "description": "Keyless 17-tool MCP: US CPAP prices (118 MPNs), $99-$189 HSAT, Jan 1 DME reset, Zepbound vs CPAP & FAA batteries.",
+  "version": "2.2.0",
   "websiteUrl": "https://cpapcompare.com",
   "repository": {
     "url": "https://github.com/founden-bot/us-cpap-prices-mcp",
