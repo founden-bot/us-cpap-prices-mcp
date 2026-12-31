@@ -1,0 +1,929 @@
+{
+  "title": "CPAPcompare.com January 1 Deductible Reset: US DME Supply Bill vs. Cash-Pay Benchmark",
+  "checkedAt": "2026-12-31T05:35:39.911Z",
+  "currency": "USD",
+  "calculatorUrl": "https://cpapcompare.com/cash-pay-vs-insurance",
+  "mcpEndpoint": "https://cpapcompare.com/api/mcp",
+  "mcpTool": "compare_dme_deductible_reset",
+  "supportedMachines": [
+    {
+      "id": "airsense-11",
+      "label": "ResMed AirSense 11 AutoSet",
+      "manufacturer": "ResMed"
+    },
+    {
+      "id": "airsense-10",
+      "label": "ResMed AirSense 10 AutoSet",
+      "manufacturer": "ResMed"
+    },
+    {
+      "id": "dreamstation",
+      "label": "Philips Respironics DreamStation",
+      "manufacturer": "Philips Respironics"
+    },
+    {
+      "id": "luna-g3",
+      "label": "React Health Luna G3 / G3 X",
+      "manufacturer": "React Health"
+    },
+    {
+      "id": "sleepstyle",
+      "label": "Fisher & Paykel SleepStyle",
+      "manufacturer": "Fisher & Paykel"
+    },
+    {
+      "id": "airmini",
+      "label": "ResMed AirMini Travel CPAP",
+      "manufacturer": "ResMed"
+    }
+  ],
+  "supportedMasks": [
+    {
+      "id": "airfit-f20",
+      "label": "ResMed AirFit F20 (Full Face Silicone)",
+      "style": "Full Face",
+      "manufacturer": "ResMed"
+    },
+    {
+      "id": "airtouch-f20",
+      "label": "ResMed AirTouch F20 (Memory Foam Full Face)",
+      "style": "Full Face",
+      "manufacturer": "ResMed"
+    },
+    {
+      "id": "airfit-n20",
+      "label": "ResMed AirFit N20 (Nasal)",
+      "style": "Nasal",
+      "manufacturer": "ResMed"
+    },
+    {
+      "id": "airfit-n30i",
+      "label": "ResMed AirFit N30i (Top-of-Head Nasal)",
+      "style": "Nasal",
+      "manufacturer": "ResMed"
+    },
+    {
+      "id": "airtouch-n30i",
+      "label": "ResMed AirTouch N30i (Fabric Nasal)",
+      "style": "Nasal",
+      "manufacturer": "ResMed"
+    },
+    {
+      "id": "airfit-p10",
+      "label": "ResMed AirFit P10 (Nasal Pillows)",
+      "style": "Nasal Pillows",
+      "manufacturer": "ResMed"
+    },
+    {
+      "id": "airfit-p30i",
+      "label": "ResMed AirFit P30i (Top-of-Head Pillows)",
+      "style": "Nasal Pillows",
+      "manufacturer": "ResMed"
+    },
+    {
+      "id": "airfit-f40",
+      "label": "ResMed AirFit F40 (Minimal Full Face)",
+      "style": "Full Face",
+      "manufacturer": "ResMed"
+    },
+    {
+      "id": "airfit-f30i",
+      "label": "ResMed AirFit F30i (Top-of-Head Full Face)",
+      "style": "Full Face",
+      "manufacturer": "ResMed"
+    },
+    {
+      "id": "dreamwear-nasal",
+      "label": "Philips DreamWear Nasal",
+      "style": "Nasal",
+      "manufacturer": "Philips Respironics"
+    },
+    {
+      "id": "dreamwear-full",
+      "label": "Philips DreamWear Full Face",
+      "style": "Full Face",
+      "manufacturer": "Philips Respironics"
+    },
+    {
+      "id": "dreamwear-pillow",
+      "label": "Philips DreamWear Silicone Pillows",
+      "style": "Nasal Pillows",
+      "manufacturer": "Philips Respironics"
+    },
+    {
+      "id": "philips-wisp",
+      "label": "Philips Respironics Wisp Nasal",
+      "style": "Nasal",
+      "manufacturer": "Philips Respironics"
+    },
+    {
+      "id": "fp-solo",
+      "label": "Fisher & Paykel Solo Nasal",
+      "style": "Nasal",
+      "manufacturer": "Fisher & Paykel"
+    },
+    {
+      "id": "fp-evora-full",
+      "label": "Fisher & Paykel Evora Full",
+      "style": "Full Face",
+      "manufacturer": "Fisher & Paykel"
+    },
+    {
+      "id": "fp-vitera",
+      "label": "Fisher & Paykel Vitera Full Face",
+      "style": "Full Face",
+      "manufacturer": "Fisher & Paykel"
+    },
+    {
+      "id": "fp-eson-2",
+      "label": "Fisher & Paykel Eson 2 Nasal",
+      "style": "Nasal",
+      "manufacturer": "Fisher & Paykel"
+    }
+  ],
+  "benchmarks": [
+    {
+      "label": "AirSense 11 + AirFit F20 (cushion + heated hose + filters)",
+      "machine": {
+        "id": "airsense-11",
+        "label": "ResMed AirSense 11 AutoSet",
+        "shortLabel": "AirSense 11",
+        "manufacturer": "ResMed",
+        "machineMpn": "39000",
+        "heatedTubeMpn": "39102",
+        "stdTubeMpn": "36810",
+        "waterChamberMpn": "39100",
+        "filterMpns": [
+          "39302",
+          "39306",
+          "39301"
+        ],
+        "note": "Uses AirSense 11 proprietary ClimateLineAir 11 (39102), HumidAir 11 tub (39100), and Air11 filters (39302 / 39306)."
+      },
+      "mask": {
+        "id": "airfit-f20",
+        "label": "ResMed AirFit F20 (Full Face Silicone)",
+        "shortLabel": "AirFit F20",
+        "manufacturer": "ResMed",
+        "style": "Full Face",
+        "cushionMpn": "63468",
+        "headgearMpn": "63471",
+        "completeMaskMpn": "63401",
+        "cushionHcpcs": "A7031",
+        "maskHcpcs": "A7030"
+      },
+      "dmeBillUsd": 240,
+      "hsaTaxRate": 0.22,
+      "lines": [
+        {
+          "slot": "cushion",
+          "slotLabel": "Replacement mask cushion / pillows",
+          "mpn": "63468",
+          "shortName": "AirFit F20 Cushion (Medium)",
+          "manufacturer": "ResMed",
+          "unitLabel": "cushion only",
+          "hcpcsCode": "A7031",
+          "cmsFrequency": "1 per 1 month",
+          "rxRequired": false,
+          "lowestItemPriceUsd": 48.95,
+          "lowestShopName": "1800CPAP",
+          "inStockShopCount": 7,
+          "canonicalPartUrl": "https://cpapcompare.com/parts/63468"
+        },
+        {
+          "slot": "heated-tube",
+          "slotLabel": "Heated CPAP tubing / hose",
+          "mpn": "39102",
+          "shortName": "ClimateLineAir 11 Heated Tube",
+          "manufacturer": "ResMed",
+          "unitLabel": "heated tube",
+          "hcpcsCode": "A4604",
+          "cmsFrequency": "1 per 3 months",
+          "rxRequired": false,
+          "lowestItemPriceUsd": 46,
+          "lowestShopName": "1800CPAP",
+          "inStockShopCount": 6,
+          "canonicalPartUrl": "https://cpapcompare.com/parts/39102"
+        },
+        {
+          "slot": "filters",
+          "slotLabel": "Replacement air intake filters",
+          "mpn": "39302",
+          "shortName": "AirSense 11 Filters (12-Pack)",
+          "manufacturer": "ResMed",
+          "unitLabel": "12-pack",
+          "hcpcsCode": "A7038",
+          "cmsFrequency": "2 per 1 month",
+          "rxRequired": false,
+          "lowestItemPriceUsd": 28,
+          "lowestShopName": "CPAPX",
+          "inStockShopCount": 3,
+          "canonicalPartUrl": "https://cpapcompare.com/parts/39302"
+        }
+      ],
+      "marketItemFloorTotalUsd": 122.95,
+      "bestSingleShopDeliveredUsd": 128,
+      "bestSingleShopName": "Direct Home Medical",
+      "savingsVsDmeUsd": 112,
+      "netCashAfterHsaUsd": 99.84,
+      "allSelectedNoRx": true,
+      "canonicalCalculatorUrl": "https://cpapcompare.com/cash-pay-vs-insurance?machine=airsense-11&mask=airfit-f20&bill=240"
+    },
+    {
+      "label": "AirSense 11 + AirFit N30i (cushion + heated hose + filters)",
+      "machine": {
+        "id": "airsense-11",
+        "label": "ResMed AirSense 11 AutoSet",
+        "shortLabel": "AirSense 11",
+        "manufacturer": "ResMed",
+        "machineMpn": "39000",
+        "heatedTubeMpn": "39102",
+        "stdTubeMpn": "36810",
+        "waterChamberMpn": "39100",
+        "filterMpns": [
+          "39302",
+          "39306",
+          "39301"
+        ],
+        "note": "Uses AirSense 11 proprietary ClimateLineAir 11 (39102), HumidAir 11 tub (39100), and Air11 filters (39302 / 39306)."
+      },
+      "mask": {
+        "id": "airfit-n30i",
+        "label": "ResMed AirFit N30i (Top-of-Head Nasal)",
+        "shortLabel": "AirFit N30i",
+        "manufacturer": "ResMed",
+        "style": "Nasal",
+        "cushionMpn": "63811",
+        "headgearMpn": null,
+        "completeMaskMpn": "63800",
+        "cushionHcpcs": "A7032",
+        "maskHcpcs": "A7034"
+      },
+      "dmeBillUsd": 220,
+      "hsaTaxRate": 0.22,
+      "lines": [
+        {
+          "slot": "cushion",
+          "slotLabel": "Replacement mask cushion / pillows",
+          "mpn": "63811",
+          "shortName": "AirFit N30i Cushion (Medium)",
+          "manufacturer": "ResMed",
+          "unitLabel": "cushion",
+          "hcpcsCode": "A7032",
+          "cmsFrequency": "2 per 1 month",
+          "rxRequired": false,
+          "lowestItemPriceUsd": 34,
+          "lowestShopName": "CPAPX",
+          "inStockShopCount": 4,
+          "canonicalPartUrl": "https://cpapcompare.com/parts/63811"
+        },
+        {
+          "slot": "heated-tube",
+          "slotLabel": "Heated CPAP tubing / hose",
+          "mpn": "39102",
+          "shortName": "ClimateLineAir 11 Heated Tube",
+          "manufacturer": "ResMed",
+          "unitLabel": "heated tube",
+          "hcpcsCode": "A4604",
+          "cmsFrequency": "1 per 3 months",
+          "rxRequired": false,
+          "lowestItemPriceUsd": 46,
+          "lowestShopName": "1800CPAP",
+          "inStockShopCount": 6,
+          "canonicalPartUrl": "https://cpapcompare.com/parts/39102"
+        },
+        {
+          "slot": "filters",
+          "slotLabel": "Replacement air intake filters",
+          "mpn": "39302",
+          "shortName": "AirSense 11 Filters (12-Pack)",
+          "manufacturer": "ResMed",
+          "unitLabel": "12-pack",
+          "hcpcsCode": "A7038",
+          "cmsFrequency": "2 per 1 month",
+          "rxRequired": false,
+          "lowestItemPriceUsd": 28,
+          "lowestShopName": "CPAPX",
+          "inStockShopCount": 3,
+          "canonicalPartUrl": "https://cpapcompare.com/parts/39302"
+        }
+      ],
+      "marketItemFloorTotalUsd": 108,
+      "bestSingleShopDeliveredUsd": 108,
+      "bestSingleShopName": "CPAPX",
+      "savingsVsDmeUsd": 112,
+      "netCashAfterHsaUsd": 84.24,
+      "allSelectedNoRx": true,
+      "canonicalCalculatorUrl": "https://cpapcompare.com/cash-pay-vs-insurance?machine=airsense-11&mask=airfit-n30i&bill=220"
+    },
+    {
+      "label": "AirSense 11 + AirFit N20 (cushion + headgear + heated hose + tub + filters)",
+      "machine": {
+        "id": "airsense-11",
+        "label": "ResMed AirSense 11 AutoSet",
+        "shortLabel": "AirSense 11",
+        "manufacturer": "ResMed",
+        "machineMpn": "39000",
+        "heatedTubeMpn": "39102",
+        "stdTubeMpn": "36810",
+        "waterChamberMpn": "39100",
+        "filterMpns": [
+          "39302",
+          "39306",
+          "39301"
+        ],
+        "note": "Uses AirSense 11 proprietary ClimateLineAir 11 (39102), HumidAir 11 tub (39100), and Air11 filters (39302 / 39306)."
+      },
+      "mask": {
+        "id": "airfit-n20",
+        "label": "ResMed AirFit N20 (Nasal)",
+        "shortLabel": "AirFit N20",
+        "manufacturer": "ResMed",
+        "style": "Nasal",
+        "cushionMpn": "63551",
+        "headgearMpn": "63561",
+        "completeMaskMpn": "63501",
+        "cushionHcpcs": "A7032",
+        "maskHcpcs": "A7034"
+      },
+      "dmeBillUsd": 340,
+      "hsaTaxRate": 0.22,
+      "lines": [
+        {
+          "slot": "cushion",
+          "slotLabel": "Replacement mask cushion / pillows",
+          "mpn": "63551",
+          "shortName": "AirFit N20 Cushion (Medium)",
+          "manufacturer": "ResMed",
+          "unitLabel": "cushion only",
+          "hcpcsCode": "A7032",
+          "cmsFrequency": "2 per 1 month",
+          "rxRequired": false,
+          "lowestItemPriceUsd": 27.95,
+          "lowestShopName": "1800CPAP",
+          "inStockShopCount": 7,
+          "canonicalPartUrl": "https://cpapcompare.com/parts/63551"
+        },
+        {
+          "slot": "headgear",
+          "slotLabel": "Replacement headgear straps",
+          "mpn": "63561",
+          "shortName": "N20 Headgear (Standard)",
+          "manufacturer": "ResMed",
+          "unitLabel": "headgear",
+          "hcpcsCode": "A7035",
+          "cmsFrequency": "1 per 6 months",
+          "rxRequired": false,
+          "lowestItemPriceUsd": 34,
+          "lowestShopName": "CPAPSupplies.com",
+          "inStockShopCount": 6,
+          "canonicalPartUrl": "https://cpapcompare.com/parts/63561"
+        },
+        {
+          "slot": "heated-tube",
+          "slotLabel": "Heated CPAP tubing / hose",
+          "mpn": "39102",
+          "shortName": "ClimateLineAir 11 Heated Tube",
+          "manufacturer": "ResMed",
+          "unitLabel": "heated tube",
+          "hcpcsCode": "A4604",
+          "cmsFrequency": "1 per 3 months",
+          "rxRequired": false,
+          "lowestItemPriceUsd": 46,
+          "lowestShopName": "1800CPAP",
+          "inStockShopCount": 6,
+          "canonicalPartUrl": "https://cpapcompare.com/parts/39102"
+        },
+        {
+          "slot": "water-chamber",
+          "slotLabel": "Humidifier water chamber",
+          "mpn": "39100",
+          "shortName": "HumidAir 11 Water Tub",
+          "manufacturer": "ResMed",
+          "unitLabel": "water tub",
+          "hcpcsCode": "A7046",
+          "cmsFrequency": "1 per 6 months",
+          "rxRequired": false,
+          "lowestItemPriceUsd": 29,
+          "lowestShopName": "1800CPAP",
+          "inStockShopCount": 8,
+          "canonicalPartUrl": "https://cpapcompare.com/parts/39100"
+        },
+        {
+          "slot": "filters",
+          "slotLabel": "Replacement air intake filters",
+          "mpn": "39302",
+          "shortName": "AirSense 11 Filters (12-Pack)",
+          "manufacturer": "ResMed",
+          "unitLabel": "12-pack",
+          "hcpcsCode": "A7038",
+          "cmsFrequency": "2 per 1 month",
+          "rxRequired": false,
+          "lowestItemPriceUsd": 28,
+          "lowestShopName": "CPAPX",
+          "inStockShopCount": 3,
+          "canonicalPartUrl": "https://cpapcompare.com/parts/39302"
+        }
+      ],
+      "marketItemFloorTotalUsd": 164.95,
+      "bestSingleShopDeliveredUsd": 171,
+      "bestSingleShopName": "Direct Home Medical",
+      "savingsVsDmeUsd": 169,
+      "netCashAfterHsaUsd": 133.38,
+      "allSelectedNoRx": true,
+      "canonicalCalculatorUrl": "https://cpapcompare.com/cash-pay-vs-insurance?machine=airsense-11&mask=airfit-n20&bill=340"
+    },
+    {
+      "label": "AirSense 11 + AirFit P10 (pillow + heated hose + filters)",
+      "machine": {
+        "id": "airsense-11",
+        "label": "ResMed AirSense 11 AutoSet",
+        "shortLabel": "AirSense 11",
+        "manufacturer": "ResMed",
+        "machineMpn": "39000",
+        "heatedTubeMpn": "39102",
+        "stdTubeMpn": "36810",
+        "waterChamberMpn": "39100",
+        "filterMpns": [
+          "39302",
+          "39306",
+          "39301"
+        ],
+        "note": "Uses AirSense 11 proprietary ClimateLineAir 11 (39102), HumidAir 11 tub (39100), and Air11 filters (39302 / 39306)."
+      },
+      "mask": {
+        "id": "airfit-p10",
+        "label": "ResMed AirFit P10 (Nasal Pillows)",
+        "shortLabel": "AirFit P10",
+        "manufacturer": "ResMed",
+        "style": "Nasal Pillows",
+        "cushionMpn": "62931",
+        "headgearMpn": "62935",
+        "completeMaskMpn": "62900",
+        "cushionHcpcs": "A7033",
+        "maskHcpcs": "A7034"
+      },
+      "dmeBillUsd": 210,
+      "hsaTaxRate": 0.22,
+      "lines": [
+        {
+          "slot": "cushion",
+          "slotLabel": "Replacement mask cushion / pillows",
+          "mpn": "62931",
+          "shortName": "AirFit P10 Pillow (Small)",
+          "manufacturer": "ResMed",
+          "unitLabel": "pillow only",
+          "hcpcsCode": "A7033",
+          "cmsFrequency": "2 pairs per 1 month",
+          "rxRequired": false,
+          "lowestItemPriceUsd": 22,
+          "lowestShopName": "CPAPSupplies.com",
+          "inStockShopCount": 5,
+          "canonicalPartUrl": "https://cpapcompare.com/parts/62931"
+        },
+        {
+          "slot": "heated-tube",
+          "slotLabel": "Heated CPAP tubing / hose",
+          "mpn": "39102",
+          "shortName": "ClimateLineAir 11 Heated Tube",
+          "manufacturer": "ResMed",
+          "unitLabel": "heated tube",
+          "hcpcsCode": "A4604",
+          "cmsFrequency": "1 per 3 months",
+          "rxRequired": false,
+          "lowestItemPriceUsd": 46,
+          "lowestShopName": "1800CPAP",
+          "inStockShopCount": 6,
+          "canonicalPartUrl": "https://cpapcompare.com/parts/39102"
+        },
+        {
+          "slot": "filters",
+          "slotLabel": "Replacement air intake filters",
+          "mpn": "39302",
+          "shortName": "AirSense 11 Filters (12-Pack)",
+          "manufacturer": "ResMed",
+          "unitLabel": "12-pack",
+          "hcpcsCode": "A7038",
+          "cmsFrequency": "2 per 1 month",
+          "rxRequired": false,
+          "lowestItemPriceUsd": 28,
+          "lowestShopName": "CPAPX",
+          "inStockShopCount": 3,
+          "canonicalPartUrl": "https://cpapcompare.com/parts/39302"
+        }
+      ],
+      "marketItemFloorTotalUsd": 96,
+      "bestSingleShopDeliveredUsd": 100,
+      "bestSingleShopName": "ResMed eShop (US)",
+      "savingsVsDmeUsd": 110,
+      "netCashAfterHsaUsd": 78,
+      "allSelectedNoRx": true,
+      "canonicalCalculatorUrl": "https://cpapcompare.com/cash-pay-vs-insurance?machine=airsense-11&mask=airfit-p10&bill=210"
+    },
+    {
+      "label": "AirSense 10 + AirFit F20 (cushion + heated hose + tub + filters)",
+      "machine": {
+        "id": "airsense-10",
+        "label": "ResMed AirSense 10 AutoSet",
+        "shortLabel": "AirSense 10",
+        "manufacturer": "ResMed",
+        "machineMpn": "37208",
+        "heatedTubeMpn": "37298",
+        "stdTubeMpn": "36810",
+        "waterChamberMpn": "37299",
+        "filterMpns": [
+          "36852",
+          "36851"
+        ],
+        "note": "Uses AirSense 10 ClimateLineAir 10 (37298), HumidAir 10 tub (37299), and Air10/S9 filters (36852). Not cross-compatible with AirSense 11."
+      },
+      "mask": {
+        "id": "airfit-f20",
+        "label": "ResMed AirFit F20 (Full Face Silicone)",
+        "shortLabel": "AirFit F20",
+        "manufacturer": "ResMed",
+        "style": "Full Face",
+        "cushionMpn": "63468",
+        "headgearMpn": "63471",
+        "completeMaskMpn": "63401",
+        "cushionHcpcs": "A7031",
+        "maskHcpcs": "A7030"
+      },
+      "dmeBillUsd": 290,
+      "hsaTaxRate": 0.22,
+      "lines": [
+        {
+          "slot": "cushion",
+          "slotLabel": "Replacement mask cushion / pillows",
+          "mpn": "63468",
+          "shortName": "AirFit F20 Cushion (Medium)",
+          "manufacturer": "ResMed",
+          "unitLabel": "cushion only",
+          "hcpcsCode": "A7031",
+          "cmsFrequency": "1 per 1 month",
+          "rxRequired": false,
+          "lowestItemPriceUsd": 48.95,
+          "lowestShopName": "1800CPAP",
+          "inStockShopCount": 7,
+          "canonicalPartUrl": "https://cpapcompare.com/parts/63468"
+        },
+        {
+          "slot": "heated-tube",
+          "slotLabel": "Heated CPAP tubing / hose",
+          "mpn": "37298",
+          "shortName": "ClimateLineAir 10 Heated Tube",
+          "manufacturer": "ResMed",
+          "unitLabel": "heated tube",
+          "hcpcsCode": "A4604",
+          "cmsFrequency": "1 per 3 months",
+          "rxRequired": false,
+          "lowestItemPriceUsd": 46,
+          "lowestShopName": "1800CPAP",
+          "inStockShopCount": 7,
+          "canonicalPartUrl": "https://cpapcompare.com/parts/37298"
+        },
+        {
+          "slot": "water-chamber",
+          "slotLabel": "Humidifier water chamber",
+          "mpn": "37299",
+          "shortName": "HumidAir 10 Water Tub",
+          "manufacturer": "ResMed",
+          "unitLabel": "water tub",
+          "hcpcsCode": "A7046",
+          "cmsFrequency": "1 per 6 months",
+          "rxRequired": false,
+          "lowestItemPriceUsd": 27.99,
+          "lowestShopName": "1800CPAP",
+          "inStockShopCount": 8,
+          "canonicalPartUrl": "https://cpapcompare.com/parts/37299"
+        },
+        {
+          "slot": "filters",
+          "slotLabel": "Replacement air intake filters",
+          "mpn": "36852",
+          "shortName": "AirSense 10 Filters (12-Pack)",
+          "manufacturer": "ResMed",
+          "unitLabel": "12-pack",
+          "hcpcsCode": "A7038",
+          "cmsFrequency": "2 per 1 month",
+          "rxRequired": false,
+          "lowestItemPriceUsd": 28,
+          "lowestShopName": "CPAPSupplies.com",
+          "inStockShopCount": 6,
+          "canonicalPartUrl": "https://cpapcompare.com/parts/36852"
+        }
+      ],
+      "marketItemFloorTotalUsd": 150.94,
+      "bestSingleShopDeliveredUsd": 157,
+      "bestSingleShopName": "Direct Home Medical",
+      "savingsVsDmeUsd": 133,
+      "netCashAfterHsaUsd": 122.46,
+      "allSelectedNoRx": true,
+      "canonicalCalculatorUrl": "https://cpapcompare.com/cash-pay-vs-insurance?machine=airsense-10&mask=airfit-f20&bill=290"
+    },
+    {
+      "label": "DreamStation + DreamWear Nasal (cushion + headgear + tub + filters)",
+      "machine": {
+        "id": "dreamstation",
+        "label": "Philips Respironics DreamStation",
+        "shortLabel": "DreamStation",
+        "manufacturer": "Philips Respironics",
+        "machineMpn": null,
+        "heatedTubeMpn": null,
+        "stdTubeMpn": null,
+        "waterChamberMpn": "1122520",
+        "filterMpns": [
+          "1122447",
+          "1122519",
+          "1039611"
+        ],
+        "note": "Uses OEM DreamStation water tank (1122520) and ultra-fine/pollen filters (1122447 / 1039611). Works with standard 22mm CPAP hoses."
+      },
+      "mask": {
+        "id": "dreamwear-nasal",
+        "label": "Philips DreamWear Nasal",
+        "shortLabel": "DreamWear Nasal",
+        "manufacturer": "Philips Respironics",
+        "style": "Nasal",
+        "cushionMpn": "1116741",
+        "headgearMpn": "1116751",
+        "completeMaskMpn": "1116700",
+        "altCompleteMaskMpn": "1116681",
+        "cushionHcpcs": "A7032",
+        "maskHcpcs": "A7034"
+      },
+      "dmeBillUsd": 260,
+      "hsaTaxRate": 0.22,
+      "lines": [
+        {
+          "slot": "cushion",
+          "slotLabel": "Replacement mask cushion / pillows",
+          "mpn": "1116741",
+          "shortName": "DreamWear Nasal Cushion (M)",
+          "manufacturer": "Philips Respironics",
+          "unitLabel": "cushion",
+          "hcpcsCode": "A7032",
+          "cmsFrequency": "2 per 1 month",
+          "rxRequired": false,
+          "lowestItemPriceUsd": 30,
+          "lowestShopName": "CPAPX",
+          "inStockShopCount": 5,
+          "canonicalPartUrl": "https://cpapcompare.com/parts/1116741"
+        },
+        {
+          "slot": "headgear",
+          "slotLabel": "Replacement headgear straps",
+          "mpn": "1116751",
+          "shortName": "DreamWear Headgear with Arms",
+          "manufacturer": "Philips Respironics",
+          "unitLabel": "headgear",
+          "hcpcsCode": "A7035",
+          "cmsFrequency": "1 per 6 months",
+          "rxRequired": false,
+          "lowestItemPriceUsd": 35,
+          "lowestShopName": "CPAPX",
+          "inStockShopCount": 4,
+          "canonicalPartUrl": "https://cpapcompare.com/parts/1116751"
+        },
+        {
+          "slot": "water-chamber",
+          "slotLabel": "Humidifier water chamber",
+          "mpn": "1122520",
+          "shortName": "DreamStation Water Chamber",
+          "manufacturer": "Philips Respironics",
+          "unitLabel": "water chamber",
+          "hcpcsCode": "A7046",
+          "cmsFrequency": "1 per 6 months",
+          "rxRequired": false,
+          "lowestItemPriceUsd": 36.48,
+          "lowestShopName": "GreaterMedical.com",
+          "inStockShopCount": 1,
+          "canonicalPartUrl": "https://cpapcompare.com/parts/1122520"
+        },
+        {
+          "slot": "filters",
+          "slotLabel": "Replacement air intake filters",
+          "mpn": "1122447",
+          "shortName": "DreamStation Ultra-Fine Filter",
+          "manufacturer": "Philips Respironics",
+          "unitLabel": "filter",
+          "hcpcsCode": "A7038",
+          "cmsFrequency": "2 per 1 month",
+          "rxRequired": false,
+          "lowestItemPriceUsd": 3.25,
+          "lowestShopName": "CPAPX",
+          "inStockShopCount": 5,
+          "canonicalPartUrl": "https://cpapcompare.com/parts/1122447"
+        }
+      ],
+      "marketItemFloorTotalUsd": 104.73,
+      "bestSingleShopDeliveredUsd": null,
+      "bestSingleShopName": null,
+      "savingsVsDmeUsd": 155.27,
+      "netCashAfterHsaUsd": 81.69,
+      "allSelectedNoRx": true,
+      "canonicalCalculatorUrl": "https://cpapcompare.com/cash-pay-vs-insurance?machine=dreamstation&mask=dreamwear-nasal&bill=260"
+    },
+    {
+      "label": "Luna G3 / G3 X + AirFit N20 (cushion + heated hose + tub + filters)",
+      "machine": {
+        "id": "luna-g3",
+        "label": "React Health Luna G3 / G3 X",
+        "shortLabel": "Luna G3 / G3 X",
+        "manufacturer": "React Health",
+        "machineMpn": "G4600",
+        "heatedTubeMpn": "LG3HT",
+        "stdTubeMpn": null,
+        "waterChamberMpn": "LG34510",
+        "filterMpns": [
+          "LG38008",
+          "LG3F003"
+        ],
+        "note": "Uses Luna G3 heated tubing (LG3HT), water chamber (LG34510), and reusable foam or ultra-fine filters (LG38008 / LG3F003)."
+      },
+      "mask": {
+        "id": "airfit-n20",
+        "label": "ResMed AirFit N20 (Nasal)",
+        "shortLabel": "AirFit N20",
+        "manufacturer": "ResMed",
+        "style": "Nasal",
+        "cushionMpn": "63551",
+        "headgearMpn": "63561",
+        "completeMaskMpn": "63501",
+        "cushionHcpcs": "A7032",
+        "maskHcpcs": "A7034"
+      },
+      "dmeBillUsd": 250,
+      "hsaTaxRate": 0.22,
+      "lines": [
+        {
+          "slot": "cushion",
+          "slotLabel": "Replacement mask cushion / pillows",
+          "mpn": "63551",
+          "shortName": "AirFit N20 Cushion (Medium)",
+          "manufacturer": "ResMed",
+          "unitLabel": "cushion only",
+          "hcpcsCode": "A7032",
+          "cmsFrequency": "2 per 1 month",
+          "rxRequired": false,
+          "lowestItemPriceUsd": 27.95,
+          "lowestShopName": "1800CPAP",
+          "inStockShopCount": 7,
+          "canonicalPartUrl": "https://cpapcompare.com/parts/63551"
+        },
+        {
+          "slot": "heated-tube",
+          "slotLabel": "Heated CPAP tubing / hose",
+          "mpn": "LG3HT",
+          "shortName": "Luna G3 Heated Tubing",
+          "manufacturer": "React Health",
+          "unitLabel": "heated tube",
+          "hcpcsCode": "A4604",
+          "cmsFrequency": "1 per 3 months",
+          "rxRequired": false,
+          "lowestItemPriceUsd": 34,
+          "lowestShopName": "CPAPX",
+          "inStockShopCount": 9,
+          "canonicalPartUrl": "https://cpapcompare.com/parts/LG3HT"
+        },
+        {
+          "slot": "water-chamber",
+          "slotLabel": "Humidifier water chamber",
+          "mpn": "LG34510",
+          "shortName": "Luna G3 Water Chamber",
+          "manufacturer": "React Health",
+          "unitLabel": "water chamber",
+          "hcpcsCode": "A7046",
+          "cmsFrequency": "1 per 6 months",
+          "rxRequired": false,
+          "lowestItemPriceUsd": 22,
+          "lowestShopName": "CPAPX",
+          "inStockShopCount": 4,
+          "canonicalPartUrl": "https://cpapcompare.com/parts/LG34510"
+        },
+        {
+          "slot": "filters",
+          "slotLabel": "Replacement air intake filters",
+          "mpn": "LG38008",
+          "shortName": "Luna G3 Reusable Filter",
+          "manufacturer": "React Health",
+          "unitLabel": "reusable filter",
+          "hcpcsCode": "A7039",
+          "cmsFrequency": "1 per 6 months",
+          "rxRequired": false,
+          "lowestItemPriceUsd": 4.45,
+          "lowestShopName": "Direct Home Medical",
+          "inStockShopCount": 8,
+          "canonicalPartUrl": "https://cpapcompare.com/parts/LG38008"
+        }
+      ],
+      "marketItemFloorTotalUsd": 88.4,
+      "bestSingleShopDeliveredUsd": 109,
+      "bestSingleShopName": "Lofta",
+      "savingsVsDmeUsd": 141,
+      "netCashAfterHsaUsd": 85.02,
+      "allSelectedNoRx": true,
+      "canonicalCalculatorUrl": "https://cpapcompare.com/cash-pay-vs-insurance?machine=luna-g3&mask=airfit-n20&bill=250"
+    },
+    {
+      "label": "F&P SleepStyle + F&P Evora Full (seal + heated hose + tub + filter)",
+      "machine": {
+        "id": "sleepstyle",
+        "label": "Fisher & Paykel SleepStyle",
+        "shortLabel": "F&P SleepStyle",
+        "manufacturer": "Fisher & Paykel",
+        "machineMpn": null,
+        "heatedTubeMpn": "900SPS120",
+        "stdTubeMpn": null,
+        "waterChamberMpn": "900SPS100",
+        "filterMpns": [
+          "900SPS111"
+        ],
+        "note": "Uses F&P ThermoSmart heated tube (900SPS120), SleepStyle water chamber (900SPS100), and intake filter (900SPS111)."
+      },
+      "mask": {
+        "id": "fp-evora-full",
+        "label": "Fisher & Paykel Evora Full",
+        "shortLabel": "F&P Evora Full",
+        "manufacturer": "Fisher & Paykel",
+        "style": "Full Face",
+        "cushionMpn": "400EVF115",
+        "headgearMpn": null,
+        "completeMaskMpn": "EVF1XMLA",
+        "cushionHcpcs": "A7031",
+        "maskHcpcs": "A7030"
+      },
+      "dmeBillUsd": 310,
+      "hsaTaxRate": 0.22,
+      "lines": [
+        {
+          "slot": "cushion",
+          "slotLabel": "Replacement mask cushion / pillows",
+          "mpn": "400EVF115",
+          "shortName": "F&P Evora Full Seal (S/M)",
+          "manufacturer": "Fisher & Paykel",
+          "unitLabel": "cushion seal",
+          "hcpcsCode": "A7031",
+          "cmsFrequency": "1 per 1 month",
+          "rxRequired": false,
+          "lowestItemPriceUsd": 54,
+          "lowestShopName": "CPAPX",
+          "inStockShopCount": 4,
+          "canonicalPartUrl": "https://cpapcompare.com/parts/400EVF115"
+        },
+        {
+          "slot": "heated-tube",
+          "slotLabel": "Heated CPAP tubing / hose",
+          "mpn": "900SPS120",
+          "shortName": "F&P SleepStyle Heated Tube",
+          "manufacturer": "Fisher & Paykel",
+          "unitLabel": "heated tube",
+          "hcpcsCode": "A4604",
+          "cmsFrequency": "1 per 3 months",
+          "rxRequired": false,
+          "lowestItemPriceUsd": 65,
+          "lowestShopName": "Direct Home Medical",
+          "inStockShopCount": 2,
+          "canonicalPartUrl": "https://cpapcompare.com/parts/900SPS120"
+        },
+        {
+          "slot": "water-chamber",
+          "slotLabel": "Humidifier water chamber",
+          "mpn": "900SPS100",
+          "shortName": "F&P SleepStyle Water Chamber",
+          "manufacturer": "Fisher & Paykel",
+          "unitLabel": "water chamber",
+          "hcpcsCode": "A7046",
+          "cmsFrequency": "1 per 6 months",
+          "rxRequired": false,
+          "lowestItemPriceUsd": 39,
+          "lowestShopName": "CPAPSupplies.com",
+          "inStockShopCount": 3,
+          "canonicalPartUrl": "https://cpapcompare.com/parts/900SPS100"
+        },
+        {
+          "slot": "filters",
+          "slotLabel": "Replacement air intake filters",
+          "mpn": "900SPS111",
+          "shortName": "F&P SleepStyle Air Filter (1-Pack)",
+          "manufacturer": "Fisher & Paykel",
+          "unitLabel": "1-pack",
+          "hcpcsCode": "A7038",
+          "cmsFrequency": "2 per 1 month",
+          "rxRequired": false,
+          "lowestItemPriceUsd": 3.95,
+          "lowestShopName": "CPAPX",
+          "inStockShopCount": 8,
+          "canonicalPartUrl": "https://cpapcompare.com/parts/900SPS111"
+        }
+      ],
+      "marketItemFloorTotalUsd": 161.95,
+      "bestSingleShopDeliveredUsd": 161.95,
+      "bestSingleShopName": "Direct Home Medical",
+      "savingsVsDmeUsd": 148.05,
+      "netCashAfterHsaUsd": 126.32,
+      "allSelectedNoRx": true,
+      "canonicalCalculatorUrl": "https://cpapcompare.com/cash-pay-vs-insurance?machine=sleepstyle&mask=fp-evora-full&bill=310"
+    }
+  ]
+}
