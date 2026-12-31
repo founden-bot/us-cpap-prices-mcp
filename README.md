@@ -33,12 +33,14 @@ Endpoint: `https://cpapcompare.com/api/mcp`
 
 ### MCP Discovery Files
 
+- **Official MCP Registry (`v2.1.0`, active)**: `com.cpapcompare/us-cpap-prices@2.1.0`
+- **AI Catalog (ARD 1.0)**: `https://cpapcompare.com/.well-known/ai-catalog.json`
 - **MCP Server Card (2025-12-11 schema)**: `https://cpapcompare.com/.well-known/mcp/server-card.json`
 - **MCP Discovery Manifest**: `https://cpapcompare.com/.well-known/mcp.json`
 - **Personal Agent Protocol (Poppy 1.0)**: `https://cpapcompare.com/.well-known/poppy.json`
 - **A2A Agent Card**: `https://cpapcompare.com/.well-known/agent-card.json`
 
-### Available MCP Tools (15, all `readOnlyHint: true`, keyless)
+### Available MCP Tools (16, all `readOnlyHint: true`, keyless)
 
 1. `match_cpap_supplies_and_prices` - Keyless live US CPAP compatibility & cash-price matcher across ResMed AirSense 11, AirMini, AirSense 10, DreamStation, Luna G3, F&P SleepStyle, and 17 popular masks (machines, complete masks, cushions, headgear, heated/standard hoses, water chambers, filters, and AirMini HumidX). Returns exact OEM MPNs, cross-generation trap warnings, live US prices, active paying US retailer stock (MFI Medical, GreaterMedical.com, Amazon no-RX, Lively HSA), annual cost preview, and 10+ tracked CPAPcompare.com pages.
 4. `calculate_annual_cpap_replacement_cost` - Interactive 12-month Jan 1 DME-vs-cash annual replacement cost calculator for ResMed AirSense 11, AirMini (HumidX F20 vs. standard HumidX), AirSense 10, DreamStation, Luna G3, F&P SleepStyle, and 17 masks. Compares Medicare/DME max schedules (deductible + coinsurance) against practical cash-pay wear and HSA/FSA net savings.
