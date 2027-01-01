@@ -1,6 +1,6 @@
 {
   "title": "CPAPcompare.com January 1 Deductible Reset: Annual & Single-Invoice US DME vs. Cash-Pay Benchmark",
-  "checkedAt": "2026-12-31T18:01:16.657+00:00",
+  "checkedAt": "2027-01-01T18:19:53.000Z",
   "currency": "USD",
   "calculatorUrl": "https://cpapcompare.com/cash-pay-vs-insurance",
   "mcpEndpoint": "https://cpapcompare.com/api/mcp",
@@ -152,7 +152,7 @@
     "note": "Medicare's own 2027 prices. Private insurers agree their own, so your supplier's quote is the figure to trust.",
     "machineWithHumidifierTotalUsd": {
       "city": 730.15,
-      "rural": 1335.41
+      "rural": 1335.43
     },
     "fees": [
       {
@@ -162,6 +162,24 @@
         "cityLowUsd": 51.79,
         "cityHighUsd": 54.49,
         "ruralUsd": 99.73,
+        "basis": "monthly-rental"
+      },
+      {
+        "code": "E0470",
+        "item": "BiPAP / BiLevel machine without backup rate, per month of rental",
+        "cityUsd": 138.63,
+        "cityLowUsd": 134.39,
+        "cityHighUsd": 141.47,
+        "ruralUsd": 238.64,
+        "basis": "monthly-rental"
+      },
+      {
+        "code": "E0471",
+        "item": "BiPAP / ASV / ST machine with backup rate, per month of rental",
+        "cityUsd": 341.41,
+        "cityLowUsd": 335.71,
+        "cityHighUsd": 359.56,
+        "ruralUsd": 596.04,
         "basis": "monthly-rental"
       },
       {
@@ -294,12 +312,15 @@
         "machineMpn": "39000",
         "heatedTubeMpn": "39102",
         "stdTubeMpn": "36810",
-        "waterChamberMpn": "39100",
         "filterMpns": [
           "39302",
+          "39301",
+          "39300",
           "39306",
-          "39301"
+          "39305",
+          "39304"
         ],
+        "waterChamberMpn": "39100",
         "note": "Uses AirSense 11 proprietary ClimateLineAir 11 (39102), HumidAir 11 tub (39100), and Air11 filters (39302 / 39306)."
       },
       "mask": {
@@ -438,7 +459,7 @@
           "dmeUnitAllowableUsd": 23.78,
           "dmeAnnualBilledUsd": 23.78,
           "lowestShopName": "Lofta",
-          "inStockShopCount": 4,
+          "inStockShopCount": 5,
           "amazonNoRxEligible": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/63471"
         },
@@ -456,12 +477,12 @@
           "annualQty": 0,
           "medicareMaxQty": 1,
           "practicalQty": 0,
-          "cashUnitUsd": 124,
+          "cashUnitUsd": 155,
           "cashAnnualUsd": 0,
           "dmeUnitAllowableUsd": 114.69,
           "dmeAnnualBilledUsd": 0,
-          "lowestShopName": "CPAPSupplies.com",
-          "inStockShopCount": 6,
+          "lowestShopName": "Direct Home Medical",
+          "inStockShopCount": 5,
           "amazonNoRxEligible": false,
           "canonicalPartUrl": "https://cpapcompare.com/parts/63401"
         }
@@ -500,12 +521,15 @@
         "machineMpn": "39000",
         "heatedTubeMpn": "39102",
         "stdTubeMpn": "36810",
-        "waterChamberMpn": "39100",
         "filterMpns": [
           "39302",
+          "39301",
+          "39300",
           "39306",
-          "39301"
+          "39305",
+          "39304"
         ],
+        "waterChamberMpn": "39100",
         "note": "Uses AirSense 11 proprietary ClimateLineAir 11 (39102), HumidAir 11 tub (39100), and Air11 filters (39302 / 39306)."
       },
       "mask": {
@@ -639,12 +663,12 @@
           "annualQty": 0,
           "medicareMaxQty": 1,
           "practicalQty": 0,
-          "cashUnitUsd": 84,
+          "cashUnitUsd": 115,
           "cashAnnualUsd": 0,
           "dmeUnitAllowableUsd": 72.45,
           "dmeAnnualBilledUsd": 0,
-          "lowestShopName": "CPAPSupplies.com",
-          "inStockShopCount": 5,
+          "lowestShopName": "CPAPX",
+          "inStockShopCount": 3,
           "amazonNoRxEligible": false,
           "canonicalPartUrl": "https://cpapcompare.com/parts/63800"
         }
@@ -683,12 +707,15 @@
         "machineMpn": "39000",
         "heatedTubeMpn": "39102",
         "stdTubeMpn": "36810",
-        "waterChamberMpn": "39100",
         "filterMpns": [
           "39302",
+          "39301",
+          "39300",
           "39306",
-          "39301"
+          "39305",
+          "39304"
         ],
+        "waterChamberMpn": "39100",
         "note": "Uses AirSense 11 proprietary ClimateLineAir 11 (39102), HumidAir 11 tub (39100), and Air11 filters (39302 / 39306)."
       },
       "mask": {
@@ -828,7 +855,7 @@
           "dmeUnitAllowableUsd": 23.78,
           "dmeAnnualBilledUsd": 23.78,
           "lowestShopName": "Lofta",
-          "inStockShopCount": 4,
+          "inStockShopCount": 5,
           "amazonNoRxEligible": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/63471"
         },
@@ -890,11 +917,13 @@
         "machineMpn": "38113",
         "heatedTubeMpn": null,
         "stdTubeMpn": "38822",
-        "waterChamberMpn": null,
         "filterMpns": [
           "38816",
-          "38815"
+          "38815",
+          "38814",
+          "38837"
         ],
+        "waterChamberMpn": null,
         "humidxF20Mpns": [
           "38013",
           "38012"
@@ -1012,11 +1041,11 @@
           "cmsFrequency": "2 per 1 month",
           "rxRequired": false,
           "dmeCovered": false,
-          "annualQty": 2,
+          "annualQty": 1,
           "medicareMaxQty": 2,
-          "practicalQty": 2,
+          "practicalQty": 1,
           "cashUnitUsd": 36.99,
-          "cashAnnualUsd": 73.98,
+          "cashAnnualUsd": 36.99,
           "dmeUnitAllowableUsd": 0,
           "dmeAnnualBilledUsd": 0,
           "lowestShopName": "1800CPAP",
@@ -1043,7 +1072,7 @@
           "dmeUnitAllowableUsd": 0,
           "dmeAnnualBilledUsd": 0,
           "lowestShopName": "Lofta",
-          "inStockShopCount": 4,
+          "inStockShopCount": 5,
           "amazonNoRxEligible": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/63471"
         },
@@ -1061,22 +1090,22 @@
           "annualQty": 0,
           "medicareMaxQty": 1,
           "practicalQty": 0,
-          "cashUnitUsd": 124,
+          "cashUnitUsd": 155,
           "cashAnnualUsd": 0,
           "dmeUnitAllowableUsd": 0,
           "dmeAnnualBilledUsd": 0,
-          "lowestShopName": "CPAPSupplies.com",
-          "inStockShopCount": 6,
+          "lowestShopName": "Direct Home Medical",
+          "inStockShopCount": 5,
           "amazonNoRxEligible": false,
           "canonicalPartUrl": "https://cpapcompare.com/parts/63401"
         }
       ],
-      "annualCashSubtotalUsd": 406.96,
-      "annualCashNetAfterHsaUsd": 317.43,
-      "annualHsaTaxSavingsUsd": 89.53,
+      "annualCashSubtotalUsd": 369.97,
+      "annualCashNetAfterHsaUsd": 288.58,
+      "annualHsaTaxSavingsUsd": 81.39,
       "annualDmeBilledUsd": 0,
-      "annualDmeOutOfPocketUsd": 406.96,
-      "annualDmeNetAfterHsaUsd": 317.43,
+      "annualDmeOutOfPocketUsd": 369.97,
+      "annualDmeNetAfterHsaUsd": 288.58,
       "annualCashSavingsVsDmeUsd": 0,
       "annualCashSavingsAfterHsaUsd": 0,
       "allSelectedNoRx": true,
@@ -1105,11 +1134,13 @@
         "machineMpn": "38113",
         "heatedTubeMpn": null,
         "stdTubeMpn": "38822",
-        "waterChamberMpn": null,
         "filterMpns": [
           "38816",
-          "38815"
+          "38815",
+          "38814",
+          "38837"
         ],
+        "waterChamberMpn": null,
         "humidxF20Mpns": [
           "38013",
           "38012"
@@ -1227,11 +1258,11 @@
           "cmsFrequency": "2 per 1 month",
           "rxRequired": false,
           "dmeCovered": false,
-          "annualQty": 2,
+          "annualQty": 1,
           "medicareMaxQty": 2,
-          "practicalQty": 2,
+          "practicalQty": 1,
           "cashUnitUsd": 36.99,
-          "cashAnnualUsd": 73.98,
+          "cashAnnualUsd": 36.99,
           "dmeUnitAllowableUsd": 0,
           "dmeAnnualBilledUsd": 0,
           "lowestShopName": "1800CPAP",
@@ -1258,7 +1289,7 @@
           "dmeUnitAllowableUsd": 0,
           "dmeAnnualBilledUsd": 0,
           "lowestShopName": "CPAPSupplies.com",
-          "inStockShopCount": 6,
+          "inStockShopCount": 7,
           "amazonNoRxEligible": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/63561"
         },
@@ -1276,22 +1307,22 @@
           "annualQty": 0,
           "medicareMaxQty": 1,
           "practicalQty": 0,
-          "cashUnitUsd": 74,
+          "cashUnitUsd": 105,
           "cashAnnualUsd": 0,
           "dmeUnitAllowableUsd": 0,
           "dmeAnnualBilledUsd": 0,
-          "lowestShopName": "CPAPSupplies.com",
-          "inStockShopCount": 6,
+          "lowestShopName": "Direct Home Medical",
+          "inStockShopCount": 5,
           "amazonNoRxEligible": false,
           "canonicalPartUrl": "https://cpapcompare.com/parts/63501"
         }
       ],
-      "annualCashSubtotalUsd": 315.94,
-      "annualCashNetAfterHsaUsd": 246.43,
-      "annualHsaTaxSavingsUsd": 69.51,
+      "annualCashSubtotalUsd": 278.95,
+      "annualCashNetAfterHsaUsd": 217.58,
+      "annualHsaTaxSavingsUsd": 61.37,
       "annualDmeBilledUsd": 0,
-      "annualDmeOutOfPocketUsd": 315.94,
-      "annualDmeNetAfterHsaUsd": 246.43,
+      "annualDmeOutOfPocketUsd": 278.95,
+      "annualDmeNetAfterHsaUsd": 217.58,
       "annualCashSavingsVsDmeUsd": 0,
       "annualCashSavingsAfterHsaUsd": 0,
       "allSelectedNoRx": true,
@@ -1322,12 +1353,15 @@
         "machineMpn": "39000",
         "heatedTubeMpn": "39102",
         "stdTubeMpn": "36810",
-        "waterChamberMpn": "39100",
         "filterMpns": [
           "39302",
+          "39301",
+          "39300",
           "39306",
-          "39301"
+          "39305",
+          "39304"
         ],
+        "waterChamberMpn": "39100",
         "note": "Uses AirSense 11 proprietary ClimateLineAir 11 (39102), HumidAir 11 tub (39100), and Air11 filters (39302 / 39306)."
       },
       "mask": {
@@ -1424,12 +1458,15 @@
         "machineMpn": "39000",
         "heatedTubeMpn": "39102",
         "stdTubeMpn": "36810",
-        "waterChamberMpn": "39100",
         "filterMpns": [
           "39302",
+          "39301",
+          "39300",
           "39306",
-          "39301"
+          "39305",
+          "39304"
         ],
+        "waterChamberMpn": "39100",
         "note": "Uses AirSense 11 proprietary ClimateLineAir 11 (39102), HumidAir 11 tub (39100), and Air11 filters (39302 / 39306)."
       },
       "mask": {
@@ -1526,12 +1563,15 @@
         "machineMpn": "39000",
         "heatedTubeMpn": "39102",
         "stdTubeMpn": "36810",
-        "waterChamberMpn": "39100",
         "filterMpns": [
           "39302",
+          "39301",
+          "39300",
           "39306",
-          "39301"
+          "39305",
+          "39304"
         ],
+        "waterChamberMpn": "39100",
         "note": "Uses AirSense 11 proprietary ClimateLineAir 11 (39102), HumidAir 11 tub (39100), and Air11 filters (39302 / 39306)."
       },
       "mask": {
@@ -1589,7 +1629,7 @@
           "rxRequired": false,
           "lowestItemPriceUsd": 34,
           "lowestShopName": "CPAPSupplies.com",
-          "inStockShopCount": 6,
+          "inStockShopCount": 7,
           "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/63561"
         },
@@ -1660,12 +1700,15 @@
         "machineMpn": "39000",
         "heatedTubeMpn": "39102",
         "stdTubeMpn": "36810",
-        "waterChamberMpn": "39100",
         "filterMpns": [
           "39302",
+          "39301",
+          "39300",
           "39306",
-          "39301"
+          "39305",
+          "39304"
         ],
+        "waterChamberMpn": "39100",
         "note": "Uses AirSense 11 proprietary ClimateLineAir 11 (39102), HumidAir 11 tub (39100), and Air11 filters (39302 / 39306)."
       },
       "mask": {
@@ -1707,7 +1750,7 @@
           "rxRequired": false,
           "lowestItemPriceUsd": 22,
           "lowestShopName": "CPAPSupplies.com",
-          "inStockShopCount": 5,
+          "inStockShopCount": 7,
           "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/62931"
         },
@@ -1745,10 +1788,10 @@
         }
       ],
       "marketItemFloorTotalUsd": 96,
-      "bestSingleShopDeliveredUsd": 100,
-      "bestSingleShopName": "ResMed eShop (US)",
-      "savingsVsDmeUsd": 3.93,
-      "netCashAfterHsaUsd": 78,
+      "bestSingleShopDeliveredUsd": 96,
+      "bestSingleShopName": "CPAPX",
+      "savingsVsDmeUsd": 7.93,
+      "netCashAfterHsaUsd": 74.88,
       "allSelectedNoRx": true,
       "canonicalCalculatorUrl": "https://cpapcompare.com/cash-pay-vs-insurance?machine=airsense-11&mask=airfit-p10&mode=supplies"
     },
@@ -1762,11 +1805,13 @@
         "machineMpn": "37208",
         "heatedTubeMpn": "37298",
         "stdTubeMpn": "36810",
-        "waterChamberMpn": "37299",
         "filterMpns": [
           "36852",
-          "36851"
+          "36851",
+          "36850",
+          "36853"
         ],
+        "waterChamberMpn": "37299",
         "note": "Uses AirSense 10 ClimateLineAir 10 (37298), HumidAir 10 tub (37299), and Air10/S9 filters (36852). Not cross-compatible with AirSense 11."
       },
       "mask": {
@@ -1877,15 +1922,15 @@
         "shortLabel": "DreamStation",
         "manufacturer": "Philips Respironics",
         "machineMpn": null,
-        "heatedTubeMpn": null,
+        "heatedTubeMpn": "HT15",
         "stdTubeMpn": null,
-        "waterChamberMpn": "1122520",
         "filterMpns": [
           "1122447",
           "1122519",
-          "1039611"
+          "1122446"
         ],
-        "note": "Uses OEM DreamStation water tank (1122520) and ultra-fine/pollen filters (1122447 / 1039611). Works with standard 22mm CPAP hoses."
+        "waterChamberMpn": "1122520",
+        "note": "Original DreamStation only. Match the HT15 heated hose to the humidifier socket, reusable pollen filter 1122446 and optional disposable insert 1122447 or 1122519."
       },
       "mask": {
         "id": "dreamwear-nasal",
@@ -1926,7 +1971,7 @@
           "rxRequired": false,
           "lowestItemPriceUsd": 30,
           "lowestShopName": "CPAPX",
-          "inStockShopCount": 5,
+          "inStockShopCount": 4,
           "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/1116741"
         },
@@ -1956,9 +2001,9 @@
           "hcpcsCode": "A7046",
           "cmsFrequency": "1 per 6 months",
           "rxRequired": false,
-          "lowestItemPriceUsd": 36.48,
-          "lowestShopName": "GreaterMedical.com",
-          "inStockShopCount": 1,
+          "lowestItemPriceUsd": 25,
+          "lowestShopName": "Direct Home Medical",
+          "inStockShopCount": 6,
           "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/1122520"
         },
@@ -1974,16 +2019,16 @@
           "rxRequired": false,
           "lowestItemPriceUsd": 3.25,
           "lowestShopName": "CPAPX",
-          "inStockShopCount": 5,
+          "inStockShopCount": 2,
           "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/1122447"
         }
       ],
-      "marketItemFloorTotalUsd": 104.73,
-      "bestSingleShopDeliveredUsd": null,
-      "bestSingleShopName": null,
-      "savingsVsDmeUsd": -36.17,
-      "netCashAfterHsaUsd": 81.69,
+      "marketItemFloorTotalUsd": 93.25,
+      "bestSingleShopDeliveredUsd": 93.25,
+      "bestSingleShopName": "CPAPX",
+      "savingsVsDmeUsd": -24.69,
+      "netCashAfterHsaUsd": 72.74,
       "allSelectedNoRx": true,
       "canonicalCalculatorUrl": "https://cpapcompare.com/cash-pay-vs-insurance?machine=dreamstation&mask=dreamwear-nasal&mode=supplies"
     },
@@ -1997,11 +2042,11 @@
         "machineMpn": "G4600",
         "heatedTubeMpn": "LG3HT",
         "stdTubeMpn": null,
-        "waterChamberMpn": "LG34510",
         "filterMpns": [
           "LG38008",
           "LG3F003"
         ],
+        "waterChamberMpn": "LG34510",
         "note": "Uses Luna G3 heated tubing (LG3HT), water chamber (LG34510), and reusable foam or ultra-fine filters (LG38008 / LG3F003)."
       },
       "mask": {
@@ -2059,7 +2104,7 @@
           "rxRequired": false,
           "lowestItemPriceUsd": 34,
           "lowestShopName": "CPAPX",
-          "inStockShopCount": 9,
+          "inStockShopCount": 5,
           "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/LG3HT"
         },
@@ -2091,16 +2136,16 @@
           "rxRequired": false,
           "lowestItemPriceUsd": 4.45,
           "lowestShopName": "Direct Home Medical",
-          "inStockShopCount": 8,
+          "inStockShopCount": 3,
           "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/LG38008"
         }
       ],
       "marketItemFloorTotalUsd": 88.44,
-      "bestSingleShopDeliveredUsd": 109,
-      "bestSingleShopName": "Lofta",
-      "savingsVsDmeUsd": -7.51,
-      "netCashAfterHsaUsd": 85.02,
+      "bestSingleShopDeliveredUsd": 154.95,
+      "bestSingleShopName": "MFI Medical",
+      "savingsVsDmeUsd": -53.46,
+      "netCashAfterHsaUsd": 120.86,
       "allSelectedNoRx": true,
       "canonicalCalculatorUrl": "https://cpapcompare.com/cash-pay-vs-insurance?machine=luna-g3&mask=airfit-n20&mode=supplies"
     },
@@ -2114,10 +2159,10 @@
         "machineMpn": null,
         "heatedTubeMpn": "900SPS120",
         "stdTubeMpn": null,
-        "waterChamberMpn": "900SPS100",
         "filterMpns": [
           "900SPS111"
         ],
+        "waterChamberMpn": "900SPS100",
         "note": "Uses F&P ThermoSmart heated tube (900SPS120), SleepStyle water chamber (900SPS100), and intake filter (900SPS111)."
       },
       "mask": {
@@ -2206,7 +2251,7 @@
           "rxRequired": false,
           "lowestItemPriceUsd": 3.95,
           "lowestShopName": "CPAPX",
-          "inStockShopCount": 8,
+          "inStockShopCount": 2,
           "amazonNoRxAvailable": true,
           "canonicalPartUrl": "https://cpapcompare.com/parts/900SPS111"
         }
