@@ -4,6 +4,20 @@ Open data and a remote Model Context Protocol (MCP) server from **[CPAPcompare.c
 
 The files in this repository are snapshots. Check the observation dates and use the [live offer feed](https://cpapcompare.com/offers.json) for current stock and prices. Machine power draw and runtime are planning estimates.
 
+## January 2027 Deductible Reset: Medicare DMEPOS vs. Cash-Pay & HSA/FSA
+
+Verified live on 2027-01-01 beside official CMS January 2027 DMEPOS fees (`DMEPOS27_JAN`, read 2026-12-31). Interactive calculator: [https://cpapcompare.com/cash-pay-vs-insurance](https://cpapcompare.com/cash-pay-vs-insurance) · HCPCS code lookup: [https://cpapcompare.com/hcpcs-codes](https://cpapcompare.com/hcpcs-codes) · HSA/FSA guide: [https://cpapcompare.com/hsa-fsa-cpap](https://cpapcompare.com/hsa-fsa-cpap) · CSV: [`data/january-2027-dme-vs-cash-hsa.csv`](data/january-2027-dme-vs-cash-hsa.csv).
+
+| Setup (Single Resupply Box) | Exact OEM MPNs (HCPCS) | 2027 Medicare City / Rural | Live US Cash Floor | Net After 22% HSA/FSA |
+| --- | --- | --- | --- | --- |
+| AirSense 11 + AirFit F20 (cushion + heated hose + filters) | `63468` (A7031), `39102` (A4604), `39302` (A7038) | $127.65 / $197.97 | $123.99 | $96.71 |
+| AirSense 11 + AirFit N30i (cushion + heated hose + filters) | `63811` (A7032), `39102` (A4604), `39302` (A7038) | $108.43 / $168.81 | $108.00 | $84.24 |
+| AirSense 11 + AirFit N20 (cushion + headgear + heated hose + tub + filters) | `63551` (A7032), `63561` (A7035), `39102` (A4604), `39100` (A7046), `39302` (A7038) | $149.70 / $228.96 | $164.99 | $128.69 |
+| AirSense 11 + AirFit P10 (pillow + heated hose + filters) | `62931` (A7033), `39102` (A4604), `39302` (A7038) | $103.93 / $158.72 | $96.00 | $74.88 |
+| AirSense 10 + AirFit F20 (cushion + heated hose + tub + filters) | `63468` (A7031), `37298` (A4604), `37299` (A7046), `36852` (A7038) | $145.14 / $219.83 | $151.98 | $118.54 |
+| DreamStation + DreamWear Nasal (cushion + headgear + tub + filters) | `1116741` (A7032), `1116751` (A7035), `1122520` (A7046), `1122447` (A7038) | $68.56 / $104.21 | $93.25 | $72.73 |
+
+Note: Individual replacement supplies (cushions, pillows, headgear, tubing, water chambers, filters) ship cash-pay in the US with no prescription required under FDA 21 CFR 868.5905. Private insurers negotiate separate DME rates from Medicare.
 ## Live Tools on CPAPcompare.com
 
 - **Zepbound vs. CPAP Yearly Cash Cost Comparison (2027)**: [https://cpapcompare.com/zepbound-vs-cpap](https://cpapcompare.com/zepbound-vs-cpap) - Compare live US out-of-pocket cash cost of a CPAP machine, mask, and annual supplies (~$1,397 Year 1 / ~$394 after) against Eli Lilly's Zepbound KwikPen self-pay schedule ($5,637 Year 1 / $5,837 after; 3-year $2,185 vs. $17,311), plus FDA SURMOUNT-OSA 52-week trial results and HSA/FSA rules.
