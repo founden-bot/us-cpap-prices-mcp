@@ -208,7 +208,7 @@
       "bodyAndSizeClue": "Low-profile white/light-gray modular unit where the humidifier latches onto the back/side.",
       "waterTubClue": "Clear rectangular water chamber (1122520) sitting inside a flip-top hinged lid.",
       "refStickerLocation": "Underside of the blower unit (separate the humidifier if attached) showing REF and SN.",
-      "powerBrickClue": "80W 12V AC brick or 12V Shielded DC Cord (MPN 1099011).",
+      "powerBrickClue": "80W 12V AC brick or 12V Shielded DC Cord (MPN 1120746).",
       "compatibleSupplyMpns": {
         "waterChamber": [
           "1122520"
@@ -221,7 +221,7 @@
           "622017"
         ],
         "powerDc": [
-          "1099011"
+          "1120746"
         ]
       },
       "lookAlikeTrap": "DreamStation uses a two-stage filter setup: a dark blue reusable pollen filter (1122446) clipped onto a light-blue disposable ultra-fine filter (1122447/1122519).",
@@ -261,12 +261,8 @@
       "bodyAndSizeClue": "Baseball-sized round white travel puck (3.6 inches wide, 0.48 lb) with a standard 22mm hose port.",
       "waterTubClue": "No water chamber. Uses optional inline AirMist HME cartridges.",
       "refStickerLocation": "Bottom label showing REF (506001) and SN.",
-      "powerBrickClue": "Compact 40W AC brick or Transcend PowerAway P8 travel battery (MPN 505001).",
-      "compatibleSupplyMpns": {
-        "powerDc": [
-          "505001"
-        ]
-      },
+      "powerBrickClue": "Compact 40W AC brick or Transcend PowerAway travel battery (MPN 505001).",
+      "compatibleSupplyMpns": {},
       "lookAlikeTrap": "Unlike ResMed AirMini, Transcend Micro accepts any standard 22mm CPAP hose and mask directly without a proprietary mask connector.",
       "machineUrl": "https://cpapcompare.com/parts/506001"
     }
@@ -287,7 +283,7 @@
         "M": "63551",
         "L": "63552"
       },
-      "trackedSizesNote": "All 3 US sizes (S: 63550, M: 63551, L: 63552) plus Standard headgear (63561) tracked live.",
+      "trackedSizesNote": "Check the size on the cushion or the part number on the packet.",
       "headgearMpn": "63561",
       "completeMaskMpn": "63501",
       "airMiniCompatible": true,
@@ -314,7 +310,7 @@
         "M": "63468",
         "L": "63469"
       },
-      "trackedSizesNote": "All 3 US silicone sizes (S: 63467, M: 63468, L: 63469), headgear (63471), and QuietAir elbow (63494) tracked live.",
+      "trackedSizesNote": "Check the size on the cushion or the part number on the packet.",
       "headgearMpn": "63471",
       "elbowMpn": "63494",
       "completeMaskMpn": "63401",
@@ -342,7 +338,7 @@
         "M": "63029",
         "L": "63030"
       },
-      "trackedSizesNote": "All 3 US memory foam sizes (S: 63028, M: 63029, L: 63030) plus shared F20 headgear (63471) and elbow (63494) tracked live.",
+      "trackedSizesNote": "Check the size on the cushion or the part number on the packet.",
       "headgearMpn": "63471",
       "elbowMpn": "63494",
       "completeMaskMpn": "63000",
@@ -366,14 +362,18 @@
       "sizeMarkingLocation": "Right side of the elbow port on the silicone cushion.",
       "sizeCodesNote": "Molded size letter on the cushion: M (Medium), SW (Small Wide), or L (Large).",
       "cushionMpnsBySize": {
-        "M": "64628"
+        "SW": "64627",
+        "M": "64628",
+        "L": "64629"
       },
-      "trackedSizesNote": "Medium cushion (64628) and Medium complete mask (64601) are tracked live. If your cushion is stamped SW or L, verify that exact size SKU before ordering.",
+      "trackedSizesNote": "Check the size on the cushion or the part number on the packet.",
       "completeMaskMpn": "64601",
       "airMiniCompatible": false,
       "lookAlikeTrap": "Unlike AirFit F20 (rigid shell over nose bridge) and AirFit F30i (hose on top of head), F40 is soft all-silicone under the nose with a front hose.",
       "cushionUrlsBySize": {
-        "M": "https://cpapcompare.com/parts/64628"
+        "SW": "https://cpapcompare.com/parts/64627",
+        "M": "https://cpapcompare.com/parts/64628",
+        "L": "https://cpapcompare.com/parts/64629"
       },
       "completeMaskUrl": "https://cpapcompare.com/parts/64601"
     },
@@ -386,18 +386,20 @@
       "magneticClips": false,
       "visualSignature": "Minimalist dual silicone nasal pillows that sit inside nostrils, lightweight rigid center frame with woven mesh vent, thin split-back elastic QuickFit strap (blue/gray or pink/gray), no clips.",
       "sizeMarkingLocation": "Underside of the silicone pillows near the frame snap, PLUS color-coded inner silicone rim.",
-      "sizeCodesNote": "Color-coded AND letter-stamped: Clear + S = Small (62931), Gray + M = Medium (62932), Blue + L = Large (62933).",
+      "sizeCodesNote": "Pink + XS = Extra Small (62930), Clear + S = Small (62931), Gray + M = Medium (62932), Blue + L = Large (62933).",
       "cushionMpnsBySize": {
+        "XS": "62930",
         "S": "62931",
         "M": "62932",
         "L": "62933"
       },
-      "trackedSizesNote": "All 3 US pillow sizes (S/Clear: 62931, M/Gray: 62932, L/Blue: 62933) and QuickFit headgear (62935) tracked live.",
+      "trackedSizesNote": "Check the size on the cushion or the part number on the packet.",
       "headgearMpn": "62935",
       "completeMaskMpn": "62900",
       "airMiniCompatible": true,
       "lookAlikeTrap": "For AirMini, a standard AirFit P10 mask (62900) does NOT connect directly; AirMini requires the dedicated AirFit P10 for AirMini Mask Pack (38824).",
       "cushionUrlsBySize": {
+        "XS": "https://cpapcompare.com/parts/62930",
         "S": "https://cpapcompare.com/parts/62931",
         "M": "https://cpapcompare.com/parts/62932",
         "L": "https://cpapcompare.com/parts/62933"
@@ -415,14 +417,20 @@
       "sizeMarkingLocation": "Front center of the silicone nasal cradle cushion; frame size (Standard or Small) is molded on the back of the top conduit.",
       "sizeCodesNote": "Stamped S, M, SW (Small Wide), or W (Wide). Frame is shared across AirFit N30i, AirTouch N30i, and AirFit P30i cushions.",
       "cushionMpnsBySize": {
-        "M": "63811"
+        "S": "63813",
+        "M": "63811",
+        "SW": "63810",
+        "W": "63812"
       },
-      "trackedSizesNote": "Medium silicone cradle (63811) and Standard Starter Pack (63800) are tracked live. Confirm the letter on the front of your cushion before ordering if you wear S, SW, or W.",
+      "trackedSizesNote": "Check the size on the cushion or the part number on the packet.",
       "completeMaskMpn": "63800",
       "airMiniCompatible": false,
       "lookAlikeTrap": "Looks very similar to Philips DreamWear Nasal. Check the side frame: ResMed N30i has ribbed/accordion silicone cheeks and 'ResMed' on the top elbow; DreamWear has smooth hollow silicone cheeks.",
       "cushionUrlsBySize": {
-        "M": "https://cpapcompare.com/parts/63811"
+        "S": "https://cpapcompare.com/parts/63813",
+        "M": "https://cpapcompare.com/parts/63811",
+        "SW": "https://cpapcompare.com/parts/63810",
+        "W": "https://cpapcompare.com/parts/63812"
       },
       "completeMaskUrl": "https://cpapcompare.com/parts/63800"
     },
@@ -437,14 +445,18 @@
       "sizeMarkingLocation": "Front/bottom tab of the cushion housing (and Standard/Small on the top conduit).",
       "sizeCodesNote": "Stamped SW (Small Wide), M (Medium), or L (Large). Cushions click into any ResMed N30i/P30i frame.",
       "cushionMpnsBySize": {
-        "M": "62331"
+        "SW": "62330",
+        "M": "62331",
+        "L": "62332"
       },
-      "trackedSizesNote": "Medium ComfiSoft cushion (62331) and Starter Pack (62300) are tracked live. Verify SW vs M vs L on your cushion tab before ordering.",
+      "trackedSizesNote": "Check the size on the cushion or the part number on the packet.",
       "completeMaskMpn": "62300",
       "airMiniCompatible": false,
       "lookAlikeTrap": "AirTouch N30i has fabric wrapping on the cushion itself; AirFit N30i has bare clear silicone.",
       "cushionUrlsBySize": {
-        "M": "https://cpapcompare.com/parts/62331"
+        "SW": "https://cpapcompare.com/parts/62330",
+        "M": "https://cpapcompare.com/parts/62331",
+        "L": "https://cpapcompare.com/parts/62332"
       },
       "completeMaskUrl": "https://cpapcompare.com/parts/62300"
     },
@@ -459,14 +471,18 @@
       "sizeMarkingLocation": "Front/bottom base of the nasal pillows assembly.",
       "sizeCodesNote": "Stamped S, M, or L. Fits the same ResMed frame as AirFit N30i and AirTouch N30i.",
       "cushionMpnsBySize": {
-        "M": "63862"
+        "S": "63861",
+        "M": "63862",
+        "L": "63863"
       },
-      "trackedSizesNote": "Medium pillow cushion (63862) and Starter Pack (63850) are tracked live. Check S vs M vs L on your pillow base first.",
+      "trackedSizesNote": "Check the size on the cushion or the part number on the packet.",
       "completeMaskMpn": "63850",
       "airMiniCompatible": false,
       "lookAlikeTrap": "ResMed P30i pillows do NOT snap into a Philips DreamWear frame even though both put the hose on top of your head.",
       "cushionUrlsBySize": {
-        "M": "https://cpapcompare.com/parts/63862"
+        "S": "https://cpapcompare.com/parts/63861",
+        "M": "https://cpapcompare.com/parts/63862",
+        "L": "https://cpapcompare.com/parts/63863"
       },
       "completeMaskUrl": "https://cpapcompare.com/parts/63850"
     },
@@ -481,14 +497,20 @@
       "sizeMarkingLocation": "Front/lower edge of the full-face silicone cushion.",
       "sizeCodesNote": "Stamped S, M, SW (Small Wide), or W (Wide). Uses magnetic clips on the lower straps.",
       "cushionMpnsBySize": {
-        "M": "63351"
+        "S": "63350",
+        "M": "63351",
+        "SW": "63352",
+        "W": "63353"
       },
-      "trackedSizesNote": "Medium cushion (63351) and Medium complete mask (63334) are tracked live. Confirm S/M/SW/W on your cushion before ordering.",
+      "trackedSizesNote": "Check the size on the cushion or the part number on the packet.",
       "completeMaskMpn": "63334",
       "airMiniCompatible": false,
       "lookAlikeTrap": "Looks similar to Philips DreamWear Full Face. ResMed F30i has accordion-ribbed cheek tubes and 'ResMed' molded on the top elbow.",
       "cushionUrlsBySize": {
-        "M": "https://cpapcompare.com/parts/63351"
+        "S": "https://cpapcompare.com/parts/63350",
+        "M": "https://cpapcompare.com/parts/63351",
+        "SW": "https://cpapcompare.com/parts/63352",
+        "W": "https://cpapcompare.com/parts/63353"
       },
       "completeMaskUrl": "https://cpapcompare.com/parts/63334"
     },
@@ -503,16 +525,22 @@
       "sizeMarkingLocation": "Printed or molded on the front/side base of the clear silicone cushion.",
       "sizeCodesNote": "Marked S, M, MW (Medium Wide), or L. All DreamWear cushions (Nasal, Pillow, Full Face) snap into the same DreamWear frame (1116746).",
       "cushionMpnsBySize": {
-        "M": "1116741"
+        "S": "1116740",
+        "M": "1116741",
+        "MW": "1116743",
+        "L": "1116742"
       },
-      "trackedSizesNote": "Medium nasal cushion (1116741), Medium frame (1116746), nasal/pillow headgear (1116751), and FitPack (1116700) tracked live.",
+      "trackedSizesNote": "Check the size on the cushion or the part number on the packet.",
       "headgearMpn": "1116751",
       "frameMpn": "1116746",
       "completeMaskMpn": "1116700",
       "airMiniCompatible": false,
       "lookAlikeTrap": "Smooth silicone frame = Philips DreamWear. Corrugated/ribbed cheek frame = ResMed N30i. Cushions are NOT interchangeable between brands.",
       "cushionUrlsBySize": {
-        "M": "https://cpapcompare.com/parts/1116741"
+        "S": "https://cpapcompare.com/parts/1116740",
+        "M": "https://cpapcompare.com/parts/1116741",
+        "MW": "https://cpapcompare.com/parts/1116743",
+        "L": "https://cpapcompare.com/parts/1116742"
       },
       "completeMaskUrl": "https://cpapcompare.com/parts/1116700"
     },
@@ -527,16 +555,22 @@
       "sizeMarkingLocation": "Front/side base of the silicone pillow cushion.",
       "sizeCodesNote": "Marked S, M, MW (Medium Wide), or L. Uses DreamWear nasal/pillow headgear with arms (1116751).",
       "cushionMpnsBySize": {
-        "M": "1146473"
+        "S": "1146472",
+        "M": "1146473",
+        "MW": "1146475",
+        "L": "1146474"
       },
-      "trackedSizesNote": "Medium silicone pillows (1146473), Medium frame (1116746), and headgear (1116751) tracked live.",
+      "trackedSizesNote": "Check the size on the cushion or the part number on the packet.",
       "headgearMpn": "1116751",
       "frameMpn": "1116746",
       "completeMaskMpn": "1146411",
       "airMiniCompatible": false,
       "lookAlikeTrap": "DreamWear Pillows have two distinct cones for the nostrils; DreamWear Nasal has one open cradle slot under the nose.",
       "cushionUrlsBySize": {
-        "M": "https://cpapcompare.com/parts/1146473"
+        "S": "https://cpapcompare.com/parts/1146472",
+        "M": "https://cpapcompare.com/parts/1146473",
+        "MW": "https://cpapcompare.com/parts/1146475",
+        "L": "https://cpapcompare.com/parts/1146474"
       },
       "completeMaskUrl": "https://cpapcompare.com/parts/1146411"
     },
@@ -551,16 +585,22 @@
       "sizeMarkingLocation": "Printed or molded on the front/side edge of the full-face cushion.",
       "sizeCodesNote": "Marked S, M, MW (Medium Wide), or L. Requires the 4-point DreamWear Full Face headgear with magnetic clips (1133450), NOT the 2-point nasal strap.",
       "cushionMpnsBySize": {
-        "M": "1133431"
+        "S": "1133430",
+        "M": "1133431",
+        "MW": "1133433",
+        "L": "1133432"
       },
-      "trackedSizesNote": "Medium cushion (1133431), Full Face magnetic headgear (1133450), Medium frame (1116746), and FitPack (1133400) tracked live.",
+      "trackedSizesNote": "Check the size on the cushion or the part number on the packet.",
       "headgearMpn": "1133450",
       "frameMpn": "1116746",
       "completeMaskMpn": "1133400",
       "airMiniCompatible": false,
       "lookAlikeTrap": "DreamWear Full Face requires its own 4-strap magnetic headgear (1133450) even though it shares the same silicone frame (1116746) as DreamWear Nasal.",
       "cushionUrlsBySize": {
-        "M": "https://cpapcompare.com/parts/1133431"
+        "S": "https://cpapcompare.com/parts/1133430",
+        "M": "https://cpapcompare.com/parts/1133431",
+        "MW": "https://cpapcompare.com/parts/1133433",
+        "L": "https://cpapcompare.com/parts/1133432"
       },
       "completeMaskUrl": "https://cpapcompare.com/parts/1133400"
     },
@@ -575,14 +615,20 @@
       "sizeMarkingLocation": "Stamped on the side/base of the silicone cushion.",
       "sizeCodesNote": "Marked S, M, L, or W (Wide for nasal).",
       "cushionMpnsBySize": {
-        "M": "400SLN116"
+        "S": "400SLN115",
+        "M": "400SLN116",
+        "L": "400SLN117",
+        "W": "400SLN118"
       },
-      "trackedSizesNote": "Medium Solo nasal cushion (400SLN116) and Medium complete mask (SLN1MA) tracked live.",
+      "trackedSizesNote": "Check the size on the cushion or the part number on the packet.",
       "completeMaskMpn": "SLN1MA",
       "airMiniCompatible": false,
       "lookAlikeTrap": "No Velcro tabs on the headgear is the unmistakable signature of F&P Solo.",
       "cushionUrlsBySize": {
-        "M": "https://cpapcompare.com/parts/400SLN116"
+        "S": "https://cpapcompare.com/parts/400SLN115",
+        "M": "https://cpapcompare.com/parts/400SLN116",
+        "L": "https://cpapcompare.com/parts/400SLN117",
+        "W": "https://cpapcompare.com/parts/400SLN118"
       },
       "completeMaskUrl": "https://cpapcompare.com/parts/SLN1MA"
     },
@@ -597,14 +643,18 @@
       "sizeMarkingLocation": "Stamped on the side/base of the silicone seal.",
       "sizeCodesNote": "Marked XS (Extra Small), S-M (Small-Medium), or L (Large).",
       "cushionMpnsBySize": {
-        "S-M": "400EVF115"
+        "XS": "400EVF114",
+        "S-M": "400EVF115",
+        "L": "400EVF116"
       },
-      "trackedSizesNote": "Small-Medium seal (400EVF115) and multi-size Fit Pack (EVF1XMLA) tracked live.",
+      "trackedSizesNote": "Check the size on the cushion or the part number on the packet.",
       "completeMaskMpn": "EVF1XMLA",
       "airMiniCompatible": false,
       "lookAlikeTrap": "Uses plastic snap clips (no magnets) and an S-M combined size, unlike ResMed F40 which has magnetic clips.",
       "cushionUrlsBySize": {
-        "S-M": "https://cpapcompare.com/parts/400EVF115"
+        "XS": "https://cpapcompare.com/parts/400EVF114",
+        "S-M": "https://cpapcompare.com/parts/400EVF115",
+        "L": "https://cpapcompare.com/parts/400EVF116"
       },
       "completeMaskUrl": "https://cpapcompare.com/parts/EVF1XMLA"
     },
@@ -619,14 +669,18 @@
       "sizeMarkingLocation": "Clearly molded on the side of the RollFit XT silicone seal.",
       "sizeCodesNote": "Marked S (Small), M (Medium), or L (Large).",
       "cushionMpnsBySize": {
-        "M": "400VIT115"
+        "S": "400VIT114",
+        "M": "400VIT115",
+        "L": "400VIT116"
       },
-      "trackedSizesNote": "Medium Vitera seal (400VIT115) and multi-size Fit Pack (VIT1SMLA) tracked live.",
+      "trackedSizesNote": "Check the size on the cushion or the part number on the packet.",
       "completeMaskMpn": "VIT1SMLA",
       "airMiniCompatible": false,
       "lookAlikeTrap": "Has a forehead stability bar and non-magnetic clips, distinguishing it from ResMed AirFit F20 (no forehead bar, magnetic clips).",
       "cushionUrlsBySize": {
-        "M": "https://cpapcompare.com/parts/400VIT115"
+        "S": "https://cpapcompare.com/parts/400VIT114",
+        "M": "https://cpapcompare.com/parts/400VIT115",
+        "L": "https://cpapcompare.com/parts/400VIT116"
       },
       "completeMaskUrl": "https://cpapcompare.com/parts/VIT1SMLA"
     },

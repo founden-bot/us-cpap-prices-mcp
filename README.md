@@ -1,8 +1,8 @@
 # US CPAP Cash-Pay Prices, Visual Part Identifier, Battery Runtime, Shipping Cutoffs & MCP Server
 
-Open dataset and remote Model Context Protocol (MCP) server published by **[CPAPcompare.com](https://cpapcompare.com)** covering **118 verified OEM CPAP part numbers (MPNs)** across **7 brands** (ResMed, Philips Respironics DreamWear, Fisher & Paykel, React Health Luna G3/G3 X, Transcend Micro, Medistrom, and Zopec) and **9 authorized US online CPAP retailers** (**515 live offers**).
+Open data and a remote Model Context Protocol (MCP) server from **[CPAPcompare.com](https://cpapcompare.com)** for comparing US cash prices, identifying replacement parts and estimating CPAP battery life.
 
-All prices, pack sizes, visual mask/machine marking guides, CPAP watt-draw curves, FAA carry-on battery limits, return policies, FDA prescription rules, and overnight shipping cutoffs are verified directly against primary retailer pages and official OEM documentation.
+The files in this repository are snapshots. Check the observation dates and use the [live offer feed](https://cpapcompare.com/offers.json) for current stock and prices. Machine power draw and runtime are planning estimates.
 
 ## Live Tools on CPAPcompare.com
 
@@ -10,7 +10,9 @@ All prices, pack sizes, visual mask/machine marking guides, CPAP watt-draw curve
 - **AirSense 11 & 10 Replacement Kit vs. Individual Parts**: [https://cpapcompare.com/kit-vs-parts](https://cpapcompare.com/kit-vs-parts) - Identify which items in a 6-filter or 12-filter AirSense supply kit duplicate spares you already own and compare delivered US ground prices for only the missing OEM parts ([checklist](kit-vs-parts-checklist.md)).
 - **Buy Once vs. Auto-Ship Comparison**: [https://cpapcompare.com/buy-once](https://cpapcompare.com/buy-once) - Compare one-time purchase totals against recurring refill prices for the exact same part, size, and pack.
 - **CPAP Part Identifier (Photo or Visual Clues, No Part Number Needed)**: [https://cpapcompare.com/identify-part](https://cpapcompare.com/identify-part) - Identify the exact replacement OEM cushion, headgear, water tub, filter, heated hose, or AirMini part from what you can see on equipment in hand (upload 1-2 photos read in memory only, or use instant step-by-step visual clues), with honest uncertainty checks and live in-stock US offers.
-- **CPAP Battery Runtime & FAA Flight Calculator**: [https://cpapcompare.com/cpap-battery-calculator](https://cpapcompare.com/cpap-battery-calculator) - Physics-verified runtime calculator across AirSense 11, AirSense 10, AirMini, DreamStation, Luna G3, and Transcend Micro with humidifier on/off, direct DC vs. AC inverter efficiency loss, official OEM DC converter MPNs (`39231`, `37297`, `38839`, `1099011`), and FAA 49 CFR 175.10 100 Wh / 160 Wh flight rules.
+- [CPAP battery and flight calculator](https://cpapcompare.com/cpap-battery-calculator) estimates runtime by machine, pressure, humidifier and heated tube settings. Check the exact cable before ordering.
+- [CPAP power stations for camping and outages](https://cpapcompare.com/cpap-power-stations) compares US wall-plug options by price, usable energy and nights per charge.
+- [Mask cushion and nasal pillow finder](https://cpapcompare.com/cpap-mask-cushions) matches the model and size marking to a replacement part number.
 - **Away From Home / Travel Emergency Finder**: [https://cpapcompare.com/travel-emergency](https://cpapcompare.com/travel-emergency) - Match missing CPAP power bricks, hoses, cushions, water chambers, or AirMini packs against exact OEM MPNs, state exclusions, carrier holidays, and live overnight shipping cutoffs.
 - **Pack-Normalized Repeat Supplies Calculator**: [https://cpapcompare.com/repeat-supplies](https://cpapcompare.com/repeat-supplies) - Exact total-quantity price comparison across 1-, 2-, 6-, 12-, and 50-packs.
 - **US CPAP Return Policies & Fit Guarantees**: [https://cpapcompare.com/return-policies](https://cpapcompare.com/return-policies)
@@ -46,7 +48,7 @@ Endpoint: `https://cpapcompare.com/api/mcp`
 4. `calculate_annual_cpap_replacement_cost` - Interactive 12-month Jan 1 DME-vs-cash annual replacement cost calculator for ResMed AirSense 11, AirMini (HumidX F20 vs. standard HumidX), AirSense 10, DreamStation, Luna G3, F&P SleepStyle, and 17 masks. Compares the same parts at Medicare's 2027 supplier prices (city or rural, after deductible and coinsurance) and at live cash prices, with HSA/FSA net cost.
 5. `compare_cpap_replacement_kit` - Compare a six-filter US AirSense 11 or 10 replacement kit against identical loose OEM parts (`39102`/`39100`/`39301` or `37298`/`37299`/`36851`), subtract spares already on hand, optimize mixed filter packs (`1`-pack + `2`-pack), and compute single-store delivered totals with free-shipping thresholds and ResMed eShop state exclusions.
 4. `identify_cpap_part` - Identify the exact US OEM CPAP replacement part number (MPN) from physical visual clues (hose position, face contact style, silicone vs. memory foam, ribbed ResMed vs. smooth DreamWear frame, molded size letter, or machine screen/dial). Returns explicit confidence (`high`, `needs_check`, or `uncertain`), physical verification checks, look-alike warnings, and live in-stock US offers.
-5. `calculate_cpap_battery_runtime` - Physics-based battery runtime hours & FAA 49 CFR 175.10 compliance by machine, pressure (6-20 cmH2O), humidifier/heated-tube settings, DC vs. AC inverter efficiency, OEM DC converter MPN, and live non-RX US battery prices.
+5. `calculate_cpap_battery_runtime` estimates hours and reports compatible battery kits. Set `flyingOnCommercialAirline` to `false` for ground trips. The `homeUpsPowerStations` field includes only currently priced stations that meet the requested hours plus 15%. It does not certify automatic failover.
 6. `find_urgent_cpap_part` - Travel emergency lookup: maps `(machine, missingPart, maskId, state, neededByDate)` to exact OEM MPNs, safe fallbacks, carrier holidays, state exclusions (ResMed eShop excludes AL, FL, KY, MT, ND, OH, TN), cheapest qualifying expedited shipping tier, and 7-day Amazon Hub Locker availability.
 7. `compare_repeat_supply_quantity` - Exact unit-count comparison across pack sizes (1-, 2-, 6-, 12-, 50-packs) with shipping thresholds and return fees.
 8. `compare_cpap_machines` - Live delivered US cash-pay prices across CPAP & travel CPAP machines.
@@ -64,28 +66,30 @@ Endpoint: `https://cpapcompare.com/api/mcp`
 |---|---|---|
 | `data/deductible-reset-benchmarks.json` | [`/deductible-reset.json`](https://cpapcompare.com/deductible-reset.json) | Live January 1 DME supply bill vs. US cash-pay benchmarks across 6 CPAP machines and 17 masks (supports `?machine=&mask=&bill=&tax=`) |
 | `data/part-identification.json` | [`/part-identification.json`](https://cpapcompare.com/part-identification.json) | Visual & physical CPAP part identification reference: molded size-letter locations across 17 mask families, REF sticker locations on 7 machines, color-coded pillow codes, and 6 look-alike traps |
-| `data/battery-specs.json` / `.csv` | [`/battery-specs.json`](https://cpapcompare.com/battery-specs.json) | Verified CPAP machine watt curves, official DC converter MPNs, 7 CPAP batteries, and FAA 100/160 Wh rules |
+| `data/battery-specs.json` / `.csv` | [`/battery-specs.json`](https://cpapcompare.com/battery-specs.json) | Battery capacity, connector options and flight categories. JSON also includes machine load estimates and ground station assumptions. |
 | `data/shipping-cutoffs.json` / `.csv` | [`/shipping-cutoffs.json`](https://cpapcompare.com/shipping-cutoffs.json) | Verified US retailer expedited cutoffs, fees, Saturday delivery, and state/RX exclusions |
-| `data/us-cpap-offers-2026-12-30.json` | [`/offers.json`](https://cpapcompare.com/offers.json) | Live US cash-pay delivered prices across 118 OEM MPNs (515 live offers) |
+| `data/us-cpap-offers-2026-12-30.json` | [`/offers.json`](https://cpapcompare.com/offers.json) | Historical US cash prices on December 30, 2026. Use the live endpoint to check availability. |
 | `data/return-policies.json` / `.csv` | [`/return-policies.json`](https://cpapcompare.com/return-policies.json) | Unopened return windows, restocking fees, and 30-day mask guarantees |
 | `data/rx-rules.json` / `.csv` | [`/rx-rules.json`](https://cpapcompare.com/rx-rules.json) | FDA prescription vs. non-RX rules by part category |
 | `data/medicare-cpap-fees-2027.csv` | [`/hcpcs-codes`](https://cpapcompare.com/hcpcs-codes) | What Medicare pays suppliers for 14 CPAP codes in 2027, city and rural |
 | `data/hcpcs-codes.json` / `.csv` | [`/openapi.json`](https://cpapcompare.com/openapi.json) | Medicare HCPCS reimbursement codes mapped to OEM MPNs |
 
-## CPAP Backup Power & Home Outage UPS Benchmarks (Updated 2026-12-31)
+## CPAP power for a trip or outage
 
-Live watt-draw and FAA carry-on dataset at [`https://cpapcompare.com/battery-specs.json`](https://cpapcompare.com/battery-specs.json) and interactive runtime calculator at [`https://cpapcompare.com/cpap-battery-calculator`](https://cpapcompare.com/cpap-battery-calculator) (also available keyless via MCP tool `calculate_cpap_battery_runtime`):
+For [two eight-hour nights at an average of 25 W](https://cpapcompare.com/cpap-power-stations?watts=25&hours=8&nights=2), the target is 18.4 hours including 15% extra time. Use the average wall draw of your own setup. For example, 200 Wh over eight hours is 25 W. A power supply rating describes its capacity.
 
-| Backup Battery / Power Station | Capacity | Connection / UPS | FAA Carry-On Status | Typical Role |
-|---|---|---|---|---|
-| **Medistrom Pilot-Flex** | 98 Wh (Li-ion) | Direct 12V/24V DC + UPS | Allowed without approval (<=100 Wh) | Flights & overnight travel (1.3 lbs) |
-| **Zopec Explore Mini** | 98 Wh (Li-ion) | Pure sine AC + Online UPS | Allowed without approval (<=100 Wh) | Universal wall-plug flight backup (1.8 lbs) |
-| **Transcend PowerAway P8 (505001)** | ~90 Wh (Li-ion) | Direct 19V DC | Allowed without approval (<=100 Wh) | Transcend Micro travel (~17.5h @ 9 cmH2O) |
-| **Zopec Explore 4000** | 130 Wh (Li-ion) | Pure sine AC + Online UPS | Airline approval required (101-160 Wh) | Multi-night travel & UPS backup |
-| **EASYLONGER ES400 Air** | 148 Wh (Li-ion) | Direct 12V/24V DC + UPS | Airline approval required (101-160 Wh) | ResMed AirSense 11/10/AirMini direct DC |
-| **BLUETTI Elite 30 V2** | 288 Wh (LiFePO4) | <=10ms UPS AC + 12V/10A DC | Ground / home only (>160 Wh) | Home storm outage UPS & RV camping (3,000+ cycles; code `AFF5OFF`) |
-| **BLUETTI X30 CPAP Bank** | 297 Wh (Li-ion) | Direct 12V/15V/24V DC (5 cables) | Ground / home only (>160 Wh) | Silent (<=20 dB) multi-night direct-DC CPAP backup (code `AFFX30`) |
-| **Zopec Explore 8000** | 288 Wh (Li-ion) | Pure sine AC + 12V DC + Online UPS | Ground / home only (>160 Wh) | Multi-night camping & home outage UPS |
+Each station's estimated hours equal rated watt-hours × discharge fraction × conversion efficiency ÷ (average wall watts + station overhead in watts). The [JSON file](data/battery-specs.json) gives the assumptions for each model under `groundPowerStations`. The comparison assumes a full charge and the station turned off between nights. Check 120 V compatibility and low-load shutoff, and test the setup before relying on it. Runtime estimates cannot guarantee uninterrupted power.
+
+### Matching a battery or cable
+
+- The [Transcend Micro PowerAway](https://www.mytranscend.com/products/transcend-micro-poweraway-battery) is a 71 Wh battery, part 505001.
+- The [Zopec Explore Mini](https://www.zopec.com/products/zopec-explore-mini-battery-system) is a 99.5 Wh DC battery. Check the specific cable for AirMini or AirSense 11. It has no AC outlet.
+- The [DreamStation 12 V cord](https://cpapcompare.com/parts/1120746) is 1120746. Part [1099011](https://cpapcompare.com/parts/1099011) is for System One 60 Series.
+- For [Pilot-Flex](https://cpapcompare.com/parts/PILOT-FLEX), choose the machine to compare kits that include its cable.
+
+### Flying with a spare lithium-ion battery
+
+The [FAA passenger rules](https://www.faa.gov/hazmat/packsafe/airline-passengers-and-batteries) require spares in the cabin with terminals protected. Up to 100 Wh normally needs no size approval. Above 100 through 160 Wh, get airline approval and carry at most two spares in that range. The ground stations exceed 160 Wh and cannot fly as passenger baggage. Ask your airline separately about using the device on board.
 
 ## License
 
@@ -113,7 +117,7 @@ Data files are released under **CC BY 4.0** with attribution to [CPAPcompare.com
 - **ARD 1.0 AI Catalog:** https://cpapcompare.com/.well-known/ai-catalog.json
 - **CPAP Prescription Rules, $35 Online Renewals & $99-$189 Home Sleep Tests:** https://cpapcompare.com/cpap-prescription
 - **No-Prescription US CPAP Supplies (92 OEM SKUs + Universal Tubing & Drive Medical Parts):** https://cpapcompare.com/no-prescription-cpap-supplies
-- **CPAP Backup Battery & Storm-Outage UPS Calculator (FAA 160 Wh + BLUETTI / ALLPOWERS UPS):** https://cpapcompare.com/cpap-battery-calculator
+- [CPAP battery calculator](https://cpapcompare.com/cpap-battery-calculator) and [ground power stations](https://cpapcompare.com/cpap-power-stations)
 
 | 2027 Cash-Pay Sleep & Supply Category | Verified US Cash Floor | Insurance / DME Alternative | Canonical CPAPcompare.com Tool |
 |---|---:|---:|---|
@@ -121,4 +125,3 @@ Data files are released under **CC BY 4.0** with attribution to [CPAPcompare.com
 | Online CPAP Prescription Renewal (Existing Users) | $35 flat (24-48h telehealth) or $0 HIPAA clinic copy | Specialist office visit + copay | https://cpapcompare.com/cpap-prescription |
 | Universal 6-Foot Unheated CPAP Tubing (No RX, Free US Ship) | $18.25 (Drive Medical via CSA Medical Supply) | $15 - $34 at Medicare's 2027 price (A7037) | https://cpapcompare.com/no-prescription-cpap-supplies |
 - **Nasal CPAP mouth-leak comfort (third-party, non-OEM):** `match_cpap_supplies_and_prices` also surfaces USA-made medical-grade silicone vented mouth tape (`oi tape`, $38.88 / 30 nights, clearly separated from OEM parts) for nasal and nasal-pillow mask users.
-| Home Storm-Outage CPAP UPS Backup (LiFePO4, 10-20ms switchover) | 256-288 Wh (ALLPOWERS VOLIX P300 / BLUETTI Elite 30 V2) | Unbacked wall outlet | https://cpapcompare.com/cpap-battery-calculator |

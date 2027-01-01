@@ -3,13 +3,13 @@
   "url": "https://cpapcompare.com/cpap-battery-calculator",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "country": "US",
-  "lastVerified": "2026-12-31",
+  "lastVerified": "2027-01-01",
   "faaRules": {
-    "regulation": "FAA 49 CFR 175.10(a)(18) & US DOT 14 CFR Part 382",
-    "medicalDeviceBagRule": "Under US DOT 14 CFR Part 382, a CPAP machine is a medical assistive device and does not count against your airline carry-on or personal item limit on US flights.",
-    "under100Wh": "100 Wh or less: Allowed in carry-on baggage without airline approval. Never pack spare lithium CPAP batteries in checked luggage.",
-    "between101And160Wh": "101 Wh to 160 Wh: Allowed in carry-on baggage with prior airline approval (limit 2 spare batteries per passenger). Contact your airline at least 48 hours before departure.",
-    "over160Wh": "Over 160 Wh: Prohibited on commercial passenger aircraft (neither carry-on nor checked). Use for car camping, RV trips, and home storm power outages only."
+    "regulation": "US FAA PackSafe, 49 CFR 175.10(a)(18)",
+    "medicalDeviceBagRule": "Check with your airline about carrying your CPAP and any requirements for using it on board.",
+    "under100Wh": "For US passenger flights, spare lithium batteries up to 100 Wh generally need no approval under the FAA size rule. Carry them in the cabin with terminals protected.",
+    "between101And160Wh": "Over 100 through 160 Wh, get airline approval first and carry at most two spares in this range. Airlines can be stricter. Ask separately about use during the flight.",
+    "over160Wh": "Spare lithium batteries over 160 Wh cannot travel on passenger aircraft, even in checked baggage."
   },
   "conversionEfficiencyAssumptions": {
     "directDcToDcEfficiency": 0.9,
@@ -17,6 +17,99 @@
     "usableDischargeReserveFactor": 0.92,
     "recommendedTripSafetyBufferPct": 15
   },
+  "machineLoadBasis": "Planning estimates only. Test your normal setup at home and measure the average draw at the wall.",
+  "groundPowerStations": [
+    {
+      "brand": "ALLPOWERS",
+      "discharge": 1,
+      "efficiency": 0.85,
+      "overhead": 10,
+      "basis": "ALLPOWERS uses 85% of capacity in its P300 and R1500 Lite examples. We apply that assumption across this range and allow an extra 10 W for the station. Actual overhead varies.",
+      "id": "allpowers-volix-p300",
+      "model": "VOLIX P300",
+      "wh": 256,
+      "acWatts": 300,
+      "faaAirEligible": false,
+      "connection": "US AC wall plug",
+      "runtimeHours": "wh * discharge * efficiency / (average wall watts + overhead)",
+      "compareUrl": "https://cpapcompare.com/cpap-power-stations"
+    },
+    {
+      "brand": "ALLPOWERS",
+      "discharge": 1,
+      "efficiency": 0.85,
+      "overhead": 10,
+      "basis": "ALLPOWERS uses 85% of capacity in its P300 and R1500 Lite examples. We apply that assumption across this range and allow an extra 10 W for the station. Actual overhead varies.",
+      "id": "allpowers-p1800",
+      "model": "P1800",
+      "wh": 1024,
+      "acWatts": 1800,
+      "faaAirEligible": false,
+      "connection": "US AC wall plug",
+      "runtimeHours": "wh * discharge * efficiency / (average wall watts + overhead)",
+      "compareUrl": "https://cpapcompare.com/cpap-power-stations"
+    },
+    {
+      "brand": "ALLPOWERS",
+      "discharge": 1,
+      "efficiency": 0.85,
+      "overhead": 10,
+      "basis": "ALLPOWERS uses 85% of capacity in its P300 and R1500 Lite examples. We apply that assumption across this range and allow an extra 10 W for the station. Actual overhead varies.",
+      "id": "allpowers-r1500-lite",
+      "model": "R1500 Lite",
+      "wh": 1056,
+      "acWatts": 1600,
+      "faaAirEligible": false,
+      "connection": "US AC wall plug",
+      "runtimeHours": "wh * discharge * efficiency / (average wall watts + overhead)",
+      "compareUrl": "https://cpapcompare.com/cpap-power-stations"
+    },
+    {
+      "id": "bluetti-elite-30-v2",
+      "brand": "BLUETTI",
+      "model": "Elite 30 V2 Blush Pink",
+      "wh": 288,
+      "acWatts": 600,
+      "discharge": 0.95,
+      "efficiency": 0.9,
+      "overhead": 9,
+      "basis": "BLUETTI Elite 30 V2 US manual, p. 22.",
+      "faaAirEligible": false,
+      "connection": "US AC wall plug",
+      "runtimeHours": "wh * discharge * efficiency / (average wall watts + overhead)",
+      "compareUrl": "https://cpapcompare.com/cpap-power-stations"
+    },
+    {
+      "id": "bluetti-elite-100-v2",
+      "brand": "BLUETTI",
+      "model": "Elite 100 V2",
+      "wh": 1024,
+      "acWatts": 1800,
+      "discharge": 0.9,
+      "efficiency": 0.9,
+      "overhead": 10,
+      "basis": "BLUETTI Elite 100 V2 US manual, p. 23.",
+      "faaAirEligible": false,
+      "connection": "US AC wall plug",
+      "runtimeHours": "wh * discharge * efficiency / (average wall watts + overhead)",
+      "compareUrl": "https://cpapcompare.com/cpap-power-stations"
+    },
+    {
+      "id": "bluetti-elite-200-v2",
+      "brand": "BLUETTI",
+      "model": "Elite 200 V2",
+      "wh": 2073.6,
+      "acWatts": 2600,
+      "discharge": 0.9,
+      "efficiency": 0.85,
+      "overhead": 10,
+      "basis": "BLUETTI Elite 200 V2 US manual, p. 24. We use 2,073.6 Wh for the model sold as 2,080 Wh.",
+      "faaAirEligible": false,
+      "connection": "US AC wall plug",
+      "runtimeHours": "wh * discharge * efficiency / (average wall watts + overhead)",
+      "compareUrl": "https://cpapcompare.com/cpap-power-stations"
+    }
+  ],
   "machines": [
     {
       "machine": "AirSense 11",
@@ -32,9 +125,9 @@
       "wattsHumidifierHigh": 32,
       "wattsHeatedTube": 14,
       "oemDcConverterMpn": "39231",
-      "oemDcConverterNote": "Official ResMed AirSense 11 65W 12V/24V DC Converter (MPN 39231) eliminates ~20% AC inverter energy waste.",
-      "powerTrapWarning": "AirSense 10 DC converter (37297) and AirSense 10 AC brick (37474) do NOT fit AirSense 11. Always use AirSense 11 DC converter 39231 or an AirSense 11-specific Pilot-Flex/battery DC cable.",
-      "sourceNote": "ResMed AirSense 11 65W power spec & ResMed Battery Guide",
+      "oemDcConverterNote": "ResMed 39231 has a 90 W output. Its vehicle input calls for 12 V at 10 A or 24 V at 5 A. Check the socket rating first.",
+      "powerTrapWarning": "The AirSense 10 converter (37297) does not fit the AirSense 11. Use an Air11-specific cable for a dedicated battery.",
+      "sourceNote": "Estimated average load for planning. Measure your own setup before relying on a battery.",
       "oemDcConverterUrl": "https://cpapcompare.com/parts/39231"
     },
     {
@@ -51,9 +144,9 @@
       "wattsHumidifierHigh": 35,
       "wattsHeatedTube": 15,
       "oemDcConverterMpn": "37297",
-      "oemDcConverterNote": "Official ResMed AirSense 10 90W 12V/24V DC Converter (MPN 37297) powers AirSense 10 directly from any 12V/24V car, RV, or LiFePO4 battery.",
-      "powerTrapWarning": "AirSense 11 DC converter (39231) does NOT fit AirSense 10. For AirSense 10 camping, pair MPN 37297 with a side cover or turn HumidAir and ClimateLineAir completely off.",
-      "sourceNote": "ResMed AirSense 10 90W Battery Guide (official DC draw curves)",
+      "oemDcConverterNote": "ResMed 37297 is the Air10 vehicle converter. Confirm the socket voltage and current before connecting.",
+      "powerTrapWarning": "The AirSense 11 converter (39231) does not fit the AirSense 10.",
+      "sourceNote": "Estimated average load for planning. Measure your own setup before relying on a battery.",
       "oemDcConverterUrl": "https://cpapcompare.com/parts/37297"
     },
     {
@@ -70,9 +163,9 @@
       "wattsHumidifierHigh": 0,
       "wattsHeatedTube": 0,
       "oemDcConverterMpn": "38839",
-      "oemDcConverterNote": "Official ResMed AirMini 65W 12V/24V DC Converter (MPN 38839) plugs straight into any 12V vehicle or portable power station DC port.",
-      "powerTrapWarning": "AirMini uses waterless HumidX discs (0 watts of battery drain!), making it the easiest machine to run on sub-100 Wh FAA flight batteries. Do NOT use AirSense 10/11 DC cords.",
-      "sourceNote": "ResMed AirMini 20W power spec & ResMed Battery Guide (~6.3W typical)",
+      "oemDcConverterNote": "ResMed 38839 is the 65 W AirMini DC converter. Check that the vehicle outlet meets its input requirements.",
+      "powerTrapWarning": "AirMini requires its own DC cable. A matching voltage alone does not establish a fit.",
+      "sourceNote": "Estimated average load for planning. Measure your own setup before relying on a battery.",
       "oemDcConverterUrl": "https://cpapcompare.com/parts/38839"
     },
     {
@@ -89,9 +182,9 @@
       "wattsHumidifierHigh": 0,
       "wattsHeatedTube": 0,
       "oemDcConverterMpn": null,
-      "oemDcConverterNote": "Transcend Micro pairs natively with the Transcend PowerAway P8 Battery (MPN 505001, ~17.5 hours at 9 cmH2O) with no extra adapter cable required.",
-      "powerTrapWarning": "Transcend Micro uses a proprietary 19V DC input. Standard 12V/24V ResMed DC cords will not plug in safely; use PowerAway P8 (505001) or a pure sine AC CPAP battery.",
-      "sourceNote": "Transcend Micro PowerAway P8 published runtime (17.5h @ 9 cmH2O)",
+      "oemDcConverterNote": "PowerAway 505001 is a dedicated Transcend Micro battery.",
+      "powerTrapWarning": "Use a Micro-specific connection or the original wall supply on a suitable AC outlet.",
+      "sourceNote": "Estimated average load for planning. Measure your own setup before relying on a battery.",
       "oemDcConverterUrl": null
     },
     {
@@ -107,11 +200,11 @@
       "wattsHumidifierLow": 17,
       "wattsHumidifierHigh": 32,
       "wattsHeatedTube": 14,
-      "oemDcConverterMpn": "1099011",
-      "oemDcConverterNote": "Official Philips Respironics 12V Shielded DC Power Cord (MPN 1099011) connects DreamStation directly to 12V batteries without needing a voltage step-up converter.",
-      "powerTrapWarning": "DreamStation runs natively on 12V DC (unlike ResMed's 24V). Never connect a 24V-only ResMed battery output to a 12V DreamStation; use 12V Pilot-12 Lite, dual-voltage Pilot-Flex (set to 12V cable), or pure sine AC.",
-      "sourceNote": "Philips Respironics DreamStation 12V DC technical guide",
-      "oemDcConverterUrl": "https://cpapcompare.com/parts/1099011"
+      "oemDcConverterMpn": "1120746",
+      "oemDcConverterNote": "Philips lists a shielded 12 V vehicle cord for DreamStation. Confirm part 1120746 for your exact model.",
+      "powerTrapWarning": "Check the generation and plug before ordering. A 24 V ResMed output is unsuitable for DreamStation.",
+      "sourceNote": "Estimated average load for planning. Measure your own setup before relying on a battery.",
+      "oemDcConverterUrl": "https://cpapcompare.com/parts/1120746"
     },
     {
       "machine": "Luna G3",
@@ -127,9 +220,9 @@
       "wattsHumidifierHigh": 34,
       "wattsHeatedTube": 14,
       "oemDcConverterMpn": null,
-      "oemDcConverterNote": "Luna G3 operates on 24V DC and works directly with Medistrom Pilot-Flex using the AirSense 10/Luna G3 adapter cable ($20) or any pure sine wave AC CPAP battery.",
-      "powerTrapWarning": "Always disable Luna G3's pre-heat and heated tubing on battery power to prevent draining a 100 Wh travel pack in 2-3 hours.",
-      "sourceNote": "React Health Luna G3 24V 2.5A (60W) power specifications",
+      "oemDcConverterNote": "Check for a specific Luna G3 cable for the battery you choose.",
+      "powerTrapWarning": "A 12 V Pilot-12 Lite is unsuitable for a 24 V Luna G3. Check both the cable and the power rating.",
+      "sourceNote": "Estimated average load for planning. Measure your own setup before relying on a battery.",
       "oemDcConverterUrl": null
     }
   ],
@@ -144,7 +237,7 @@
       "weightLbs": 1.3,
       "chemistry": "Li-ion",
       "faaTier": "allowed_no_approval",
-      "faaRuleSummary": "FAA carry-on OK without airline approval (98 Wh <= 100 Wh limit)",
+      "faaRuleSummary": "Up to 100 Wh · Carry in the cabin and protect terminals. Check airline rules.",
       "supportsDirectDc": true,
       "hasAcOutlet": false,
       "hasUpsMode": true,
@@ -155,58 +248,47 @@
         "DreamStation",
         "Luna G3"
       ],
-      "cableRequirementByMachine": {
-        "AirSense 11": "Requires Medistrom Pilot-Flex AirSense 11 DC cable kit (~$20 if not bundled).",
-        "AirSense 10": "Requires Medistrom Pilot-Flex AirSense 10 / Luna G3 DC cable (~$20 if not bundled).",
-        "AirMini": "Uses Medistrom AirMini DC output cable (included in AirMini bundle or ~$20).",
-        "DreamStation": "Requires Medistrom Pilot-Flex DreamStation 12V DC cable (~$20).",
-        "Luna G3": "Uses the Medistrom Pilot-Flex AirSense 10 / Luna G3 DC cable (~$20)."
-      },
-      "defaultCableNote": "Dual 12V/24V direct DC output (no AC inverter waste). Verify your machine's DC cable kit is included.",
+      "cableRequirementByMachine": {},
+      "defaultCableNote": "Check that the Pilot-Flex kit has the DC cable for your exact machine. Its main output is limited to 60 W. Check peak demand with heaters.",
       "amazonQuery": "Medistrom Pilot Flex CPAP battery",
-      "sourceUrl": "https://medistrom.com/products/pilot-flex",
-      "discontinuedNotice": "2025/2026 dual-voltage successor replacing the discontinued Medistrom Pilot-24 Lite and Pilot-12 Lite.",
+      "sourceUrl": "https://medistrom.com/products.html",
       "compareUrl": "https://cpapcompare.com/parts/PILOT-FLEX"
     },
     {
       "id": "zopec-mini",
       "catalogMpn": "ZOPEC-MINI",
-      "name": "Zopec Explore Mini CPAP Battery with Online UPS (98 Wh)",
-      "shortName": "Zopec Explore Mini (98 Wh, UPS)",
+      "name": "Zopec Explore Mini DC battery (99.5 Wh)",
+      "shortName": "Zopec Explore Mini (99.5 Wh)",
       "manufacturer": "Zopec",
-      "capacityWh": 98,
-      "weightLbs": 1.8,
+      "capacityWh": 99.5,
+      "weightLbs": 1,
       "chemistry": "Li-ion",
       "faaTier": "allowed_no_approval",
-      "faaRuleSummary": "FAA carry-on OK without airline approval (98 Wh <= 100 Wh limit)",
-      "supportsDirectDc": false,
-      "hasAcOutlet": true,
+      "faaRuleSummary": "Up to 100 Wh · Carry in the cabin and protect terminals. Check airline rules.",
+      "supportsDirectDc": true,
+      "hasAcOutlet": false,
       "hasUpsMode": true,
       "compatibleMachines": [
-        "AirSense 11",
-        "AirSense 10",
         "AirMini",
-        "DreamStation",
-        "Luna G3",
-        "Transcend Micro"
+        "AirSense 11"
       ],
       "cableRequirementByMachine": {},
-      "defaultCableNote": "Built-in pure sine wave AC outlet accepts your machine's standard wall cord (includes ~20% AC inverter overhead) plus automatic Online UPS outage switching.",
+      "defaultCableNote": "Use the dedicated DC cable for your model. Verify the 99.5 Wh version and cable kit on the box. Earlier versions may differ.",
       "amazonQuery": "Zopec Explore Mini CPAP battery",
-      "sourceUrl": "https://www.zopec.com/products/zopec-explore-mini",
+      "sourceUrl": "https://www.zopec.com/products/zopec-explore-mini-battery-system",
       "compareUrl": "https://cpapcompare.com/parts/ZOPEC-MINI"
     },
     {
       "id": "poweraway-505001",
       "catalogMpn": "505001",
-      "name": "Transcend Micro PowerAway P8 CPAP Battery (~90 Wh)",
-      "shortName": "Transcend PowerAway P8 (~90 Wh)",
+      "name": "Transcend Micro PowerAway CPAP Battery (71 Wh)",
+      "shortName": "Transcend PowerAway (71 Wh)",
       "manufacturer": "Transcend",
-      "capacityWh": 90,
-      "weightLbs": 1.04,
+      "capacityWh": 71,
+      "weightLbs": 1,
       "chemistry": "Li-ion",
       "faaTier": "allowed_no_approval",
-      "faaRuleSummary": "FAA carry-on OK without airline approval (<100 Wh limit)",
+      "faaRuleSummary": "Up to 100 Wh · Carry in the cabin and protect terminals. Check airline rules.",
       "supportsDirectDc": true,
       "hasAcOutlet": false,
       "hasUpsMode": true,
@@ -217,8 +299,8 @@
         "Transcend Micro": "Plugs straight into Transcend Micro and recharges with your existing Transcend AC adapter (no extra cable needed)."
       },
       "defaultCableNote": "Direct DC connection engineered exclusively for Transcend Micro.",
-      "amazonQuery": "Transcend Micro PowerAway P8 CPAP battery 505001",
-      "sourceUrl": "https://mytranscend.com/products/transcend-poweraway-battery/",
+      "amazonQuery": "Transcend Micro PowerAway CPAP battery 505001",
+      "sourceUrl": "https://www.mytranscend.com/products/transcend-micro-poweraway-battery",
       "compareUrl": "https://cpapcompare.com/parts/505001"
     },
     {
@@ -231,19 +313,17 @@
       "weightLbs": 1.3,
       "chemistry": "Li-ion",
       "faaTier": "allowed_no_approval",
-      "faaRuleSummary": "FAA carry-on OK without airline approval (95 Wh <= 100 Wh limit)",
+      "faaRuleSummary": "Up to 100 Wh · Carry in the cabin and protect terminals. Check airline rules.",
       "supportsDirectDc": true,
       "hasAcOutlet": false,
       "hasUpsMode": true,
       "compatibleMachines": [
         "DreamStation"
       ],
-      "cableRequirementByMachine": {
-        "DreamStation": "Direct 12V DC output built for Philips Respironics DreamStation & System One (DreamStation 2 requires optional $6 adapter cable)."
-      },
-      "defaultCableNote": "12V DC only (not compatible with 24V ResMed AirSense/AirMini).",
+      "cableRequirementByMachine": {},
+      "defaultCableNote": "Use the correct Pilot-12 Lite cable for your DreamStation generation. Confirm the adapter for DreamStation 2 before purchase.",
       "amazonQuery": "Medistrom Pilot 12 Lite CPAP battery",
-      "sourceUrl": "https://www.greatermedical.com/products/medistrom-pilot-12-lite-cpap-battery",
+      "sourceUrl": "https://medistrom.com/products.html",
       "compareUrl": "https://cpapcompare.com/parts/PILOT-12"
     },
     {
@@ -256,7 +336,7 @@
       "weightLbs": 2.5,
       "chemistry": "Li-ion",
       "faaTier": "allowed_with_airline_approval",
-      "faaRuleSummary": "FAA carry-on allowed WITH prior airline approval (130 Wh is in 101-160 Wh tier; max 2 spares)",
+      "faaRuleSummary": "Airline approval required · Carry in the cabin with at most two spares over 100 Wh.",
       "supportsDirectDc": false,
       "hasAcOutlet": true,
       "hasUpsMode": true,
@@ -269,7 +349,7 @@
         "Transcend Micro"
       ],
       "cableRequirementByMachine": {},
-      "defaultCableNote": "Pure sine wave AC outlet fits every CPAP wall plug directly; automatic Online UPS keeps your CPAP running seamlessly through overnight power outages.",
+      "defaultCableNote": "Use the original wall adapter at the AC outlet. Confirm peak draw, especially with a humidifier or heated hose.",
       "amazonQuery": "Zopec Explore 4000 CPAP battery",
       "sourceUrl": "https://www.zopec.com/products/zopec-explore-4000",
       "compareUrl": "https://cpapcompare.com/parts/ZOPEC-4000"
@@ -284,7 +364,7 @@
       "weightLbs": 2,
       "chemistry": "Li-ion",
       "faaTier": "allowed_with_airline_approval",
-      "faaRuleSummary": "FAA carry-on allowed WITH prior airline approval (148 Wh is in 101-160 Wh tier; max 2 spares)",
+      "faaRuleSummary": "Airline approval required · Carry in the cabin with at most two spares over 100 Wh.",
       "supportsDirectDc": true,
       "hasAcOutlet": false,
       "hasUpsMode": true,
@@ -293,18 +373,16 @@
         "AirSense 10",
         "AirMini",
         "DreamStation",
-        "Luna G3"
+        "Luna G3",
+        "Transcend Micro"
       ],
       "cableRequirementByMachine": {
-        "AirSense 11": "Ships with direct 24V DC adapter cables for AirSense 11, AirSense 10, AirMini, and Philips DreamStation (no inverter loss).",
-        "AirSense 10": "Ships with direct 24V DC adapter cables for AirSense 10, AirSense 11, and AirMini.",
-        "AirMini": "Ships with direct 24V AirMini DC cable.",
-        "DreamStation": "Ships with direct 12V DreamStation DC cable.",
-        "Luna G3": "Check exact 24V barrel tip compatibility before camping; AirSense 10/Luna barrel adapters vary by batch."
+        "Luna G3": "Requires the optional EASYLONGER ESG3 cable for Luna G3.",
+        "Transcend Micro": "Requires the optional EASYLONGER ESMC cable for Transcend Micro."
       },
-      "defaultCableNote": "Direct DC cables for ResMed AirSense 11/10/AirMini and DreamStation included in box (high efficiency, zero AC inverter loss).",
+      "defaultCableNote": "Confirm the included ES400 Air cable for your machine and its output setting before use.",
       "amazonQuery": "EASYLONGER ES400 Air CPAP Battery 148Wh AirSense 11 AirSense 10 AirMini",
-      "sourceUrl": "https://www.easylonger.com/",
+      "sourceUrl": "https://www.easylonger.com/pages/es400-faqs",
       "compareUrl": "https://cpapcompare.com/cpap-battery-calculator"
     },
     {
@@ -318,113 +396,6 @@
       "chemistry": "Li-ion",
       "faaTier": "not_allowed_on_flights",
       "faaRuleSummary": "NOT allowed on commercial flights (288 Wh exceeds 160 Wh FAA limit) · Camping, RV & storm backup only",
-      "supportsDirectDc": true,
-      "hasAcOutlet": true,
-      "hasUpsMode": true,
-      "compatibleMachines": [
-        "AirSense 11",
-        "AirSense 10",
-        "AirMini",
-        "DreamStation",
-        "Luna G3",
-        "Transcend Micro"
-      ],
-      "cableRequirementByMachine": {
-        "AirSense 11": "Plug your AC wall cord in for instant UPS backup, or add ResMed DC converter 39231 ($95) to stretch camping runtime by ~20%.",
-        "AirSense 10": "Plug your AC wall cord in for instant UPS backup, or add ResMed DC converter 37297 to stretch camping runtime by ~20%.",
-        "AirMini": "Plug your AC wall cord in, or add ResMed AirMini DC converter 38839 ($89) for maximum multi-night camping runtime.",
-        "DreamStation": "Add Philips 12V DC cord 1099011 for maximum direct-DC camping efficiency."
-      },
-      "defaultCableNote": "Supports both direct 12V DC converter cords (highest efficiency) and pure sine wave AC outlet with built-in Online UPS.",
-      "amazonQuery": "Zopec Explore 8000 CPAP battery backup",
-      "sourceUrl": "https://www.zopec.com/products/zopec-explore-8000",
-      "compareUrl": "https://cpapcompare.com/parts/ZOPEC-8000"
-    },
-    {
-      "id": "bluetti-elite-30-v2",
-      "catalogMpn": null,
-      "name": "BLUETTI Elite 30 V2 Portable Power Station (288 Wh LiFePO4, 10ms UPS)",
-      "shortName": "BLUETTI Elite 30 V2 (288 Wh LiFePO4, UPS)",
-      "manufacturer": "BLUETTI",
-      "capacityWh": 288,
-      "weightLbs": 9.5,
-      "chemistry": "LiFePO4",
-      "faaTier": "not_allowed_on_flights",
-      "faaRuleSummary": "NOT allowed on commercial flights (288 Wh exceeds 160 Wh FAA limit) · Camping, RV & home storm UPS backup",
-      "supportsDirectDc": true,
-      "hasAcOutlet": true,
-      "hasUpsMode": true,
-      "compatibleMachines": [
-        "AirSense 11",
-        "AirSense 10",
-        "AirMini",
-        "DreamStation",
-        "Luna G3",
-        "Transcend Micro"
-      ],
-      "cableRequirementByMachine": {
-        "AirSense 11": "Plug your AC wall cord in for automatic <=10ms home outage UPS, or connect ResMed DC converter 39231 to the 12V/10A car outlet to cut camping battery draw by ~20%.",
-        "AirSense 10": "Plug your AC wall cord in for <=10ms UPS backup, or connect ResMed DC converter 37297 to the 12V/10A car outlet for multi-night direct-DC camping.",
-        "AirMini": "Plug your AC wall cord in or pair ResMed AirMini DC converter 38839 with the 12V/10A DC outlet for multi-night off-grid efficiency.",
-        "DreamStation": "Pair Philips 12V DC cord 1099011 with the 12V/10A car outlet for direct DC efficiency, or use the pure sine wave AC outlet with <=10ms UPS."
-      },
-      "defaultCableNote": "Long-life LiFePO4 (3,000+ cycles) with 600W pure sine wave AC, <=10ms UPS switchover, 12V/10A DC car outlet, and 2x 12V/5A DC5521 ports.",
-      "amazonQuery": "BLUETTI Elite 30 V2 288Wh portable power station CPAP",
-      "partnerDirectUrl": "https://www.bluettipower.com/products/bluetti-elite-30-v2",
-      "partnerLabel": "BLUETTI",
-      "partnerDomain": "bluettipower.com",
-      "partnerPromoNote": "Use code AFF5OFF for 5% off on BLUETTI US",
-      "sourceUrl": "https://www.bluettipower.com/products/bluetti-elite-30-v2",
-      "compareUrl": "https://cpapcompare.com/cpap-battery-calculator"
-    },
-    {
-      "id": "bluetti-x30",
-      "catalogMpn": null,
-      "name": "BLUETTI X30 Dedicated Direct-DC CPAP Power Bank (297 Wh)",
-      "shortName": "BLUETTI X30 Direct-DC CPAP Bank (297 Wh)",
-      "manufacturer": "BLUETTI",
-      "capacityWh": 297,
-      "weightLbs": 4,
-      "chemistry": "Li-ion",
-      "faaTier": "not_allowed_on_flights",
-      "faaRuleSummary": "NOT allowed on commercial flights (297 Wh exceeds 160 Wh FAA limit) · Multi-night camping & home backup only",
-      "supportsDirectDc": true,
-      "hasAcOutlet": false,
-      "hasUpsMode": false,
-      "compatibleMachines": [
-        "AirSense 11",
-        "AirSense 10",
-        "AirMini",
-        "DreamStation",
-        "Luna G3"
-      ],
-      "cableRequirementByMachine": {
-        "AirSense 11": "Ships with direct 24V DC5525-S11 cable for ResMed AirSense 11 (zero AC inverter waste, <=20 dB silent operation).",
-        "AirSense 10": "Ships with direct 24V DC cable for ResMed AirSense 10 / AirCurve 10 (no separate ResMed DC converter required).",
-        "AirMini": "Ships with direct 24V AirMini DC adapter cable in the box (zero AC inverter loss).",
-        "DreamStation": "Ships with direct 12V DC cable for Philips Respironics DreamStation (12V/5A port).",
-        "Luna G3": "Check included 24V barrel tip fit before travel; uses dedicated 12V/15V/24V direct DC outputs."
-      },
-      "defaultCableNote": "Dedicated CPAP-only direct DC power bank (12V/5A, 15V/4A, 24V/4A) with 5 color-coded CPAP cables and 2 adapters included; verify current US stock on BLUETTI.",
-      "amazonQuery": "BLUETTI X30 297Wh CPAP power bank",
-      "partnerDirectUrl": "https://www.bluettipower.com/products/bluetti-x30-297wh-cpap-power-bank",
-      "partnerLabel": "BLUETTI",
-      "partnerDomain": "bluettipower.com",
-      "partnerPromoNote": "Code AFFX30 ($30 off when in stock on BLUETTI US)",
-      "sourceUrl": "https://www.bluettipower.com/products/bluetti-x30-297wh-cpap-power-bank",
-      "compareUrl": "https://cpapcompare.com/cpap-battery-calculator"
-    },
-    {
-      "id": "allpowers-volix-p300",
-      "catalogMpn": null,
-      "name": "ALLPOWERS VOLIX P300 Portable Power Station (256 Wh LiFePO4, UPS)",
-      "shortName": "ALLPOWERS VOLIX P300 (256 Wh LiFePO4, UPS)",
-      "manufacturer": "ALLPOWERS",
-      "capacityWh": 256,
-      "weightLbs": 7.9,
-      "chemistry": "LiFePO4",
-      "faaTier": "not_allowed_on_flights",
-      "faaRuleSummary": "NOT allowed on commercial flights (256 Wh exceeds 160 Wh FAA limit) · Camping, RV & home outage UPS backup",
       "supportsDirectDc": false,
       "hasAcOutlet": true,
       "hasUpsMode": true,
@@ -436,20 +407,11 @@
         "Luna G3",
         "Transcend Micro"
       ],
-      "cableRequirementByMachine": {
-        "AirSense 11": "Plug your standard AirSense 11 AC power supply into the 300W pure sine wave AC outlet (<=20ms home UPS switchover; turn humidifier off to maximize camping nights).",
-        "AirSense 10": "Plug your AirSense 10 AC power brick into the 300W pure sine wave AC outlet (<=20ms UPS backup; 30 dB quiet fan).",
-        "AirMini": "Plug your AirMini 20W AC power supply into the pure sine wave AC outlet for multi-night off-grid or outage backup.",
-        "DreamStation": "Plug your DreamStation AC power supply into the 300W pure sine wave AC outlet (<=20ms UPS)."
-      },
-      "defaultCableNote": "Compact 7.9 lb LiFePO4 station (4,000+ cycles) with 300W pure sine wave AC (600W peak), <=20ms UPS switchover, 30 dB operation, and 100W USB-C PD.",
-      "amazonQuery": "ALLPOWERS VOLIX P300 256Wh LiFePO4 portable power station",
-      "partnerDirectUrl": "https://iallpowers.com/products/allpowers-volix-p300-portable-power-station",
-      "partnerLabel": "ALLPOWERS",
-      "partnerDomain": "iallpowers.com",
-      "partnerPromoNote": "In stock on ALLPOWERS US",
-      "sourceUrl": "https://iallpowers.com/products/allpowers-volix-p300-portable-power-station",
-      "compareUrl": "https://cpapcompare.com/cpap-battery-calculator"
+      "cableRequirementByMachine": {},
+      "defaultCableNote": "Use the original wall adapter at the AC outlet. Confirm peak draw, especially with a humidifier or heated hose.",
+      "amazonQuery": "Zopec Explore 8000 CPAP battery backup",
+      "sourceUrl": "https://www.zopec.com/products/zopec-explore-8000",
+      "compareUrl": "https://cpapcompare.com/parts/ZOPEC-8000"
     }
   ]
 }
