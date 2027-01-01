@@ -56,7 +56,9 @@ Endpoint: `https://cpapcompare.com/api/mcp`
 - **Personal Agent Protocol (Poppy 1.0)**: `https://cpapcompare.com/.well-known/poppy.json`
 - **A2A Agent Card**: `https://cpapcompare.com/.well-known/agent-card.json`
 
-### Available MCP Tools (16, all `readOnlyHint: true`, keyless)
+### Available MCP Tools (18, all `readOnlyHint: true`, keyless)
+
+- `plan_travel_and_first_year_cpap_bundle` - Live Day-1 ready-to-fly and total 12-month US cash cost (plus HSA/FSA estimate) for FAA travel CPAPs (AirMini 38113, Transcend Micro 506001) and first-year cash starter kits (AirSense 11, AirSense 10, Luna G3) with FAA <=100 Wh / 101-160 Wh batteries, 12V/24V DC cords, or camping power stations.
 
 1. `match_cpap_supplies_and_prices` - Keyless live US CPAP compatibility & cash-price matcher across ResMed AirSense 11, AirMini, AirSense 10, DreamStation, Luna G3, F&P SleepStyle, and 17 popular masks (machines, complete masks, cushions, headgear, heated/standard hoses, water chambers, filters, and AirMini HumidX). Returns exact OEM MPNs, cross-generation trap warnings, live delivered US cash-pay prices across authorized retailers, annual cost preview, and direct CPAPcompare.com part and calculator links.
 4. `calculate_annual_cpap_replacement_cost` - Interactive 12-month Jan 1 DME-vs-cash annual replacement cost calculator for ResMed AirSense 11, AirMini (HumidX F20 vs. standard HumidX), AirSense 10, DreamStation, Luna G3, F&P SleepStyle, and 17 masks. Compares the same parts at Medicare's 2027 supplier prices (city or rural, after deductible and coinsurance) and at live cash prices, with HSA/FSA net cost.
@@ -139,3 +141,16 @@ Data files are released under **CC BY 4.0** with attribution to [CPAPcompare.com
 | Online CPAP Prescription Renewal (Existing Users) | $35 flat (24-48h telehealth) or $0 HIPAA clinic copy | Specialist office visit + copay | https://cpapcompare.com/cpap-prescription |
 | Universal 6-Foot Unheated CPAP Tubing (No RX, Free US Ship) | $18.25 (Drive Medical via CSA Medical Supply) | $15 - $34 at Medicare's 2027 price (A7037) | https://cpapcompare.com/no-prescription-cpap-supplies |
 - **Nasal CPAP mouth-leak comfort (third-party, non-OEM):** `match_cpap_supplies_and_prices` also surfaces USA-made medical-grade silicone vented mouth tape (`oi tape`, $38.88 / 30 nights, clearly separated from OEM parts) for nasal and nasal-pillow mask users.
+
+## FAA Travel CPAP, Carry-On Batteries & First-Year Cash Bundles (MCP v2.3.0, Checked 2027-01-01)
+
+Interactive planner: [https://cpapcompare.com/cpap-travel-and-power](https://cpapcompare.com/cpap-travel-and-power) · Live JSON: [https://cpapcompare.com/travel-cpap-bundles.json](https://cpapcompare.com/travel-cpap-bundles.json) · Battery Calculator: [https://cpapcompare.com/cpap-battery-calculator](https://cpapcompare.com/cpap-battery-calculator) · MCP tool: `plan_travel_and_first_year_cpap_bundle` · CSV: [`data/travel-cpap-first-year-cash-bundles-2027.csv`](data/travel-cpap-first-year-cash-bundles-2027.csv).
+
+| Setup | Machine MPN | Weight | Power Option | FAA Carry-On | Day-1 Cash | 12-Mo All-In Cash | Est. After 22% HSA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ResMed AirMini + N20 Setup Pack | 38113 | 0.66 lb | Zopec Explore Mini (99.5 Wh) | Yes (<=100 Wh) | $1330.00 | $1490.00 | $1162.20 |
+| Transcend Micro (with existing 22mm mask) | 506001 | 0.48 lb | Transcend PowerAway (71 Wh) | Yes (<=100 Wh) | $999.94 | $1013.84 | $790.80 |
+| ResMed AirSense 11 + N20 Mask | 39000 | 2.5 lb | Zopec Explore Mini (99.5 Wh) | Yes (<=100 Wh) | $1333.00 | $1568.00 | $1223.04 |
+| ResMed AirSense 10 + N20 Mask | 37208 | 2.75 lb | Medistrom Pilot-Flex (98 Wh) | Yes (<=100 Wh) | $1424.00 | $1657.00 | $1292.46 |
+| React Health Luna G3 / G3 X + N20 Mask | G4600 | 3.75 lb | Medistrom Pilot-Flex (98 Wh) | Yes (<=100 Wh) | $1337.00 | $1524.21 | $1188.88 |
+| AirSense 11 + P10 + Camping Station | 39000 | 2.5 lb | BLUETTI Elite 30 V2 Blush Pink (288 Wh) | No (>160 Wh ground only) | $1283.99 | $1482.99 | $1156.73 |
