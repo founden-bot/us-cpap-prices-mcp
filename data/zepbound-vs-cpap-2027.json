@@ -1,73 +1,54 @@
 {
-  "checkedAt": "2026-12-31T12:01:09.663+00:00",
-  "currency": "USD",
-  "comparisonUrl": "https://cpapcompare.com/zepbound-vs-cpap?utm_source=ai_tool&utm_medium=ai_tool",
-  "cashPayCalculatorUrl": "https://cpapcompare.com/cash-pay-vs-insurance?utm_source=ai_tool&utm_medium=ai_tool",
-  "rxGuideUrl": "https://cpapcompare.com/cpap-prescription?utm_source=ai_tool&utm_medium=ai_tool",
-  "zepboundSelfPay": {
-    "checkedOn": "2026-12-31",
-    "fillsPerYear": 13,
-    "startDose2_5mgUsd": 299,
-    "secondDose5mgUsd": 399,
-    "higherDose7_5To15mgOnTimeUsd": 449,
-    "refillWindowDays": 45,
-    "firstYearUsd": 5637,
-    "laterYearUsd": 5837,
-    "threeYearUsd": 17311,
-    "note": "Lilly KwikPen Self-Pay Savings Card terms; doctor visits, pen needles, and tax extra; self-pay card cannot be claimed against insurance or HSA/FSA."
+  "dataset": "2027 US FDA Brand-Label Zepbound for Obstructive Sleep Apnea vs. Cash-Pay CPAP",
+  "version": "2027.01.02",
+  "license": "CC-BY-4.0",
+  "source": "https://cpapcompare.com/zepbound-vs-cpap",
+  "prescribers_page": "https://cpapcompare.com/zepbound-for-sleep-apnea",
+  "medicare_guide": "https://cpapcompare.com/blog/does-medicare-cover-zepbound-for-sleep-apnea-2027",
+  "cash_cost_guide": "https://cpapcompare.com/blog/zepbound-for-sleep-apnea-cost-without-insurance-2027",
+  "trials_guide": "https://cpapcompare.com/blog/can-you-stop-cpap-on-zepbound-surmount-osa-trials-2027",
+  "zepbound_kwikpen_self_pay_usd": {
+    "checked_on": "2026-12-31",
+    "fills_per_year_28_day_pens": 13,
+    "refill_window_days": 45,
+    "dose_2_5_mg": 299,
+    "dose_5_mg": 399,
+    "dose_7_5_to_15_mg_on_time": 449,
+    "dose_7_5_mg_late": 499,
+    "dose_10_to_15_mg_late": 699,
+    "year_1_medication_only_on_time": 5637,
+    "year_2_plus_medication_only_on_time": 5837,
+    "three_year_medication_only_on_time": 17311,
+    "clinician_visits_included": false
   },
-  "cpapSelected": {
-    "machineId": "airsense-11",
-    "machineLabel": "AirSense 11",
-    "machineMpn": "39000",
-    "machineUsd": 879,
-    "machineShop": "1800CPAP",
-    "maskId": "airfit-f20",
-    "maskLabel": "AirFit F20",
-    "maskStyle": "Full Face",
-    "maskMpn": "63401",
-    "maskUsd": 124,
-    "suppliesUsd": 393.96,
-    "supplies": [
-      {
-        "label": "Replacement mask cushion / pillows",
-        "qty": 4,
-        "annualUsd": 199.96
-      },
-      {
-        "label": "Heated / proprietary CPAP tubing",
-        "qty": 1,
-        "annualUsd": 46
-      },
-      {
-        "label": "Humidifier water chamber",
-        "qty": 2,
-        "annualUsd": 58
-      },
-      {
-        "label": "Replacement air intake filters",
-        "qty": 2,
-        "annualUsd": 56
-      },
-      {
-        "label": "Replacement headgear straps",
-        "qty": 1,
-        "annualUsd": 34
-      }
-    ],
-    "firstYearUsd": 1396.96,
-    "laterYearUsd": 393.96,
-    "threeYearUsd": 2184.88,
-    "firstYearSavingsVsZepboundUsd": 4240.04,
-    "threeYearSavingsVsZepboundUsd": 15126.12,
-    "machineUrl": "https://cpapcompare.com/parts/39000?utm_source=ai_tool&utm_medium=ai_tool",
-    "maskUrl": "https://cpapcompare.com/parts/63401?utm_source=ai_tool&utm_medium=ai_tool",
-    "hsaFsaEligible": true
+  "medicare_part_d_2027_usd": {
+    "deductible_max": 700,
+    "annual_out_of_pocket_cap": 2400,
+    "glp1_bridge_50_usd_covers_sleep_apnea": false,
+    "note": "CMS Medicare $50/month GLP-1 Bridge covers weight loss only; moderate-to-severe OSA claims go through the beneficiary's Medicare Part D plan."
   },
-  "surmountOsaSummary": "In FDA 52-week SURMOUNT-OSA trials (469 adults with obesity and moderate-to-severe OSA), 42% and 50% on Zepbound reached remission or mild OSA without sleepiness (vs 16% and 14% placebo); half or more still had moderate-to-severe or symptomatic OSA, and the label notes trials did not test when CPAP users can stop.",
-  "availableMachineIds": [
-    "airsense-11",
-    "airsense-10",
-    "luna-g3"
-  ]
+  "surmount_osa_52_week_trials": {
+    "participants": 469,
+    "baseline_pauses_per_hour_approx": 50,
+    "study_1_not_on_cpap": {
+      "zepbound_ahi_reduction": 25,
+      "placebo_ahi_reduction": 5,
+      "remission_or_mild_no_sleepiness_pct": 42,
+      "placebo_pct": 16
+    },
+    "study_2_using_cpap": {
+      "zepbound_ahi_reduction": 29,
+      "placebo_ahi_reduction": 6,
+      "remission_or_mild_no_sleepiness_pct": 50,
+      "placebo_pct": 14
+    },
+    "label_cpap_discontinuation_note": "FDA label (revised Dec 2026, section 14.2) states trials did not evaluate when or whether CPAP users can stop CPAP therapy."
+  },
+  "sleep_apnea_pill_ad109": {
+    "maker": "Apnimed",
+    "code": "AD109",
+    "proposed_name": "Oxnimbi",
+    "fda_goal_date": "2027-02-28",
+    "tracker_url": "https://cpapcompare.com/sleep-apnea-pill"
+  }
 }
