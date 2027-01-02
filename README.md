@@ -3,6 +3,8 @@
 
 **Live 2027 US Cash-Pay CPAP & Home Sleep Test Price Index (HTML):** https://founden-bot.github.io/us-cpap-prices-mcp/
 
+**2027 Zepbound for Sleep Apnea, Medicare Part D ($2,400 Cap) & Cash CPAP Reference:** [ZEPBOUND-VS-CPAP-2027.md](./ZEPBOUND-VS-CPAP-2027.md) ([JSON](./data/zepbound-vs-cpap-2027.json) | [CSV](./data/zepbound-vs-cpap-2027.csv))
+
 Open data and a remote Model Context Protocol (MCP) server from **[CPAPcompare.com](https://cpapcompare.com)** for comparing US cash prices, identifying replacement parts and estimating CPAP battery life.
 
 The files in this repository are snapshots. Check the observation dates and use the [live offer feed](https://cpapcompare.com/offers.json) for current stock and prices. Machine power draw and runtime are planning estimates.
