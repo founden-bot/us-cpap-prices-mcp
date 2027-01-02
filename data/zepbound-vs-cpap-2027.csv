@@ -1,0 +1,6 @@
+coverage_path,covers_zepbound_for_osa,year_1_out_of_pocket_usd,notes
+Medicare Part D Drug Plan (2027),Yes (formulary or exception),Up to 2400,Includes up to $700 Part D deductible; requires moderate-to-severe OSA sleep study (AHI >= 15) and BMI >= 30
+Medicare $50/mo GLP-1 Bridge,No,Not eligible,CMS restricts $50 bridge to weight loss only; OSA patients use Part D drug plans
+Lilly Self-Pay KwikPen (No Insurance),Cash option with Rx,5637 (medicine only),13 x 28-day pens ($299 + $399 + 11 x $449 within 45-day refill window); clinician visits separate
+Lilly Commercial Savings Card,Commercial plans only,From 25/fill (max $100 off/fill),Excluded for Medicare/Medicaid/TRICARE/VA; max $1300/yr savings
+Cash-Pay CPAP Baseline (AirSense 11 + AirFit F20 + 1yr supplies),CPAP therapy baseline,1428 (Year 1) / 394 (Year 2+),Live US cash prices tracked daily at https://cpapcompare.com/zepbound-vs-cpap
